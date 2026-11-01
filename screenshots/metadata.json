@@ -1,9 +1,9 @@
 {
-  "sprint": 3,
-  "sourceCommit": "06603026655eaeb905caa3c655b5012158a4ba44",
-  "capturedAt": "2026-11-01T06:35:22.097Z",
-  "browser": "Chromium / Playwright 1.64.1 / Windows x64 / Node 24.20.0",
-  "source": "Vite preview / compiled build / http://127.0.0.1:5173/",
+  "sprint": 4,
+  "sourceCommit": "8f6d550d4aa658dee374db6ea92c86ec50e37764",
+  "capturedAt": "2026-11-01T16:11:19.396Z",
+  "browser": "Chromium / Playwright 1.64.1 / Windows x64 / Node v24.20.0",
+  "source": "Vite preview compiled build http://127.0.0.1:5173/",
   "fullPage": true,
   "captures": [
     {
@@ -14,7 +14,7 @@
       },
       "image": {
         "width": 1440,
-        "height": 5262
+        "height": 5470
       }
     },
     {
@@ -25,8 +25,19 @@
       },
       "image": {
         "width": 375,
-        "height": 7851
+        "height": 7923
       }
     }
-  ]
+  ],
+  "interaction": {
+    "video": "screenshots/sprint04/dataflow-desktop.webm",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "states": [
+      "hero-active.png",
+      "project-hover.png"
+    ]
+  }
 }
