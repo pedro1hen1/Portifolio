@@ -123,3 +123,9 @@ Trace adicional no Chrome DevTools: LCP 257ms e CLS 0,00, sem throttling; não c
 Auditoria adicional de todas as regras padrão do axe em 320, 375, 768, 1024 e 1440px: zero violações. Registro em [axe-viewports](./performance-sprint05/axe-viewports.json).
 
 Não houve teste com participantes reais, medição de conversão, Safari/Firefox ou hardware móvel físico. A entrega técnica não substitui a confirmação de conteúdo e a revisão pelo proprietário.
+
+## Entrega visual e Git
+
+Capturas desktop 1440×1000/mobile touch 375×900 e vídeo com entrada, deslocamento, repouso, hover e foco por Tab foram registrados sobre o código `13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15`. O [manifesto](../screenshots/metadata.json) contém dimensões, horário, ambiente e offsets reais. A gravação preserva o cursor nativo, que pode não aparecer no WebM do navegador. A Sprint 04 foi arquivada para comparação sem perder as evidências anteriores.
+
+As capturas foram inspecionadas; foto sem distorção, texto legível, projetos e foco sem sobreposição. O commit posterior registra estas evidências sem alterar a interface. A SHA final da develop e a conferência remota são informadas no relatório de entrega da sessão. Main remota deve permanecer em `e5eb36dbb0e159c9bd46efdc1b83bc8390edcc24`.
