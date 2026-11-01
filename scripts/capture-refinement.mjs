@@ -21,6 +21,7 @@ try {
     const name = `${language}-${theme}-${device}`
     await page.screenshot({ path: `${directory}/${name}-hero.png` })
     await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+    await page.waitForFunction(() => document.querySelector('.project-slide[aria-hidden="false"] img')?.naturalWidth > 0)
     await page.locator('.project-slide[aria-hidden="false"] img').evaluate(image => image.decode())
     await page.locator('.project-carousel').screenshot({ path: `${directory}/${name}-carousel.png` })
     if (language === 'pt-BR' && theme === 'dark' && device === 'desktop') {
@@ -49,6 +50,7 @@ try {
       await page.mouse.move(10, 10)
     }
     await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+    await page.waitForFunction(() => document.querySelector('.project-slide[aria-hidden="false"] img')?.naturalWidth > 0)
     await page.locator('.project-slide[aria-hidden="false"] img').evaluate(image => image.decode())
     await page.waitForTimeout(700)
     if (touch) {
