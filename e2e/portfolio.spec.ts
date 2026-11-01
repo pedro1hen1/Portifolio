@@ -1,5 +1,7 @@
 import { test, expect } from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
+import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 
 test('apresenta a identidade técnica e permite navegar por teclado', async ({ page }) => {
   const errors: string[] = []
@@ -15,8 +17,16 @@ test('apresenta a identidade técnica e permite navegar por teclado', async ({ p
   await expect(page).toHaveURL(/#projetos$/)
   await expect(page.locator('#projetos')).toBeInViewport()
   await expect(page.getByRole('article', { name: 'Portfólio profissional' })).toContainText('Em desenvolvimento')
+  const caseStudy = page.getByRole('article', { name: 'Portfólio profissional' })
+  await expect(caseStudy.getByRole('heading', { name: 'Contexto e objetivo' })).toBeVisible()
+  await expect(caseStudy.getByRole('heading', { name: 'Solução', exact: true })).toBeVisible()
+  await expect(caseStudy.getByRole('heading', { name: 'Participação pessoal' })).toBeVisible()
+  await expect(caseStudy).toContainText('Definição do posicionamento')
   await expect(page.getByRole('img', { name: /Captura autêntica/ })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Experiência em contexto' })).toBeVisible()
+  await expect(page.locator('.timeline')).toContainText('Projeto autoral')
+  await expect(page.locator('.timeline').getByRole('list', { name: 'Tecnologias da experiência' })).toContainText('TypeScript')
+  await expect(page.getByRole('figure', { name: 'Retrato profissional oficial' })).toBeVisible()
   await expect(page.getByRole('main')).not.toContainText(/em definição|serão incluídas|Analista de Requisitos|certificado/i)
   await expect(page.locator('a[href^="mailto:"], a[href^="tel:"]')).toHaveCount(0)
   expect(errors).toEqual([])
@@ -70,6 +80,8 @@ test('serve assets compilados e preserva metadados sem recursos externos', async
   await page.goto('/')
   await page.evaluate(() => document.fonts.ready)
   await page.getByRole('img', { name: /Captura autêntica/ }).scrollIntoViewIfNeeded()
+  await expect(page.locator('.portrait img')).toHaveJSProperty('complete', true)
+  expect(await page.locator('.portrait img').evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
   await expect(page.getByRole('img', { name: /Captura autêntica/ })).toHaveJSProperty('naturalWidth', 1440)
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, nofollow')
   await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR')
@@ -78,4 +90,36 @@ test('serve assets compilados e preserva metadados sem recursos externos', async
   expect(failedRequests).toEqual([])
   const favicon = await request.get('/favicon.svg')
   expect(favicon.ok()).toBe(true)
+})
+
+test('preserva o original e carrega variantes do retrato sem distorção', async ({ page, request, browser }) => {
+  const manifest = JSON.parse(readFileSync('assets/originals/portrait-manifest.json', 'utf8'))
+  const original = readFileSync(manifest.original.path)
+  expect(createHash('sha256').update(original).digest('hex')).toBe(manifest.original.sha256)
+  for (const variant of manifest.variants) {
+    const response = await request.get(`/images/portrait/${variant.file}`)
+    expect(response.ok()).toBe(true)
+    expect((await response.body()).length).toBe(variant.bytes)
+  }
+  for (const width of [320, 375, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/')
+    const photo = page.locator('.portrait img')
+    await photo.evaluate(image => (image as HTMLImageElement).decode())
+    await expect(photo).toHaveAttribute('loading', 'eager')
+    await expect(photo).toHaveAttribute('fetchpriority', 'high')
+    await expect(photo).toHaveCSS('object-fit', 'cover')
+    const rect = await photo.boundingBox()
+    expect(rect!.width / rect!.height).toBeCloseTo(4 / 5, 2)
+    expect(await photo.evaluate(image => (image as HTMLImageElement).currentSrc)).toMatch(/portrait-\d+\.webp$/)
+  }
+  await page.goto('/images/portrait/portrait-fallback.jpg')
+  await expect(page.locator('img')).toHaveJSProperty('naturalWidth', 768)
+  await expect(page.locator('img')).toHaveJSProperty('naturalHeight', 960)
+  const highDensity = await browser.newContext({ viewport: { width: 375, height: 900 }, deviceScaleFactor: 2 })
+  try {
+    const highDensityPage = await highDensity.newPage()
+    await highDensityPage.goto('http://127.0.0.1:4173/')
+    await expect(highDensityPage.locator('.portrait img')).toHaveJSProperty('currentSrc', 'http://127.0.0.1:4173/images/portrait/portrait-768.webp')
+  } finally { await highDensity.close() }
 })

@@ -1,5 +1,12 @@
 ﻿# Especificação — Sprint 02
 
+## Incremento da Missão 03
+
+Tipar a experiência com organização, atuação/cargo, período, atividades, tecnologias e contribuições comprováveis. Mostrar somente o projeto autoral verificável, sem simular empregos.
+Estudos de caso separam contexto, solução e participação pessoal; dimensões da imagem vêm do conteúdo e links externos admitem apenas HTTPS.
+Nome proposto (Pedro Henrique), assinatura PH., canais e experiências profissionais dependem de autorização. O adendo aprovou exclusivamente a fotografia oficial: integrar o arquivo local, preservar o original e gerar versões WebP/JPEG sem alterações faciais. Não criar assets fictícios ou linkar arquivos ausentes.
+Não promover a Main sem confirmação do nome e aprovação do conteúdo. Relatório atual em docs/sprint03.md; a especificação abaixo registra a base visual preservada.
+
 ## Escopo
 
 Reformulação Tech Editorial Premium de um portfólio para recrutadores e clientes. Preservar React, TypeScript, Vite e CSS nativo. Sem deploy, credenciais, migração de stack ou dados profissionais inventados.
@@ -11,7 +18,7 @@ Posicionamento: Especialista em Banco de Dados e Infraestrutura | Desenvolviment
 - Grafite `#0B0E14`, superfície `#19222E`, borda `#303743`, texto `#F3F4F6`, texto secundário `#9BA6B6` e acento `#54C6C0`.
 - Tokens semânticos para cores, fontes e espaçamento. Títulos Manrope variável local; corpo e detalhes com fontes do sistema.
 - Hero editorial com CTA de projetos e CTA de experiência. Sem logo genérico de código.
-- Moldura tipográfica reservada para fotografia pessoal, explicitamente sem pessoa fictícia.
+- Fotografia oficial aprovada em moldura 4:5, sem pessoa fictícia, retoque facial ou efeitos sobre o rosto.
 - Navegação sempre visível e com quebra de linhas no celular; não há necessidade de menu JavaScript.
 - Sobre, linha do tempo com conteúdo verificável, quatro grupos de competências, estudo de caso reutilizável, serviços e contato.
 - Campos editoriais pendentes ficam na documentação e não no conteúdo público.

@@ -1,0 +1,144 @@
+{
+  "environment": "Windows x64 / Node 24.20.0 / Playwright 1.64.1 / Chromium / Vite preview localhost",
+  "measuredAt": "2026-11-01T06:32:17.325Z",
+  "conditions": {
+    "latencyMs": 150,
+    "downloadBytesPerSecond": 200000,
+    "cpuSlowdown": 4,
+    "cache": "disabled; new context per run",
+    "runsPerViewport": 3
+  },
+  "baseline": {
+    "description": "Sprint 03 build before portrait integration, with updated case study and timeline",
+    "rows": [
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 1,
+        "milliseconds": 1928,
+        "element": "H1",
+        "url": ""
+      },
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 2,
+        "milliseconds": 1836,
+        "element": "H1",
+        "url": ""
+      },
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 3,
+        "milliseconds": 1696,
+        "element": "H1",
+        "url": ""
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 1,
+        "milliseconds": 2072,
+        "element": "H1",
+        "url": ""
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 2,
+        "milliseconds": 2184,
+        "element": "H1",
+        "url": ""
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 3,
+        "milliseconds": 2444,
+        "element": "H1",
+        "url": ""
+      }
+    ]
+  },
+  "after": {
+    "description": "Same page with official portrait, eager loading and high fetch priority",
+    "rows": [
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 1,
+        "milliseconds": 1856,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-640.webp"
+      },
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 2,
+        "milliseconds": 1548,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-640.webp"
+      },
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "height": 1000,
+        "run": 3,
+        "milliseconds": 1784,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-640.webp"
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 1,
+        "milliseconds": 1724,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-384.webp"
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 2,
+        "milliseconds": 1728,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-384.webp"
+      },
+      {
+        "viewport": "mobile",
+        "width": 375,
+        "height": 900,
+        "run": 3,
+        "milliseconds": 1656,
+        "element": "IMG",
+        "url": "http://127.0.0.1:5173/images/portrait/portrait-384.webp"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "viewport": "desktop",
+      "beforeMedianMs": 1836,
+      "afterMedianMs": 1784,
+      "deltaMs": -52
+    },
+    {
+      "viewport": "mobile",
+      "beforeMedianMs": 2184,
+      "afterMedianMs": 1724,
+      "deltaMs": -460
+    }
+  ],
+  "limits": "Three controlled laboratory runs per viewport. Not field Core Web Vitals; samples contain scheduling variance. No separate preload added."
+}

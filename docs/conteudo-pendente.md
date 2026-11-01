@@ -1,32 +1,41 @@
-﻿# Conteúdo pendente de aprovação
+﻿# Conteúdo pendente de aprovação — Missão 03
 
-Este arquivo não é importado pela aplicação nem copiado para o build. Não guardar aqui dados corporativos confidenciais; o próprio repositório pode vir a ser compartilhado.
+Este arquivo editorial não é importado pela aplicação nem copiado para o build. Não guardar dados corporativos confidenciais aqui; o repositório pode vir a ser compartilhado.
 
-## Identidade
+## Identidade e divulgação
 
-- Nome profissional ou iniciais a exibir publicamente no header, hero, footer e metadados. A página mantém o rótulo neutro "Portfólio pessoal" enquanto não houver autorização.
-- Fotografia profissional própria, com autorização, texto alternativo e versões otimizadas. O componente atual é uma composição tipográfica, sem pessoa fictícia ou banco de imagens.
-- Biografia, cargos reais, organizações, períodos e contribuição pessoal publicável.
-- Formação, certificações e currículo somente com dados confirmados.
+- Nome proposto: **Pedro Henrique**. Assinatura proposta: **PH.** Ambos aguardam confirmação pública explícita.
+- A página mantém "Portfólio pessoal" até a autorização. Não usar dados da configuração Git como identidade ou canal de contato.
+- O posicionamento e as especialidades foram fornecidos pelo proprietário e preservados.
+- Biografia, cargos, organizações, períodos, formação, certificações e currículo precisam de conteúdo autorizado.
+- A aprovação da fotografia não autoriza automaticamente o nome, a assinatura, os canais ou a divulgação pública do site.
 
-## Experiência e projetos
+## Fotografia oficial aprovada
 
-A linha do tempo contém apenas o desenvolvimento verificável deste portfólio, identificado como projeto autoral, sem alegação de vínculo empregatício.
-O único estudo de caso é o próprio site, em desenvolvimento, com captura autêntica da Sprint 01.
+O adendo da Missão 03 aprovou `retrato_corporativo_em_escritório_moderno.png`, fornecido como anexo local. O original foi preservado em assets/originals e não é publicado em dist.
+Variantes WebP (384, 640 e 768px) e fallback JPEG foram gerados por Chromium Canvas, apenas com redimensionamento e compressão. Não houve IA, retoque, alteração facial ou recorte nos arquivos.
 
-SiteKit, FlowOps, InsightHub, MedShift e SQLPulse não foram publicados: faltam objetivos, status e conteúdo aprovados. Se aprovados, identificar como planejados e não simular screenshots de produtos existentes.
+O componente Portrait substitui o placeholder. A moldura mantém a proporção original 4:5, com object-fit: cover e posição central. O Hero usa carregamento eager e prioridade alta. Não há efeitos sobre o rosto. O original de 768px limita a resolução máxima: não ampliar artificialmente para simular detalhes de alta densidade.
 
-Antes de acrescentar outros projetos: confirmar problema, contribuição, tecnologias, status, autorização de divulgação e acesso público aos links. O repositório atual é privado e não foi apresentado como link público de código.
+## Trajetória e projetos
 
-## Comercial e contato
+A linha do tempo contém somente o projeto autoral verificável deste portfólio. A atuação é concepção e coordenação, não um cargo empregatício nem alegação de autoria pessoal do código.
+O estudo de caso apresenta contexto, solução, participação, tecnologias, status em desenvolvimento e screenshot autêntico da Sprint 01 identificado como tal.
 
-- Confirmar escopo comercial, disponibilidade e limites das três frentes de serviço propostas.
-- Informar ao menos um canal público autorizado (e-mail, telefone ou perfil profissional), sem usar automaticamente dados da configuração Git.
-- A seção de contato não contém formulário, botão de envio ou canal inventado. Seu link atual leva aos escopos de serviço e não simula contato.
-- Definir domínio, título com nome público, URL canônica e imagem social.
+Obsidian, SiteKit, FlowOps, InsightHub, MedShift e SQLPulse não foram inseridos. Faltam conteúdo e status aprovados, participação comprovável, capturas autênticas e links. Não presumir qual projeto chamado Obsidian foi citado.
 
-## Gate de publicação e promoção
+Para cada experiência a acrescentar, fornecer: organização, cargo/atuação, período, atividades divulgáveis, tecnologias e contribuições com evidências. Não incluir nomes de servidores, métricas internas ou detalhes sensíveis.
 
-A implementação e os testes podem ser entregues em develop antes da aprovação editorial. A identidade com nome ou iniciais é requisito obrigatório da Sprint 02; enquanto esse dado não for fornecido, não declarar a sprint integralmente aprovada nem promover a versão provisória para Main.
-A fotografia foi explicitamente adiada pelo usuário e seu espaço reservado é permitido. Não inventar histórico ou canais para satisfazer os demais campos.
-Preservar noindex no HTML e nos cabeçalhos até a aprovação do conteúdo. Isso não equivale a controle de acesso.
+## Contato e conversão
+
+- Confirmar URLs de LinkedIn e/ou GitHub, e-mail profissional e/ou currículo PDF aprovado.
+- Nenhum canal foi informado para publicação. A seção atual ainda não tem ação útil de contato; seu link interno de serviços não satisfaz esse requisito da Missão 03.
+- Não inventar endereço nem usar automaticamente o login GitHub autenticado como canal público.
+- Ao receber os destinos, verificar navegação, acessibilidade e comportamento de abertura. Estudos de caso aceitam HTTPS e usam a mesma aba por padrão.
+- Confirmar disponibilidade e limites dos escopos comerciais antes da divulgação.
+
+## SEO e release
+
+Definir domínio, nome autorizado, imagem social com material aprovado e URL canônica. Preservar noindex no HTML e nos cabeçalhos até aprovação explícita de divulgação. Noindex não protege acesso.
+
+A promoção à Main continua bloqueada pela ausência de confirmação do nome e de aprovação editorial completa. Testes aprovados e fotografia aprovada não substituem essas confirmações. Não executar deploy.

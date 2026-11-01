@@ -31,8 +31,9 @@ npm.cmd run preview
 ## Organização
 
 - [Aplicação](./src/App.tsx): composição da página.
-- [Estudo de caso](./src/components/CaseStudy.tsx): objetivo, descrição, tecnologias, status, captura autêntica e links opcionais verificados.
-- [Retrato reservado](./src/components/PortraitPlaceholder.tsx): composição original sem fotografia fictícia.
+- [Estudo de caso](./src/components/CaseStudy.tsx): contexto, solução, participação, tecnologias, status, captura autêntica e links opcionais verificados.
+- [Linha do tempo](./src/components/ExperienceTimeline.tsx): organização, atuação, período, tecnologias e contribuições verificáveis.
+- [Retrato oficial](./src/components/Portrait.tsx): fotografia aprovada com WebP responsivo e fallback JPEG.
 - [Conteúdo](./src/content/portfolio.ts): competências, experiência verificável, projetos e serviços.
 - [Estilos](./src/styles.css): tokens, fonte local e layouts adaptativos.
 - [Testes](./e2e/portfolio.spec.ts): teclado, foco, axe, cinco larguras, assets e compatibilidade CSP.
@@ -40,6 +41,7 @@ npm.cmd run preview
 - [Screenshots](./screenshots/README.md): evidências com resolução e commit de origem.
 - [Cloudflare](./docs/cloudflare.md): conexão futura, rotas, assets, SEO e segurança.
 - [Conteúdo pendente](./docs/conteudo-pendente.md): informações ainda não autorizadas; fora do bundle.
+- [Sprint 03](./docs/sprint03.md): implementação parcial, verificações e condições para release candidate.
 
 ## Design e fontes
 

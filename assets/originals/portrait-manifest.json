@@ -1,0 +1,36 @@
+{
+  "original": {
+    "path": "assets/originals/retrato_corporativo_em_escritório_moderno.png",
+    "width": 768,
+    "height": 960,
+    "bytes": 1295049,
+    "sha256": "090d75223650bcef5dd1c298596526221e2fb0e6480aaed0626e5d8317d45371"
+  },
+  "transform": "Chromium Canvas resize and encode only; no crop, retouching, AI or upscaling",
+  "variants": [
+    {
+      "file": "portrait-384.webp",
+      "width": 384,
+      "height": 480,
+      "bytes": 19358
+    },
+    {
+      "file": "portrait-640.webp",
+      "width": 640,
+      "height": 800,
+      "bytes": 38660
+    },
+    {
+      "file": "portrait-768.webp",
+      "width": 768,
+      "height": 960,
+      "bytes": 59070
+    },
+    {
+      "file": "portrait-fallback.jpg",
+      "width": 768,
+      "height": 960,
+      "bytes": 125289
+    }
+  ]
+}

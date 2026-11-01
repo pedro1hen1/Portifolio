@@ -1,6 +1,7 @@
 ﻿import { competencies, experiences, projects, services } from './content/portfolio'
 import { CaseStudy } from './components/CaseStudy'
-import { PortraitPlaceholder } from './components/PortraitPlaceholder'
+import { Portrait } from './components/Portrait'
+import { ExperienceTimeline } from './components/ExperienceTimeline'
 
 export default function App() {
   return (
@@ -33,7 +34,7 @@ export default function App() {
             </div>
             <p className="hero-footnote">SQL Server <span aria-hidden="true">/</span> Microsoft <span aria-hidden="true">/</span> Automação <span aria-hidden="true">/</span> Web</p>
           </div>
-          <PortraitPlaceholder />
+          <Portrait />
         </section>
 
         <div className="principles-bar"><div className="container"><p>Uma visão.<br /><strong>Camadas conectadas.</strong></p><span>01 <b>Dados</b></span><span>02 <b>Infraestrutura</b></span><span>03 <b>Aplicações</b></span><a href="#sobre" aria-label="Conhecer a abordagem">Conhecer a abordagem <span aria-hidden="true">↓</span></a></div></div>
@@ -41,7 +42,7 @@ export default function App() {
         <section className="container section about" id="sobre" aria-labelledby="about-title">
           <div className="section-label"><span>01 / SOBRE</span><span>Contexto antes da solução</span></div>
           <div className="about-grid"><h2 id="about-title">A tecnologia faz<br />mais sentido quando<br /><em>as partes conversam.</em></h2><div className="about-copy"><p className="lead">Dados bem compreendidos. Infraestrutura conectada. Aplicações com propósito.</p><p>Este é o ponto de encontro entre SQL Server, o ecossistema Microsoft e o desenvolvimento de soluções empresariais. Uma atuação que considera a necessidade do negócio e as conexões entre cada camada técnica.</p><p>A automação e as aplicações web completam essa perspectiva: transformar necessidades concretas em soluções tecnológicas.</p></div></div>
-          <div className="experience" id="experiencia"><div><p className="eyebrow">Percurso técnico</p><h3>Experiência em contexto</h3><p>Prática apresentada com contexto, escopo e contribuição.</p></div><ol className="timeline">{experiences.map(experience => <li key={experience.title}><p className="timeline-period">{experience.period}</p><h4>{experience.title}</h4><p className="timeline-context">{experience.context}</p><p>{experience.description}</p></li>)}</ol></div>
+          <div className="experience" id="experiencia"><div><p className="eyebrow">Percurso técnico</p><h3>Experiência em contexto</h3><p>Projeto autoral apresentado com escopo e contribuição. Não representa vínculo empregatício.</p></div><ExperienceTimeline experiences={experiences} /></div>
         </section>
 
         <section className="section competencies-section" id="competencias" aria-labelledby="competencies-title"><div className="container">

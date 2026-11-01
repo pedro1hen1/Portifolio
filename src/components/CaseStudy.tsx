@@ -5,15 +5,16 @@ export function CaseStudy({ project }: { project: CaseStudyContent }) {
     <article className="case-study" aria-labelledby={`${project.id}-title`}>
       <figure className="case-visual">
         <div className="case-image-window">
-          <img src={project.image.src} alt={project.image.alt} width="1440" height="3108" loading="lazy" />
+          <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} loading="lazy" decoding="async" />
         </div>
         <figcaption>{project.image.caption}</figcaption>
       </figure>
       <div className="case-content">
         <p className="status"><span aria-hidden="true" />{project.status}</p>
         <h3 id={`${project.id}-title`}>{project.name}</h3>
-        <p className="case-objective">{project.objective}</p>
-        <p>{project.description}</p>
+        <div className="case-detail"><h4>Contexto e objetivo</h4><p>{project.context}</p></div>
+        <div className="case-detail"><h4>Solução</h4><p>{project.solution}</p></div>
+        <div className="case-detail"><h4>Participação pessoal</h4><p>{project.contribution}</p></div>
         <ul className="tags" aria-label="Tecnologias do projeto">
           {project.technologies.map(technology => <li key={technology}>{technology}</li>)}
         </ul>
