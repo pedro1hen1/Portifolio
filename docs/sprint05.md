@@ -129,3 +129,9 @@ Não houve teste com participantes reais, medição de conversão, Safari/Firefo
 Capturas desktop 1440×1000/mobile touch 375×900 e vídeo com entrada, deslocamento, repouso, hover e foco por Tab foram registrados sobre o código `13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15`. O [manifesto](../screenshots/metadata.json) contém dimensões, horário, ambiente e offsets reais. A gravação preserva o cursor nativo, que pode não aparecer no WebM do navegador. A Sprint 04 foi arquivada para comparação sem perder as evidências anteriores.
 
 As capturas foram inspecionadas; foto sem distorção, texto legível, projetos e foco sem sobreposição. O commit posterior registra estas evidências sem alterar a interface. A SHA final da develop e a conferência remota são informadas no relatório de entrega da sessão. Main remota deve permanecer em `e5eb36dbb0e159c9bd46efdc1b83bc8390edcc24`.
+
+## Condição observada na aba integrada do proprietário
+
+Ao final da entrega, a aba compartilhada do navegador integrado em 127.0.0.1:5173 foi inspecionada em modo somente leitura: viewport **536×696**, hover=true, pointer fine=true, **prefers-reduced-motion: reduce=true** e display da constelação=none.
+
+Isso explica concretamente a ausência do efeito nessa aba no momento da conferência, independentemente da amplitude. Não se presume que as mesmas condições tenham existido durante toda a Sprint 04. A preferência não foi alterada nem ignorada. O vídeo foi capturado em contexto de teste desktop elegível; o proprietário pode avaliar conteúdo/mobile na aba atual e observar a animação na gravação. Um desktop maior sem movimento reduzido permite interação ao vivo; a decisão sobre a preferência de acessibilidade é do usuário.
