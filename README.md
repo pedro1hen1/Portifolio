@@ -1,17 +1,18 @@
-# Portfólio profissional
+﻿# Portfólio profissional — Tech Editorial Premium
 
-Fundação de um portfólio de Banco de Dados, Infraestrutura Microsoft, Automação, Aplicações Web e Soluções Empresariais.
+React + TypeScript + Vite e CSS nativo. Portfólio de Banco de Dados, Infraestrutura Microsoft, Automação, Aplicações Web e Soluções Empresariais.
 
 ## Desenvolvimento
 
-Requer Node.js 24 e npm. No PowerShell com política restrita, use `npm.cmd`.
+Node.js `24.20.0` (arquivo `.node-version`), npm e Chromium para os testes.
+No PowerShell com política restrita, usar `npm.cmd` e `npx.cmd`.
 
 ```powershell
 npm.cmd ci
 npm.cmd run dev
 ```
 
-## Verificação
+## Verificação do build real
 
 ```powershell
 npx.cmd playwright install chromium
@@ -20,7 +21,8 @@ npm.cmd run build
 npm.cmd test
 ```
 
-O teste inicia seu próprio servidor local na porta 4173. Para inspecionar o build:
+Os testes iniciam o preview de `dist/` na porta 4173, sem reutilizar um servidor desconhecido. Executar build antes dos testes e não ocupar essa porta.
+Para inspeção manual:
 
 ```powershell
 npm.cmd run preview
@@ -28,31 +30,27 @@ npm.cmd run preview
 
 ## Organização
 
-- [Aplicação](./src/App.tsx): estrutura e seções da página.
-- [Conteúdo](./src/content/portfolio.ts): competências e áreas de serviço fornecidas.
-- [Estilos](./src/styles.css): tokens, layout e responsividade.
-- [Testes](./e2e/portfolio.spec.ts): navegação, teclado, responsividade e axe.
-- [Especificação](./SPEC.md): escopo, decisões e critérios de aceite.
+- [Aplicação](./src/App.tsx): composição da página.
+- [Estudo de caso](./src/components/CaseStudy.tsx): objetivo, descrição, tecnologias, status, captura autêntica e links opcionais verificados.
+- [Retrato reservado](./src/components/PortraitPlaceholder.tsx): composição original sem fotografia fictícia.
+- [Conteúdo](./src/content/portfolio.ts): competências, experiência verificável, projetos e serviços.
+- [Estilos](./src/styles.css): tokens, fonte local e layouts adaptativos.
+- [Testes](./e2e/portfolio.spec.ts): teclado, foco, axe, cinco larguras, assets e compatibilidade CSP.
+- [Especificação](./SPEC.md): escopo atual.
+- [Screenshots](./screenshots/README.md): evidências com resolução e commit de origem.
+- [Cloudflare](./docs/cloudflare.md): conexão futura, rotas, assets, SEO e segurança.
+- [Conteúdo pendente](./docs/conteudo-pendente.md): informações ainda não autorizadas; fora do bundle.
 
-## Conteúdo antes da publicação
+## Design e fontes
 
-Confirmar nome público, resumo profissional, experiências, formação, certificações, projetos divulgáveis, links e contato.
-O site informa as pendências sem inventar resultados ou credenciais. Serviços são áreas propostas, a confirmar.
-Revisar título, descrição e metadados sociais. Definir domínio antes de acrescentar URL canônica e imagem social.
-Remover a meta robots `noindex, nofollow` somente após aprovação do conteúdo. Ela não restringe acesso a um site publicado.
+Direção Tech Editorial Premium: grafite, texto claro e acento turquesa. Manrope variável local apenas para títulos; corpo usa fontes do sistema e detalhes técnicos usam monospace do sistema. Sem requisições a Google Fonts durante a visita.
+[Licença OFL da Manrope](./public/fonts/OFL-Manrope.txt). O arquivo latino WOFF2 tem aproximadamente 24 kB e `font-display: swap`.
+Origem: [Google Fonts / Manrope](https://github.com/google/fonts/tree/main/ofl/manrope); binário distribuído por fonts.gstatic.com.
 
-## Git
+## Git e publicação
 
-- `Main`: base estável (nome com M maiúsculo, conforme solicitado).
-- `develop`: trabalho de desenvolvimento.
+`develop` é a branch de trabalho. `Main`, com M maiúsculo, recebe somente a versão que cumprir os critérios autorizados. Não criar uma branch adicional chamada `main`.
 
-As duas branches começam no mesmo commit. Faça as próximas alterações em develop e integre em Main após validação.
-Não criar também `main`: diferenças apenas de maiúsculas causam problemas em sistemas de arquivos Windows.
+Não há deploy ou credenciais Cloudflare configurados. O build gera `dist/` para hospedagem no domínio raiz. Manter `noindex, nofollow` no HTML e no arquivo de cabeçalhos até aprovação; essa diretiva não impede acesso público.
 
-## Publicação futura
-
-O build produz `dist/` e usa caminhos relativos. Não há backend ou deploy configurado.
-Na hospedagem, definir HTTPS e cabeçalhos de segurança compatíveis com o provedor.
-React renderiza o conteúdo no navegador; avaliar pré-renderização para SEO.
-Não há analytics, cookies de rastreamento ou envio de formulários.
-Auditorias automáticas não substituem revisão com leitor de tela nem testes em outros navegadores.
+A auditoria de desenvolvimento continua com alertas moderados, detalhados na [validação da Sprint 02](./docs/sprint02.md). Não aplicar atualizações forçadas para silenciá-los.

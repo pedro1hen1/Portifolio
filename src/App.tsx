@@ -1,4 +1,6 @@
-import { competencies, services } from './content/portfolio'
+﻿import { competencies, experiences, projects, services } from './content/portfolio'
+import { CaseStudy } from './components/CaseStudy'
+import { PortraitPlaceholder } from './components/PortraitPlaceholder'
 
 export default function App() {
   return (
@@ -6,80 +8,63 @@ export default function App() {
       <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
       <header className="site-header" id="inicio">
         <div className="container header-inner">
-          <a className="brand" href="#inicio" aria-label="Portfólio — início">
-            <span className="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-            <span className="brand-name">Portfólio<small>Dados & Infraestrutura</small></span>
-          </a>
+          <a className="brand" href="#inicio" aria-label="Portfólio pessoal — início">Portfólio pessoal<span>Dados & Infraestrutura</span></a>
           <nav aria-label="Principal">
             <ul>
               <li><a href="#sobre">Sobre</a></li>
               <li><a href="#competencias">Competências</a></li>
-              <li><a href="#servicos">Serviços</a></li>
               <li><a href="#projetos">Projetos</a></li>
-              <li><a href="#contato">Contato</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a className="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a></li>
             </ul>
           </nav>
         </div>
       </header>
-
       <main id="conteudo" tabIndex={-1}>
-        <section className="container hero" aria-labelledby="apresentacao-titulo">
-          <div>
-            <p className="eyebrow">Tecnologia a serviço do negócio</p>
-            <h1 id="apresentacao-titulo">Banco de Dados.<br />Infraestrutura.<br /><span>Soluções.</span></h1>
-            <p className="hero-description">Especialista em Banco de Dados e Infraestrutura | Desenvolvimento de Soluções Tecnológicas.</p>
+        <section className="container hero" aria-labelledby="hero-title">
+          <div className="hero-copy">
+            <p className="eyebrow"><span aria-hidden="true" />Banco de Dados · Infraestrutura · Desenvolvimento</p>
+            <p className="hero-introduction">Um olhar integrado para desafios de tecnologia.</p>
+            <h1 id="hero-title">Tecnologia sólida.<br /><span>Soluções que</span><br /><span className="hero-outline">conectam.</span></h1>
+            <p className="hero-description">Especialista em Banco de Dados e Infraestrutura | Desenvolvimento de Soluções Tecnológicas</p>
             <div className="actions">
-              <a className="button" href="#competencias">Explorar competências <span aria-hidden="true">↗</span></a>
-              <a className="button secondary" href="#contato">Contato <span aria-hidden="true">→</span></a>
+              <a className="button" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+              <a className="button secondary" href="#experiencia">Conhecer experiência <span aria-hidden="true">↓</span></a>
             </div>
-            <p className="draft-note">Versão inicial · Conteúdo profissional em preparação.</p>
+            <p className="hero-footnote">SQL Server <span aria-hidden="true">/</span> Microsoft <span aria-hidden="true">/</span> Automação <span aria-hidden="true">/</span> Web</p>
           </div>
-          <aside className="system-panel" aria-label="Visão das áreas de atuação">
-            <div className="panel-top"><span className="panel-label">ARQUITETURA DE SOLUÇÕES</span><span aria-hidden="true">[ / ]</span></div>
-            <div className="architecture">
-              <div className="architecture-row"><span className="node-number">01</span><div><strong>Dados</strong><small>SQL Server</small></div><span className="node-symbol" aria-hidden="true">[≡]</span></div>
-              <div className="architecture-row"><span className="node-number">02</span><div><strong>Infraestrutura</strong><small>Ecossistema Microsoft</small></div><span className="node-symbol" aria-hidden="true">[⌘]</span></div>
-              <div className="architecture-row"><span className="node-number">03</span><div><strong>Aplicações</strong><small>Web & Automação</small></div><span className="node-symbol" aria-hidden="true">&lt;/&gt;</span></div>
-            </div>
-            <p className="panel-footer">Dados + infraestrutura + desenvolvimento</p>
-          </aside>
+          <PortraitPlaceholder />
         </section>
 
-        <div className="skills-strip" aria-hidden="true"><div className="container"><span>SQL SERVER</span><span>MICROSOFT</span><span>AUTOMAÇÃO</span><span>APLICAÇÕES WEB</span><span>SOLUÇÕES EMPRESARIAIS</span></div></div>
+        <div className="principles-bar"><div className="container"><p>Uma visão.<br /><strong>Camadas conectadas.</strong></p><span>01 <b>Dados</b></span><span>02 <b>Infraestrutura</b></span><span>03 <b>Aplicações</b></span><a href="#sobre" aria-label="Conhecer a abordagem">Conhecer a abordagem <span aria-hidden="true">↓</span></a></div></div>
 
-        <section className="container section" id="sobre" aria-labelledby="sobre-titulo">
-          <div className="section-heading"><div><p className="section-number">01 / SOBRE</p><h2 id="sobre-titulo">Uma visão integrada<br />da tecnologia.</h2></div><p className="section-intro">Banco de dados, infraestrutura e desenvolvimento reunidos em um mesmo posicionamento profissional.</p></div>
-          <div className="about-grid">
-            <p className="about-lead">Desenvolvimento de soluções tecnológicas com foco em SQL Server, Infraestrutura Microsoft, Automação, Aplicações Web e Soluções Empresariais.</p>
-            <div className="editorial-note"><h3>Trajetória profissional</h3><p>Biografia, experiências, formação e certificações serão incluídas após confirmação das informações e autorização para divulgação.</p></div>
-          </div>
+        <section className="container section about" id="sobre" aria-labelledby="about-title">
+          <div className="section-label"><span>01 / SOBRE</span><span>Contexto antes da solução</span></div>
+          <div className="about-grid"><h2 id="about-title">A tecnologia faz<br />mais sentido quando<br /><em>as partes conversam.</em></h2><div className="about-copy"><p className="lead">Dados bem compreendidos. Infraestrutura conectada. Aplicações com propósito.</p><p>Este é o ponto de encontro entre SQL Server, o ecossistema Microsoft e o desenvolvimento de soluções empresariais. Uma atuação que considera a necessidade do negócio e as conexões entre cada camada técnica.</p><p>A automação e as aplicações web completam essa perspectiva: transformar necessidades concretas em soluções tecnológicas.</p></div></div>
+          <div className="experience" id="experiencia"><div><p className="eyebrow">Percurso técnico</p><h3>Experiência em contexto</h3><p>Prática apresentada com contexto, escopo e contribuição.</p></div><ol className="timeline">{experiences.map(experience => <li key={experience.title}><p className="timeline-period">{experience.period}</p><h4>{experience.title}</h4><p className="timeline-context">{experience.context}</p><p>{experience.description}</p></li>)}</ol></div>
         </section>
 
-        <section className="container section" id="competencias" aria-labelledby="competencias-titulo">
-          <div className="section-heading"><div><p className="section-number">02 / COMPETÊNCIAS</p><h2 id="competencias-titulo">Da base de dados<br />à aplicação.</h2></div><p className="section-intro">Cinco áreas que orientam este portfólio e o desenvolvimento de soluções tecnológicas.</p></div>
-          <ul className="competency-list">
-            {competencies.map(item => <li key={item.name}><span className="competency-area">{item.area}</span><span className="competency-name">{item.name}</span><p>{item.description}</p></li>)}
-          </ul>
+        <section className="section competencies-section" id="competencias" aria-labelledby="competencies-title"><div className="container">
+          <div className="section-label"><span>02 / COMPETÊNCIAS</span><span>Profundidade & conexão</span></div>
+          <div className="section-heading"><h2 id="competencies-title">Especialidades que<br /><em>trabalham juntas.</em></h2><p>Da informação à interface, uma perspectiva que conecta a base técnica às necessidades de cada solução.</p></div>
+          <div className="competencies-grid">{competencies.map((competency, index) => <article className="competency" key={competency.name}><div className="competency-top"><span>0{index + 1}</span><span aria-hidden="true">↗</span></div><h3>{competency.name}</h3><p className="competency-focus">{competency.focus}</p><p>{competency.description}</p><p className="competency-detail">{competency.detail}</p></article>)}</div>
+        </div></section>
+
+        <section className="container section" id="projetos" aria-labelledby="projects-title">
+          <div className="section-label"><span>03 / PROJETOS</span><span>Construção em prática</span></div>
+          <div className="section-heading"><h2 id="projects-title">Da ideia<br /><em>à implementação.</em></h2><p>Estudos de caso com objetivo, decisões técnicas e status real. O primeiro é a experiência que você está explorando.</p></div>
+          {projects.map(project => <CaseStudy project={project} key={project.id} />)}
         </section>
 
-        <section className="container section" id="servicos" aria-labelledby="servicos-titulo">
-          <div className="section-heading"><div><p className="section-number">03 / SERVIÇOS</p><h2 id="servicos-titulo">Áreas de solução.</h2></div><p className="section-intro">Frentes propostas para atuação em projetos. O escopo de cada serviço será definido conforme a necessidade e a disponibilidade.</p></div>
-          <div className="services-grid">
-            {services.map(service => <article className="service" key={service.title}><h3>{service.title}</h3><p>{service.description}</p><ul className="tag-list" aria-label={`Tecnologias e temas de ${service.title}`}>{service.tags.map(tag => <li key={tag}>{tag}</li>)}</ul></article>)}
-          </div>
+        <section className="container section" id="servicos" aria-labelledby="services-title">
+          <div className="section-label"><span>04 / SERVIÇOS</span><span>Necessidade → escopo → solução</span></div>
+          <div className="section-heading"><h2 id="services-title">Sua necessidade.<br /><em>Um escopo claro.</em></h2><p>Frentes de serviço para projetos tecnológicos. Prazo, entregáveis e responsabilidades são definidos antes da execução.</p></div>
+          <div className="services-list">{services.map((service, index) => <article className="service" key={service.title}><span className="service-index">0{index + 1}</span><h3>{service.title}</h3><div><p>{service.description}</p><p className="service-scope">{service.scope}</p></div><span className="service-arrow" aria-hidden="true">↗</span></article>)}</div>
         </section>
 
-        <section className="container section" id="projetos" aria-labelledby="projetos-titulo">
-          <div className="section-heading"><div><p className="section-number">04 / PORTFÓLIO</p><h2 id="projetos-titulo">Projetos em preparação</h2></div><p className="section-intro">O espaço para conhecer os problemas, as decisões técnicas e as contribuições de cada projeto.</p></div>
-          <div className="empty-projects"><span className="project-mark" aria-hidden="true">{'{ }'}</span><div><h3>Casos reais, contexto e contribuição.</h3><p>Os projetos serão apresentados após seleção e autorização para divulgação. Nenhum caso, cliente ou resultado profissional foi incluído nesta versão.</p></div></div>
-        </section>
-
-        <section className="container section contact" id="contato" aria-labelledby="contato-titulo">
-          <div><p className="section-number">05 / CONTATO</p><h2 id="contato-titulo">O próximo passo<br />começa com uma conversa.</h2><p className="section-intro">Oportunidades em tecnologia e projetos de soluções empresariais.</p></div>
-          <div className="contact-note"><strong>Canal de contato em definição.</strong><p>Os links profissionais e o canal de atendimento serão disponibilizados após confirmação dos dados públicos.</p></div>
-        </section>
+        <section className="container section contact" id="contato" aria-labelledby="contact-title"><div className="section-label"><span>05 / CONTATO</span><span>O próximo passo</span></div><div className="contact-content"><p className="eyebrow">Conversas com contexto</p><h2 id="contact-title">Toda boa solução<br />começa com uma<br /><em>boa pergunta.</em></h2><p>Uma oportunidade em tecnologia ou um desafio de negócio?<br />O ponto de partida é entender o que precisa ser resolvido.</p><a className="text-link" href="#servicos">Conhecer os escopos de serviço <span aria-hidden="true">↗</span></a></div><span className="contact-orbit" aria-hidden="true" /></section>
       </main>
-      <footer><div className="container footer-inner"><p>Portfólio profissional · Banco de Dados & Infraestrutura</p><a href="#inicio">Voltar ao início ↑</a></div></footer>
+      <footer className="container footer-inner"><a className="brand footer-brand" href="#inicio">Portfólio pessoal<span>Dados & Infraestrutura</span></a><p>Banco de Dados · Infraestrutura · Soluções Tecnológicas</p><a className="back-top" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a></footer>
     </>
   )
 }

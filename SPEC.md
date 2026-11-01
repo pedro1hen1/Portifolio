@@ -1,46 +1,42 @@
-# Fundação do portfólio
+﻿# Especificação — Sprint 02
 
-## Escopo autorizado
+## Escopo
 
-Site público em português, destinado a recrutadores de TI e potenciais clientes.
-Posicionamento fornecido: Especialista em Banco de Dados e Infraestrutura | Desenvolvimento de Soluções Tecnológicas.
-Implementação autorizada após o relatório da Missão 00. Git será inicializado depois do código, com Main e develop.
+Reformulação Tech Editorial Premium de um portfólio para recrutadores e clientes. Preservar React, TypeScript, Vite e CSS nativo. Sem deploy, credenciais, migração de stack ou dados profissionais inventados.
 
-## Arquitetura
-
-React, TypeScript estrito, Vite e CSS nativo. Conteúdo local tipado; página única, sem backend, formulário, rastreamento ou fontes externas.
-O projeto é independente de Sites e não inclui deploy. Versões exatas e dependências transitivas são registradas no lockfile.
-Sem SSR: reavaliar pré-renderização se SEO se tornar prioridade.
+Posicionamento: Especialista em Banco de Dados e Infraestrutura | Desenvolvimento de Soluções Tecnológicas.
 
 ## Contrato visual
 
-Hierarquia editorial: apresentação, sobre, competências, serviços, projetos, contato.
-Fundo claro e texto escuro; azul principal e painel técnico escuro. Tipografia do sistema.
-Ação principal: explorar competências; ação secundária: acessar a seção de contato.
-Navegação visível que quebra linhas em telas pequenas, sem menu que dependa de JavaScript.
-Estados pendentes de projetos e contato explícitos. Sem métricas, depoimentos, foto ou currículo fictícios.
-Responsividade a partir de 320px, foco visível, link de salto e movimento reduzido.
+- Grafite `#0B0E14`, superfície `#19222E`, borda `#303743`, texto `#F3F4F6`, texto secundário `#9BA6B6` e acento `#54C6C0`.
+- Tokens semânticos para cores, fontes e espaçamento. Títulos Manrope variável local; corpo e detalhes com fontes do sistema.
+- Hero editorial com CTA de projetos e CTA de experiência. Sem logo genérico de código.
+- Moldura tipográfica reservada para fotografia pessoal, explicitamente sem pessoa fictícia.
+- Navegação sempre visível e com quebra de linhas no celular; não há necessidade de menu JavaScript.
+- Sobre, linha do tempo com conteúdo verificável, quatro grupos de competências, estudo de caso reutilizável, serviços e contato.
+- Campos editoriais pendentes ficam na documentação e não no conteúdo público.
 
-## Critérios de aceite
+## Conteúdo
 
-- Uma única h1 e seções semânticas identificadas.
-- Competências limitadas às informadas pelo usuário.
-- Links internos válidos e navegação por teclado funcional.
-- Sem contatos inventados, segredos ou dados corporativos.
-- Sem rolagem horizontal em 320, 768, 1024 e 1440px.
-- Nenhuma violação automatizada WCAG A/AA nas regras executadas pelo axe.
-- Build, lint e testes concluídos.
+A única experiência e o único estudo de caso verificáveis são o desenvolvimento deste site, identificado como projeto autoral em desenvolvimento. Captura da Sprint 01 identificada como tal.
+Não publicar iniciativas planejadas sem conteúdo aprovado. Não usar nome, e-mail ou telefone derivados de configurações privadas.
+A identidade pessoal e o contato aguardam informação autorizada; não promover a Main se o requisito obrigatório de nome ou iniciais continuar pendente.
 
-## Verificação
+## Arquitetura
 
-`npm.cmd run build`, `npm.cmd run lint`, `npm.cmd test`.
-Testes de integração em Chromium com Playwright e axe, próximos do fluxo real.
-CSS com tokens semânticos, componentes em PascalCase, conteúdo separado em TypeScript.
-Não adicionar testes unitários sem lógica própria que justifique essa camada.
+`src/App.tsx` compõe as seções. Conteúdo tipado em `src/content/portfolio.ts`; componentes de estudo de caso e retrato em `src/components/`. CSS nativo em `src/styles.css`.
+Página única com âncoras, sem backend, roteador de caminhos, analytics, cookies de rastreamento ou formulário. Base `/` para o domínio raiz. Assets estáticos locais e CSP restritiva preparada em `public/_headers`.
 
-## Limites e pendências
+## Validação
 
-Nome público, biografia, experiências, projetos, certificações, currículo, contato e domínio aguardam confirmação.
-Manter noindex até revisão; isso não é controle de acesso.
-Não publicar o site nem configurar domínio nesta etapa.
-Não coletar ou incluir informações privadas obtidas da configuração Git no conteúdo do site.
+Executar `npm.cmd ci`, `npm.cmd run lint`, `npm.cmd run build` e `npm.cmd test`.
+Playwright testa o preview compilado: teclado, foco, links, cinco larguras (320/375/768/1024/1440), redução de movimento, WCAG A/AA com axe e carregamento de assets sob CSP.
+Revisar screenshots desktop/mobile e registrar o commit de origem. Não confundir axe com conformidade completa ou preview Vite com execução na Cloudflare.
+
+## Git
+
+Inspecionar e atualizar referências remotas antes do trabalho. Não sobrescrever alterações de terceiros. Implementar, validar e publicar develop; promover por fast-forward para Main somente com os requisitos atendidos e referências remotas esperadas. Não usar force push nem alterar a branch padrão.
+
+## Limites
+
+Não publicar, não configurar serviços externos, não inventar histórico, foto, projetos ou contatos. Preservar noindex no HTML e nos cabeçalhos até aprovação do conteúdo. Noindex não protege acesso.
