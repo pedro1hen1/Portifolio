@@ -1,36 +1,36 @@
-﻿# Evidências visuais — Sprint 05
+﻿# Evidências visuais — Sprint 06
 
-Capturas reais do build compilado em Chromium/Windows. Código da interface: `13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15`. O commit posterior acrescenta apenas documentação e evidências.
+Build compilado em Chromium/Windows, código da interface `6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac`. O commit posterior acrescenta documentação e evidências, sem alterar a interface.
 
-[Manifesto](./metadata.json): data, ambiente, resoluções, commit e deslocamentos observados. A foto oficial permanece intacta.
+[Manifesto](./metadata.json): data, ambiente, idiomas, temas, viewport e dimensões exatas dos PNGs. Desktop 1440×1000; celular touch 375×900. Capturas estáticas usam movimento reduzido; o vídeo usa movimento permitido em contexto de teste. Isso não altera as preferências do computador do visitante.
 
-| Evidência | Viewport | Arquivo |
+| Combinação | Página desktop | Página mobile | Hero desktop | Hero mobile |
+| --- | --- | --- | --- | --- |
+| PT-BR + Dark | [Desktop](./sprint06/pt-BR-dark-desktop.png) | [Mobile](./sprint06/pt-BR-dark-mobile.png) | [Hero](./sprint06/pt-BR-dark-desktop-hero.png) | [Hero](./sprint06/pt-BR-dark-mobile-hero.png) |
+| PT-BR + Light | [Desktop](./sprint06/pt-BR-light-desktop.png) | [Mobile](./sprint06/pt-BR-light-mobile.png) | [Hero](./sprint06/pt-BR-light-desktop-hero.png) | [Hero](./sprint06/pt-BR-light-mobile-hero.png) |
+| EN + Dark | [Desktop](./sprint06/en-US-dark-desktop.png) | [Mobile](./sprint06/en-US-dark-mobile.png) | [Hero](./sprint06/en-US-dark-desktop-hero.png) | [Hero](./sprint06/en-US-dark-mobile-hero.png) |
+| EN + Light | [Desktop](./sprint06/en-US-light-desktop.png) | [Mobile](./sprint06/en-US-light-mobile.png) | [Hero](./sprint06/en-US-light-desktop-hero.png) | [Hero](./sprint06/en-US-light-mobile-hero.png) |
+
+## Componentes e comparação
+
+- Hero: [Sprint 05](./sprint05/hero-rest.png) → [Sprint 06 Dark](./sprint06/pt-BR-dark-desktop-hero.png) e [Light](./sprint06/pt-BR-light-desktop-hero.png).
+- Minha atuação: [estática](./sprint06/areas-static.png) e [interativa](./sprint06/areas-interactive.png).
+- Carrossel: [Portfólio](./sprint06/project-01.png), [Obsidian](./sprint06/project-02.png), [Jarvis](./sprint06/project-03.png).
+- [Cabeçalho e navegação mobile](./sprint06/mobile-navigation.png).
+- [Vídeo real — idioma, tema, movimento e projetos](./sprint06/experience.webm).
+
+O vídeo alterna PT-BR para EN, Dark para Light, movimenta o cursor no Hero, aguarda o repouso, navega aos projetos 02 e 03, retorna por teclado e volta ao topo. O cursor nativo pode não aparecer na captura WebM; nenhum cursor artificial foi desenhado. As mudanças de estado e o movimento real aparecem na gravação.
+
+Jarvis usa uma ilustração conceitual identificada, não uma captura de aplicativo funcional. Obsidian usa screenshot autêntico do site público em 01/11/2026. A fotografia oficial permanece sem alterações faciais ou edição dos arquivos.
+
+## Histórico preservado
+
+| Sprint | Desktop | Mobile |
 | --- | --- | --- |
-| Desktop atual, página inteira | 1440×1000 | [Desktop](./desktop.png) |
-| Mobile touch atual, página inteira | 375×900 | [Mobile](./mobile.png) |
-| Hero em movimento | 1440×1000 | [Ativo](./sprint05/hero-active.png) |
-| Hero após saída do cursor | 1440×1000 | [Repouso](./sprint05/hero-rest.png) |
-| Projeto em hover | 1440×1000 | [Hover](./sprint05/project-hover.png) |
-| Link do projeto após Tab | 1440×1000 | [Teclado](./sprint05/project-keyboard.png) |
-| Vídeo completo da interação | 1440×1000 | [DataFlow e teclado — WebM](./sprint05/dataflow-keyboard.webm) |
-| Sprint 04 — comparação | Desktop/mobile | [Desktop](./sprint04/desktop.png), [mobile](./sprint04/mobile.png), [manifesto](./sprint04/metadata.json) |
-| Sprint 03 | Desktop/mobile | [Desktop](./sprint03/desktop.png), [mobile](./sprint03/mobile.png) |
-| Sprint 02 | Desktop/mobile | [Desktop](./sprint02/desktop.png), [mobile](./sprint02/mobile.png) |
-| Sprint 01 | Desktop/mobile | [Desktop](./sprint01/desktop.png), [mobile](./sprint01/mobile.png) |
+| 05 | [Desktop](./sprint05/desktop.png) | [Mobile](./sprint05/mobile.png) |
+| 04 | [Desktop](./sprint04/desktop.png) | [Mobile](./sprint04/mobile.png) |
+| 03 | [Desktop](./sprint03/desktop.png) | [Mobile](./sprint03/mobile.png) |
+| 02 | [Desktop](./sprint02/desktop.png) | [Mobile](./sprint02/mobile.png) |
+| 01 | [Desktop](./sprint01/desktop.png) | [Mobile](./sprint01/mobile.png) |
 
-## Como avaliar o vídeo
-
-1. O cursor entra no Hero e percorre a apresentação da esquerda para a direita. A constelação acompanha com suavização; foram observados -16,8 a +16,8px nesses pontos.
-2. O cursor sai pelo topo e a constelação volta ao repouso.
-3. A página vai ao projeto; hover destaca a borda e desloca apenas a imagem em 6px.
-4. Shift+Tab e Tab demonstram o foco de teclado no link, com contorno visível e o mesmo reveal.
-
-O cursor nativo pode não aparecer no arquivo WebM capturado pelo navegador; não foi desenhado um cursor artificial. O deslocamento e os estados reais aparecem no vídeo e nas capturas.
-
-## Comparação com a Sprint 04
-
-Título concreto substitui o slogan. Experiência ganha seção e navegação próprias; a barra redundante foi removida. Competências distinguem especialidade declarada de ferramentas demonstradas; os casos usam Problema, O que foi desenvolvido e Minha contribuição. O contato deixa de retornar para Serviços, mas permanece sem canal autorizado.
-
-O DataFlow ganha moldura, contraste e instrução contextual; mobile/touch não mostra decoração vazia. Reduced motion mantém composição estática em desktop elegível e desativa reveal. Fotos, imagens de projetos e status reais foram preservados.
-
-Inspeção visual e testes técnicos não equivalem à aprovação estética/editorial do proprietário. Nome/assinatura, experiências reais, canais e currículo ainda precisam ser confirmados antes da divulgação como versão final. Main e Cloudflare não foram alteradas.
+Os aliases desktop.png/mobile.png na raiz mostram PT-BR Dark atual. Aprovação visual/editorial deve ser feita pelo proprietário. Não confundir capturas e testes com autorização de promoção ou publicação. A Sprint 06 permanece exclusivamente na develop.

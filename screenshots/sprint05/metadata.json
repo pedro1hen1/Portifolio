@@ -1,0 +1,61 @@
+{
+  "sprint": 5,
+  "sourceCommit": "13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15",
+  "capturedAt": "2026-11-01T16:45:13.116Z",
+  "browser": "Chromium / Playwright 1.64.1 / Windows x64 / Node v24.20.0",
+  "source": "Vite preview compiled build http://127.0.0.1:5173/",
+  "fullPage": true,
+  "captures": [
+    {
+      "file": "screenshots/sprint05/desktop.png",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "touch": false,
+      "image": {
+        "width": 1440,
+        "height": 5515
+      }
+    },
+    {
+      "file": "screenshots/sprint05/mobile.png",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "touch": true,
+      "image": {
+        "width": 375,
+        "height": 8114
+      }
+    }
+  ],
+  "video": {
+    "file": "screenshots/sprint05/dataflow-keyboard.webm",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "stages": [
+      "pointer entry",
+      "left-right sweep",
+      "return to rest",
+      "project hover",
+      "Shift+Tab then Tab to action"
+    ],
+    "observedHorizontalOffsets": [
+      -16.8,
+      16.8,
+      -16.8,
+      16.8
+    ]
+  },
+  "screens": [
+    "screenshots/sprint05/hero-active.png",
+    "screenshots/sprint05/hero-rest.png",
+    "screenshots/sprint05/project-hover.png",
+    "screenshots/sprint05/project-keyboard.png"
+  ],
+  "consoleErrors": []
+}

@@ -1,61 +1,148 @@
 {
-  "sprint": 5,
-  "sourceCommit": "13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15",
-  "capturedAt": "2026-11-01T16:45:13.116Z",
+  "sprint": 6,
+  "sourceCommit": "6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac",
+  "capturedAt": "2026-11-01T18:18:50.506Z",
   "browser": "Chromium / Playwright 1.64.1 / Windows x64 / Node v24.20.0",
   "source": "Vite preview compiled build http://127.0.0.1:5173/",
   "fullPage": true,
   "captures": [
     {
-      "file": "screenshots/desktop.png",
+      "file": "screenshots/sprint06/pt-BR-dark-desktop.png",
+      "language": "pt-BR",
+      "theme": "dark",
       "viewport": {
         "width": 1440,
         "height": 1000
       },
       "touch": false,
+      "reducedMotion": "reduce",
       "image": {
         "width": 1440,
-        "height": 5515
+        "height": 5653
       }
     },
     {
-      "file": "screenshots/mobile.png",
+      "file": "screenshots/sprint06/pt-BR-dark-mobile.png",
+      "language": "pt-BR",
+      "theme": "dark",
       "viewport": {
         "width": 375,
         "height": 900
       },
       "touch": true,
+      "reducedMotion": "reduce",
       "image": {
         "width": 375,
-        "height": 8114
+        "height": 8725
+      }
+    },
+    {
+      "file": "screenshots/sprint06/pt-BR-light-desktop.png",
+      "language": "pt-BR",
+      "theme": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "touch": false,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 1440,
+        "height": 5653
+      }
+    },
+    {
+      "file": "screenshots/sprint06/pt-BR-light-mobile.png",
+      "language": "pt-BR",
+      "theme": "light",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "touch": true,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 375,
+        "height": 8725
+      }
+    },
+    {
+      "file": "screenshots/sprint06/en-US-dark-desktop.png",
+      "language": "en-US",
+      "theme": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "touch": false,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 1440,
+        "height": 5579
+      }
+    },
+    {
+      "file": "screenshots/sprint06/en-US-dark-mobile.png",
+      "language": "en-US",
+      "theme": "dark",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "touch": true,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 375,
+        "height": 8442
+      }
+    },
+    {
+      "file": "screenshots/sprint06/en-US-light-desktop.png",
+      "language": "en-US",
+      "theme": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "touch": false,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 1440,
+        "height": 5579
+      }
+    },
+    {
+      "file": "screenshots/sprint06/en-US-light-mobile.png",
+      "language": "en-US",
+      "theme": "light",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "touch": true,
+      "reducedMotion": "reduce",
+      "image": {
+        "width": 375,
+        "height": 8442
       }
     }
   ],
   "video": {
-    "file": "screenshots/sprint05/dataflow-keyboard.webm",
+    "file": "screenshots/sprint06/experience.webm",
     "viewport": {
       "width": 1440,
       "height": 1000
     },
+    "reducedMotion": "no-preference",
     "stages": [
-      "pointer entry",
-      "left-right sweep",
+      "PT-BR to EN",
+      "Dark to Light",
+      "Hero pointer motion",
       "return to rest",
-      "project hover",
-      "Shift+Tab then Tab to action"
-    ],
-    "observedHorizontalOffsets": [
-      -16.8,
-      16.8,
-      -16.8,
-      16.8
+      "project 02 then 03",
+      "keyboard previous",
+      "back to top and rest"
     ]
   },
-  "screens": [
-    "screenshots/sprint05/hero-active.png",
-    "screenshots/sprint05/hero-rest.png",
-    "screenshots/sprint05/project-hover.png",
-    "screenshots/sprint05/project-keyboard.png"
-  ],
   "consoleErrors": []
 }

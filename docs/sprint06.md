@@ -128,3 +128,11 @@ O primeiro build medido chegou a LCP 2.572ms/2.392ms e carregava as duas captura
 Custos medianos nativos medidos: troca PT→EN 10,20ms de script, Dark→Light 1,99ms, primeiro→segundo projeto 21,04ms. São amostras com overhead da automação, não tempo percebido garantido ou INP. A rede inicial final contém somente bootstrap, JS/CSS, retrato e fonte; as capturas carregam na aproximação dos projetos. O aumento de carregamento deve entrar no orçamento de performance antes de promover a produção.
 
 Fontes técnicas: [react-i18next hooks](https://react.i18next.com/latest/using-with-hooks), [scrollend](https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollend_event). Estados dos projetos vieram dos READMEs/branches consultados e do site público, sem divulgação dos fontes privados. A revisão do código cobriu correção, legibilidade, arquitetura, segurança e performance; os limites de laboratório e dados pendentes permanecem explícitos.
+
+## Evidências visuais e Git
+
+Oito capturas de página inteira (PT-BR/EN × Dark/Light × desktop/mobile), oito vistas do Hero, três cards, atuação estática/interativa, navegação mobile e vídeo real foram capturados sobre `6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac`. [Galeria](../screenshots/README.md) e [manifesto](../screenshots/metadata.json) registram ambiente e resolução. As capturas foram inspecionadas; a comparação com a Sprint 05 foi preservada. O vídeo comprova estados reais, sem render conceitual usado como prova.
+
+Consulta adicional estática no Jarvis develop confirmou o provedor fake e o renderer de chat (blobs `7e6e6a86def9649f32d3b70555acbfc227800256` e `380c7b3a5cea0861fb3862bf727e05ecf88b692a`). Não foi executado o aplicativo desktop nesta missão nem publicado seu código-fonte.
+
+Main remota preservada em `12bdbc1e6587afc88f1824330942510074349635`. A entrega final informa a SHA verificada da develop após o envio. Não houve force push, alteração de branch padrão, promoção, deploy ou configuração Cloudflare.
