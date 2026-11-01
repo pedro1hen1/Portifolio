@@ -49,8 +49,9 @@ test('tema segue sistema, respeita escolha manual e persiste', async ({ page }) 
 test('carrossel chega aos três projetos sem autoplay ou foco em slides inativos', async ({ page }) => {
   await page.goto('/')
   const carousel = page.locator('.project-carousel')
+  await carousel.scrollIntoViewIfNeeded()
   await expect(carousel.getByRole('status')).toHaveText('01 / 03')
-  await expect(carousel.getByRole('button', { name: 'Projeto anterior' })).toBeDisabled()
+  await expect(carousel.getByRole('button', { name: 'Projeto anterior' })).toHaveAttribute('aria-disabled', 'true')
   const next = carousel.getByRole('button', { name: 'Próximo projeto' })
   await next.click()
   await expect(carousel.getByRole('status')).toHaveText('02 / 03')
@@ -59,7 +60,7 @@ test('carrossel chega aos três projetos sem autoplay ou foco em slides inativos
   await next.focus()
   await page.keyboard.press('ArrowRight')
   await expect(carousel.getByRole('status')).toHaveText('03 / 03')
-  await expect(next).toBeDisabled()
+  await expect(next).toHaveAttribute('aria-disabled', 'true')
   await expect(carousel.getByRole('heading', { name: 'Jarvis Desktop' })).toBeVisible()
   await expect(carousel).toContainText('Ilustração conceitual')
   await carousel.getByRole('button', { name: 'Projeto anterior' }).click()
@@ -75,6 +76,7 @@ test('quatro combinações de idioma e tema preservam acessibilidade e layout', 
     if (language === 'en-US') await page.getByRole('button', { name: 'English' }).click()
     await page.locator('select').selectOption(theme)
     await page.evaluate(() => document.fonts.ready)
+    await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
     for (let slide = 0; slide < 3; slide++) {
       const result = await new AxeBuilder({ page }).analyze()
       expect(result.violations).toEqual([])
@@ -123,18 +125,28 @@ test('carrossel responde a gesto touch preservando atuação estática', async (
     await expect(page.locator('.carousel-controls [role="status"]')).toHaveText('02 / 03')
     await page.locator('.carousel-controls button').first().tap()
     await expect(page.locator('.carousel-controls [role="status"]')).toHaveText('01 / 03')
-    const bounds = (await page.locator('.carousel-track').boundingBox())!
+    await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+    const bounds = (await page.locator('.carousel-viewport').boundingBox())!
     const y = Math.min(bounds.y + 100, 750)
     const cdp = await context.newCDPSession(page)
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 310, y }] })
-    for (let step = 1; step <= 15; step++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 310 - step * 17, y }] })
+    for (let step = 1; step <= 15; step++) {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 310 - step * 17, y }] })
+      await page.waitForTimeout(16)
+    }
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
     await expect(page.locator('.carousel-controls [role="status"]')).toHaveText('02 / 03')
-    await expect.poll(() => page.locator('.carousel-track').evaluate(track => Math.abs(track.scrollLeft - (track.children[1] as HTMLElement).offsetLeft))).toBeLessThan(1)
+    await expect.poll(() => page.locator('.carousel-viewport').evaluate(viewport => Math.abs(viewport.children[0].children[1].getBoundingClientRect().left - viewport.getBoundingClientRect().left))).toBeLessThan(1)
     await page.evaluate(() => new Promise<void>(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))))
     await cdp.detach()
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
-    // shortcut: raw CDP swipe suppresses later compatibility clicks here; validate tap-after-swipe on a physical touchscreen.
+    await page.locator('.carousel-controls button').last().tap()
+    await expect(page.locator('.carousel-controls [role="status"]')).toHaveText('03 / 03')
+    await page.locator('.carousel-controls button').first().tap()
+    await expect(page.locator('.carousel-controls [role="status"]')).toHaveText('02 / 03')
+    await page.route('https://obsidian-chess-lab.pitterller.workers.dev/', route => route.fulfill({ body: '<h1>Demo navigation target</h1>' }))
+    await page.locator('.project-slide[aria-hidden="false"]').getByRole('link', { name: 'Acessar aplicação' }).tap()
+    await expect(page).toHaveURL('https://obsidian-chess-lab.pitterller.workers.dev/')
   } finally { await context.close() }
 })
 
@@ -152,7 +164,7 @@ test('sem JavaScript apresenta fallback honesto dos três projetos', async ({ br
 test('capturas dos projetos não disputam o carregamento inicial do Hero', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 })
   const captures: string[] = []
-  page.on('request', request => { if (/portfolio-foundation|obsidian-chess-lab\.png/.test(request.url())) captures.push(request.url()) })
+  page.on('request', request => { if (/portfolio-experience|obsidian-chess-lab\.png/.test(request.url())) captures.push(request.url()) })
   await page.goto('/', { waitUntil: 'networkidle' })
   expect(captures).toEqual([])
   await page.locator('.carousel-toolbar').scrollIntoViewIfNeeded()

@@ -111,6 +111,8 @@ test('destaca o projeto por hover e foco com ação real e alvo estável', async
   await page.evaluate(() => document.fonts.ready)
   const card = page.locator('.project-slide[aria-hidden="false"] .interactive-project-card')
   const action = card.getByRole('link', { name: 'Ver captura da interface' })
+  await card.scrollIntoViewIfNeeded()
+  await expect(page.locator('.carousel-controls button').last()).toBeEnabled()
   await expect(action).toBeVisible()
   const position = await action.evaluate(link => [(link as HTMLAnchorElement).offsetLeft, (link as HTMLAnchorElement).offsetTop])
   await card.hover()

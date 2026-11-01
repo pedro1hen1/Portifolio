@@ -34,7 +34,8 @@
     "slide": "Projeto",
     "instructions": "Explore pelas setas, pelo teclado ou deslizando no celular.",
     "carouselRole": "carrossel",
-    "slideRole": "projeto"
+    "slideRole": "projeto",
+    "details": "Contexto e minha contribuição"
   },
   "status": {
     "published": "Publicado / em evolução",
@@ -187,11 +188,11 @@
         ],
         "status": "published",
         "image": {
-          "src": "/images/portfolio-foundation.png",
-          "alt": "Captura autêntica da versão inicial deste portfólio em desktop",
-          "caption": "Fundação do projeto · Sprint 01 · Captura real da interface",
+          "src": "/images/portfolio-experience.png",
+          "alt": "Captura autêntica do Portfólio Profissional na Sprint 06.",
+          "caption": "Interface real · Sprint 06 · 6c2a6e2",
           "width": 1440,
-          "height": 3108
+          "height": 1000
         },
         "summary": "React, TypeScript e Vite para uma apresentação profissional acessível."
       },

@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test'
 const phase = process.argv[2]
 assert.ok(['before', 'after'].includes(phase), 'Use: node scripts/measure-dataflow.mjs before|after')
 const directory = process.argv[3] || 'docs/performance-sprint04'
-assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05', 'docs/performance-sprint06'].includes(directory), 'Use a sprint performance directory')
+assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05', 'docs/performance-sprint06', 'docs/performance-sprint06-1'].includes(directory), 'Use a sprint performance directory')
 fs.mkdirSync(directory, { recursive: true })
 const browser = await chromium.launch()
 const rows = []

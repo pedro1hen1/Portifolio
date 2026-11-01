@@ -5,6 +5,8 @@ import { chromium } from 'playwright'
 
 const browser = await chromium.launch()
 const samples = []
+const output = process.argv[2] || 'docs/performance-sprint06'
+assert.ok(['docs/performance-sprint06', 'docs/performance-sprint06-1'].includes(output))
 try {
   for (let run = 1; run <= 3; run++) {
     const context = await browser.newContext({ viewport: { width: 1440, height: 1000 }, colorScheme: 'dark' })
@@ -34,6 +36,9 @@ try {
       await page.getByLabel('Theme', { exact: true }).selectOption('light')
       assert.equal(await page.locator('html').getAttribute('data-theme'), 'light')
     })
+    await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+    await page.locator('.carousel-controls button').last().waitFor({ state: 'visible' })
+    await page.waitForFunction(() => !document.querySelector('.carousel-controls button:last-child').disabled)
     await measure('carousel-first-to-second', async () => {
       await page.getByRole('button', { name: 'Next project' }).click()
       await page.waitForFunction(() => document.querySelector('.carousel-controls [role="status"]').textContent === '02 / 03')
@@ -49,5 +54,5 @@ const resources = ['pt-BR', 'en-US'].map(locale => {
   const data = fs.readFileSync(`src/locales/${locale}.json`)
   return { locale, sourceBytes: data.length, sourceGzipBytes: gzipSync(data).length }
 })
-fs.writeFileSync('docs/performance-sprint06/feature-costs.json', JSON.stringify({ measuredAt: new Date().toISOString(), conditions: 'Chromium, native CPU/network, 3 fresh contexts. Script/task costs include automation overhead and rendering; not INP. JSON source gzip is not an isolated production bundle contribution.', samples, resources }, null, 2))
+fs.writeFileSync(`${output}/feature-costs.json`, JSON.stringify({ measuredAt: new Date().toISOString(), conditions: 'Chromium, native CPU/network, 3 fresh contexts. Script/task costs include automation overhead and rendering; not INP. JSON source gzip is not an isolated production bundle contribution.', samples, resources }, null, 2))
 console.log(JSON.stringify(samples.filter(sample => sample.scriptMs !== undefined)))

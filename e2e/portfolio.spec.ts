@@ -18,6 +18,7 @@ test('apresenta a identidade técnica e permite navegar por teclado', async ({ p
   await expect(page.locator('#projetos')).toBeInViewport()
   await expect(page.getByRole('article', { name: 'Portfólio profissional' })).toContainText('Publicado / em evolução')
   const caseStudy = page.getByRole('article', { name: 'Portfólio profissional' })
+  await caseStudy.locator('summary').click()
   await expect(caseStudy.getByRole('heading', { name: 'Problema' })).toBeVisible()
   await expect(caseStudy.getByRole('heading', { name: 'O que foi desenvolvido', exact: true })).toBeVisible()
   await expect(caseStudy.getByRole('heading', { name: 'Minha contribuição' })).toBeVisible()

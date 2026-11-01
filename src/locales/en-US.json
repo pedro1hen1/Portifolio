@@ -34,7 +34,8 @@
     "slide": "Project",
     "instructions": "Use the arrows, keyboard or swipe on your phone to explore.",
     "carouselRole": "carousel",
-    "slideRole": "slide"
+    "slideRole": "slide",
+    "details": "Context and my involvement"
   },
   "status": {
     "published": "Published / evolving",
@@ -188,11 +189,11 @@
         ],
         "status": "published",
         "image": {
-          "src": "/images/portfolio-foundation.png",
-          "alt": "Authentic screenshot of the first desktop version of this portfolio.",
-          "caption": "Project foundation · Sprint 01 · actual interface screenshot",
+          "src": "/images/portfolio-experience.png",
+          "alt": "Authentic screenshot of the Professional Portfolio in Sprint 06.",
+          "caption": "Actual interface · Sprint 06 · 6c2a6e2",
           "width": 1440,
-          "height": 3108
+          "height": 1000
         }
       },
       {
