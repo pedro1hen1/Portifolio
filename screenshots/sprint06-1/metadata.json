@@ -1,0 +1,113 @@
+{
+  "sourceCommit": "5ec9b2b1ad10a35c441c6d6c4b21972b974fc683",
+  "capturedAt": "2026-11-01T20:45:31.093Z",
+  "environment": "Windows, Node 24, Playwright Chromium, Vite compiled preview 5173",
+  "originalScreenshot": "Sprint 06 / 6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac",
+  "captures": [
+    {
+      "language": "pt-BR",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "files": [
+        "pt-BR-dark-desktop-hero.png",
+        "pt-BR-dark-desktop-carousel.png"
+      ]
+    },
+    {
+      "language": "pt-BR",
+      "theme": "dark",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "files": [
+        "pt-BR-dark-mobile-hero.png",
+        "pt-BR-dark-mobile-carousel.png"
+      ]
+    },
+    {
+      "language": "pt-BR",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "files": [
+        "pt-BR-light-desktop-hero.png",
+        "pt-BR-light-desktop-carousel.png"
+      ]
+    },
+    {
+      "language": "pt-BR",
+      "theme": "light",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "files": [
+        "pt-BR-light-mobile-hero.png",
+        "pt-BR-light-mobile-carousel.png"
+      ]
+    },
+    {
+      "language": "en-US",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "files": [
+        "en-US-dark-desktop-hero.png",
+        "en-US-dark-desktop-carousel.png"
+      ]
+    },
+    {
+      "language": "en-US",
+      "theme": "dark",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "files": [
+        "en-US-dark-mobile-hero.png",
+        "en-US-dark-mobile-carousel.png"
+      ]
+    },
+    {
+      "language": "en-US",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "files": [
+        "en-US-light-desktop-hero.png",
+        "en-US-light-desktop-carousel.png"
+      ]
+    },
+    {
+      "language": "en-US",
+      "theme": "light",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      },
+      "files": [
+        "en-US-light-mobile-hero.png",
+        "en-US-light-mobile-carousel.png"
+      ]
+    }
+  ],
+  "touchEvidence": "Chromium emulation via CDP; not a physical device test"
+}

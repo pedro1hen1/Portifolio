@@ -84,3 +84,9 @@ Custo de script para avançar do primeiro ao segundo projeto: mediana 6,65 ms ne
 Arquivos brutos: [antes](performance-sprint06-1/before.json), [depois](performance-sprint06-1/after.json), [protótipo antecipado](performance-sprint06-1/after-eager.json), [custos e rede](performance-sprint06-1/feature-costs.json), [auditoria completa](performance-sprint06-1/dependency-audit.json), [produção](performance-sprint06-1/production-audit.json). Traces de interação comprimidos estão no mesmo diretório. Os hashes dos assets identificam exatamente os builds medidos; o HEAD registrado nas medições anteriores ao commit aponta o ponto de partida, não uma alegação de árvore limpa.
 
 Há um risco residual de carregamento a avaliar no ambiente publicado após aprovação: LCP de laboratório ainda acima do baseline. Esta entrega é candidata a revisão, não autorização de produção.
+
+## Versionamento e evidências finais
+
+Implementação: `930a416e0bfc002f0d613198b735cc7be22e53f7`. Ajuste do script de captura e origem das evidências: `5ec9b2b` (SHA completa nos metadados). As evidências foram geradas desse build sem alterações adicionais na interface. O commit seguinte adiciona apenas documentação e arquivos de evidência.
+
+Foram gerados 16 screenshots das quatro combinações em desktop/mobile, três capturas individuais de projeto e dois vídeos reais: desktop e touch emulado. Revisão visual das imagens conferiu foto Dark/Light, cards dos três projetos e composição mobile. Main permanece na SHA `12bdbc1e6587afc88f1824330942510074349635`. A SHA remota final da develop acompanha o relatório de entrega na conversa, após push sem force e conferência das referências.

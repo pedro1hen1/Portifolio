@@ -1,4 +1,6 @@
-﻿# Evidências visuais — Sprint 06
+Entrega atual: [Missao 06.1 - carrossel, fotografia e videos](./sprint06-1/README.md).
+
+# Evidências visuais — Sprint 06
 
 Build compilado em Chromium/Windows, código da interface `6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac`. O commit posterior acrescenta documentação e evidências, sem alterar a interface.
 
