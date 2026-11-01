@@ -1,20 +1,24 @@
-# Screenshots do portfólio
+﻿# Evidências visuais — Sprint 02
 
-Capturas completas da interface em Chromium, realizadas em 01/11/2026 e correspondentes ao código do commit `790aa86`.
-As imagens foram revisadas durante a validação inicial e preservadas aqui sem alterações.
+Capturas reais do build compilado em Chromium. Código de origem: `7f9e4d1ed54d14f8260be6498932b718fb1c94d2`.
+Data, navegador, viewport e dimensões completas estão no [manifesto](./metadata.json). O commit posterior acrescenta estas evidências e documentação, sem alterar a interface.
 
-| Visualização | Largura da janela | Imagem |
+| Versão | Viewport | Imagem |
 | --- | --- | --- |
-| Desktop | 1440px | [Abrir desktop](./desktop.png) |
-| Celular | 320px | [Abrir celular](./mobile.png) |
+| Sprint 02 — desktop | 1440 × 1000 | [Desktop atual](./desktop.png) |
+| Sprint 02 — celular | 375 × 900 | [Celular atual](./mobile.png) |
+| Sprint 01 — desktop | 1440 × 1000 | [Desktop anterior](./sprint01/desktop.png) |
+| Sprint 01 — celular | 320 × 900 | [Celular anterior](./sprint01/mobile.png) |
 
-## Desktop
+As imagens são de página inteira, por isso sua altura excede o viewport. A versão anterior corresponde ao código `790aa86` e foi preservada para comparação.
 
-![Portfólio em desktop](./desktop.png)
+## Desktop atual
 
-## Celular
+![Portfólio Tech Editorial Premium em desktop](./desktop.png)
 
-![Portfólio em celular](./mobile.png)
+## Celular atual
 
-Estas imagens registram a versão inicial, com projetos, biografia e contato ainda pendentes.
-Atualizar as capturas após mudanças visuais; manter somente conteúdo autorizado para divulgação.
+![Portfólio Tech Editorial Premium em celular](./mobile.png)
+
+As capturas mostram a identidade provisória neutra e a composição reservada para fotografia pessoal. Não há foto fictícia, contato inventado nem produtos apresentados como concluídos.
+Atualizar imagens e manifesto após mudanças visuais. Não incluir dados privados ou conteúdo corporativo sem autorização.
