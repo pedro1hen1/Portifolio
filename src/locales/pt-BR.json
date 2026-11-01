@@ -7,9 +7,28 @@
     "sobre": "Sobre",
     "experiencia": "Experiência",
     "competencias": "Competências",
+    "formacao": "Formação",
     "projetos": "Projetos",
     "servicos": "Serviços",
     "contato": "Contato"
+  },
+  "education": {
+    "title": "Formação e especialização",
+    "label": "Educação e qualificações",
+    "intro": "Formação em sistemas, estudos em dados e desenvolvimento profissional em serviços de TI.",
+    "academic": "Formação acadêmica",
+    "certifications": "Certificações",
+    "training": "Cursos e treinamentos",
+    "validate": "Validar credencial",
+    "categories": { "degree": "Graduação tecnológica", "postgraduate": "Pós-graduação", "certification": "Certificação profissional", "training": "Curso / preparação" },
+    "completion": { "completed": "Concluída", "inProgress": "Em andamento", "planned": "Planejada" },
+    "descriptions": {
+      "ads": "Formação superior na área de desenvolvimento de sistemas.",
+      "data-science": "Área de especialização: Ciência de Dados.",
+      "itil": "Gestão de serviços de tecnologia da informação.",
+      "azure": "Preparação voltada à administração de ambientes Azure.",
+      "sql-server": "Estudos de SQL Server pela plataforma Alura."
+    }
   },
   "language": "Idioma",
   "theme": "Tema",

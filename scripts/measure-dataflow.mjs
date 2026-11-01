@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test'
 const phase = process.argv[2]
 assert.ok(['before', 'after'].includes(phase), 'Use: node scripts/measure-dataflow.mjs before|after')
 const directory = process.argv[3] || 'docs/performance-sprint04'
-assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05', 'docs/performance-sprint06', 'docs/performance-sprint06-1'].includes(directory), 'Use a sprint performance directory')
+assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05', 'docs/performance-sprint06', 'docs/performance-sprint06-1', 'docs/performance-sprint07'].includes(directory), 'Use a sprint performance directory')
 fs.mkdirSync(directory, { recursive: true })
 const browser = await chromium.launch()
 const rows = []
@@ -27,7 +27,12 @@ try {
       await cdp.send('Performance.enable')
       await page.addInitScript(() => {
         window.__loadMetrics = { lcpMs: 0, cls: 0 }
-        new PerformanceObserver(list => { window.__loadMetrics.lcpMs = list.getEntries().at(-1).startTime }).observe({ type: 'largest-contentful-paint', buffered: true })
+        new PerformanceObserver(list => {
+          const entry = list.getEntries().at(-1)
+          window.__loadMetrics.lcpMs = entry.startTime
+          window.__loadMetrics.lcpElement = entry.element?.tagName
+          window.__loadMetrics.lcpUrl = entry.url
+        }).observe({ type: 'largest-contentful-paint', buffered: true })
         new PerformanceObserver(list => { for (const entry of list.getEntries()) if (!entry.hadRecentInput) window.__loadMetrics.cls += entry.value }).observe({ type: 'layout-shift', buffered: true })
       })
       const response = await page.goto('http://127.0.0.1:5173/', { waitUntil: 'networkidle' })
@@ -35,7 +40,7 @@ try {
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(1000)
       const metrics = Object.fromEntries((await cdp.send('Performance.getMetrics')).metrics.map(metric => [metric.name, metric.value]))
-      const result = await page.evaluate(() => window.__loadMetrics)
+      const result = await page.evaluate(() => ({ ...window.__loadMetrics, resources: performance.getEntriesByType('resource').map(entry => ({ path: new URL(entry.name).pathname, startMs: entry.startTime, endMs: entry.responseEnd, bytes: entry.transferSize })) }))
       assert.ok(result.lcpMs > 0)
       rows.push({ viewport, run, ...result, scriptMs: metrics.ScriptDuration * 1000, taskMs: metrics.TaskDuration * 1000 })
       await context.close()

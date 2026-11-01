@@ -55,3 +55,7 @@ Contato: LinkedIn, GitHub público, e-mail profissional e currículo, com autori
 Minha atuação, conteúdo PT-BR/EN, temas e carrossel foram preparados na develop. Nome Pedro Henrique/PH., empregos, currículo e canais permanecem sem autorização; o modo inglês não acrescenta qualificações.
 Obsidian e Jarvis foram investigados via GitHub autenticado. Ambos privados: nenhum link para código foi incluído. Obsidian tem demo pública verificada e screenshot autêntico; Jarvis develop contém protótipo local determinístico sem IA, enquanto main ainda está documental. O card usa ilustração conceitual explícita. Confirmar responsabilidades individuais antes de ampliar a descrição de participação.
 Não há domínio público confirmado do próprio portfólio, URLs localizadas/hreflang ou aprovação de indexação. noindex permanece. Conferir conteúdos nas duas línguas e gesto em dispositivo físico antes de aprovar produção.
+
+## Atualização — Missão 07
+
+Formação, ITIL 4 Foundation e estudos AZ-104/SQL Server preparados conforme os fatos informados pelo proprietário. Instituições acadêmicas, datas e conclusões desconhecidas não são inferidas. Consulte o [controle editorial da formação](formacao-editorial.md) para os campos confirmados e pendentes; nenhuma credencial Microsoft é atribuída pelo treinamento AZ-104. Não houve análise de diplomas ou certificados nesta sessão.

@@ -7,9 +7,28 @@
     "sobre": "About",
     "experiencia": "Experience",
     "competencias": "Skills",
+    "formacao": "Education",
     "projetos": "Projects",
     "servicos": "Services",
     "contato": "Contact"
+  },
+  "education": {
+    "title": "Education & Professional Development",
+    "label": "Education & qualifications",
+    "intro": "Academic studies in systems and data, alongside professional development in IT services.",
+    "academic": "Academic Education",
+    "certifications": "Certifications",
+    "training": "Courses & Training",
+    "validate": "Verify credential",
+    "categories": { "degree": "Undergraduate technology degree", "postgraduate": "Postgraduate studies", "certification": "Professional certification", "training": "Course / exam preparation" },
+    "completion": { "completed": "Completed", "inProgress": "In progress", "planned": "Planned" },
+    "descriptions": {
+      "ads": "Undergraduate education in systems development.",
+      "data-science": "Field of specialization: data science.",
+      "itil": "IT service management.",
+      "azure": "Preparation focused on Azure environment administration.",
+      "sql-server": "SQL Server studies through Alura."
+    }
   },
   "language": "Language",
   "theme": "Theme",

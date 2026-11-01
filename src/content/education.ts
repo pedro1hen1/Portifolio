@@ -1,0 +1,23 @@
+export type EducationCategory = 'degree' | 'postgraduate' | 'certification' | 'training'
+
+export interface EducationEntry {
+  id: string
+  category: EducationCategory
+  title: string
+  institution?: string
+  completion?: 'completed' | 'inProgress' | 'planned'
+  date?: string
+  validationUrl?: `https://${string}`
+  visibility: 'public' | 'draft'
+  editorialState: 'confirmed' | 'partial' | 'pending'
+  pendingFields: ('institution' | 'completion' | 'dates' | 'officialTitle' | 'validation')[]
+}
+
+// Only confirmed fields belong here; unapproved details stay in the editorial document.
+export const education: EducationEntry[] = [
+  { id: 'ads', category: 'degree', title: 'Análise e Desenvolvimento de Sistemas', completion: 'completed', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'dates', 'validation'] },
+  { id: 'data-science', category: 'postgraduate', title: 'Ciência de Dados', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'completion', 'dates', 'validation'] },
+  { id: 'itil', category: 'certification', title: 'ITIL 4 Foundation', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'dates', 'validation'] },
+  { id: 'azure', category: 'training', title: 'Microsoft Azure — AZ-104', visibility: 'public', editorialState: 'partial', pendingFields: ['completion', 'dates', 'validation'] },
+  { id: 'sql-server', category: 'training', title: 'SQL Server', institution: 'Alura', visibility: 'public', editorialState: 'partial', pendingFields: ['officialTitle', 'completion', 'dates', 'validation'] },
+]

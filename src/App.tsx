@@ -8,6 +8,8 @@ import { Portrait } from './components/Portrait'
 import { ExperienceTimeline } from './components/ExperienceTimeline'
 import { AreasOfExpertise } from './components/AreasOfExpertise'
 import { ProjectCarousel } from './components/ProjectCarousel'
+import { Education } from './components/Education'
+import { education } from './content/education'
 
 export default function App() {
   const { t, i18n } = useTranslation()
@@ -43,17 +45,18 @@ export default function App() {
         <div className="section-heading"><h2 id="competencies-title">{page.competenciesTitle}<br /><em>{page.competenciesAccent}</em></h2><p>{page.competenciesDescription}</p></div>
         <div className="competencies-grid">{content.competencies.map((competency, index) => <article className="competency" id={`competency-${index}`} key={competency.name}><div className="competency-top"><span>0{index + 1}</span><span aria-hidden="true">↗</span></div><h3>{competency.name}</h3><p className="competency-focus">{competency.focus}</p><p>{competency.description}</p><p className="competency-detail">{competency.detail}</p></article>)}</div>
       </div></section>
+      <Education entries={education} />
       <section className="container section" id="projetos" aria-labelledby="projects-title">
-        <div className="section-label"><span>04 / {t('nav.projetos')}</span><span>{page.projectsLabel}</span></div>
+        <div className="section-label"><span>05 / {t('nav.projetos')}</span><span>{page.projectsLabel}</span></div>
         <div className="section-heading"><h2 id="projects-title">{page.projectsTitle}<br /><em>{page.projectsAccent}</em></h2><p>{page.projectsDescription}</p></div>
         <ProjectCarousel projects={content.projects} />
       </section>
       <section className="container section" id="servicos" aria-labelledby="services-title">
-        <div className="section-label"><span>05 / {t('nav.servicos')}</span><span>{page.servicesLabel}</span></div>
+        <div className="section-label"><span>06 / {t('nav.servicos')}</span><span>{page.servicesLabel}</span></div>
         <div className="section-heading"><h2 id="services-title">{page.servicesTitle}<br /><em>{page.servicesAccent}</em></h2><p>{page.servicesDescription}</p></div>
         <div className="services-list">{content.services.map((service, index) => <article className="service" key={service.title}><span className="service-index">0{index + 1}</span><h3>{service.title}</h3><div><p>{service.description}</p><p className="service-scope">{service.scope}</p></div><span className="service-arrow" aria-hidden="true">↗</span></article>)}</div>
       </section>
-      <section className="container section contact" id="contato" aria-labelledby="contact-title"><div className="section-label"><span>06 / {t('nav.contato')}</span><span>{page.contactLabel}</span></div><div className="contact-content"><p className="eyebrow">{page.contactEyebrow}</p><h2 id="contact-title">{page.contactTitle}<br /><em>{page.contactAccent}</em></h2><p>{page.contactDescription}</p>{contactChannels.length ? <div className="actions">{contactChannels.map(channel => <Button className="secondary" href={channel.url} key={channel.url}>{channel.label}<span aria-hidden="true">↗</span></Button>)}</div> : <p className="contact-availability">{page.contactUnavailable}</p>}</div></section>
+      <section className="container section contact" id="contato" aria-labelledby="contact-title"><div className="section-label"><span>07 / {t('nav.contato')}</span><span>{page.contactLabel}</span></div><div className="contact-content"><p className="eyebrow">{page.contactEyebrow}</p><h2 id="contact-title">{page.contactTitle}<br /><em>{page.contactAccent}</em></h2><p>{page.contactDescription}</p>{contactChannels.length ? <div className="actions">{contactChannels.map(channel => <Button className="secondary" href={channel.url} key={channel.url}>{channel.label}<span aria-hidden="true">↗</span></Button>)}</div> : <p className="contact-availability">{page.contactUnavailable}</p>}</div></section>
     </main>
     <footer className="container footer-inner"><a className="brand footer-brand" href="#inicio">{name}<span>{t('brandSub')}</span></a><p>{page.footer}</p><a className="back-top" href="#inicio">{page.backTop}<span aria-hidden="true">↑</span></a></footer>
   </>
