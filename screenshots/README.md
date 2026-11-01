@@ -1,4 +1,4 @@
-Entrega atual: [Missao 06.1 - carrossel, fotografia e videos](./sprint06-1/README.md).
+Entrega atual: [Sprint 07 - formacao, idiomas e temas](./sprint07/README.md). Historico: [Missao 06.1](./sprint06-1/README.md).
 
 # Evidências visuais — Sprint 06
 

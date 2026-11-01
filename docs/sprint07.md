@@ -92,3 +92,7 @@ Ambiente: Windows, Node 24.20.0, Vite 8.3.5, React 19.3.1, Playwright 1.64.1/Chr
 [Galeria Sprint 07](../screenshots/sprint07/README.md): quatro combinações PT-BR/EN e Dark/Light em desktop/mobile, seção, cabeçalho e homepage integrada. Os metadados identificam commit de origem, resolução e ambiente. A comparação da primeira dobra com 06.1 usa captura real arquivada, não uma reconstrução fictícia. A nova seção não existia em 06.1.
 
 Revisão técnica: campos desconhecidos não recebem status padrão; categorias não confundem treinamento e certificação; tradução mantém nomes próprios; sem novas dependências, requisições ou vínculos fictícios; mudanças isoladas do carrossel/fotografia. A aprovação estética/editorial continua separada da aprovação técnica e publicação.
+
+Commit de implementação e origem das capturas: `c4a7ec7fcc9211eaca3952941694a09f6cb024be`. Foram geradas 24 capturas reais (seção, primeira dobra e homepage para oito combinações). Revisão manual das imagens conferiu hierarquia acadêmica/certificação/treinamentos, legibilidade Dark/Light e empilhamento mobile EN/PT. O commit seguinte adiciona evidências e documentação, sem mudança na interface. A SHA final remota será informada na entrega após conferência do push.
+
+Main permanece em `12bdbc1e6587afc88f1824330942510074349635`. Nenhum deploy, force push ou alteração de configuração Cloudflare. Recomendação: revisão do proprietário na develop; confirmar pendências editoriais e avaliar performance em aparelhos reais antes de uma promoção separada.
