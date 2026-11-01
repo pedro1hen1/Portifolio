@@ -6,7 +6,7 @@ export function ExperienceTimeline({ experiences }: { experiences: Experience[] 
       {experiences.map(experience => (
         <li key={`${experience.organization}-${experience.role}-${experience.period}`}>
           <p className="timeline-period">{experience.period}</p>
-          <h4>{experience.role}</h4>
+          <h3>{experience.role}</h3>
           <p className="timeline-context">{experience.organization}</p>
           <p className="timeline-activity">{experience.activity}</p>
           <ul className="tags" aria-label="Tecnologias da experiência">

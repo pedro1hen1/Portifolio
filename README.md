@@ -69,3 +69,8 @@ Origem: [Google Fonts / Manrope](https://github.com/google/fonts/tree/main/ofl/m
 Não há deploy ou credenciais Cloudflare configurados. O build gera `dist/` para hospedagem no domínio raiz. Manter `noindex, nofollow` no HTML e no arquivo de cabeçalhos até aprovação; essa diretiva não impede acesso público.
 
 A auditoria de desenvolvimento continua com alertas moderados, detalhados na [validação da Sprint 02](./docs/sprint02.md). Não aplicar atualizações forçadas para silenciá-los.
+
+## Sprint 05 — UX e conteúdo
+
+[Relatório e matriz de clareza](./docs/sprint05.md), [pendências editoriais](./docs/conteudo-pendente.md) e [evidências reais](./screenshots/README.md).
+Para comparar com o build da Sprint 04 sem sobrescrever seus registros, usar `node scripts/measure-dataflow.mjs before docs/performance-sprint05` no build anterior e `node scripts/measure-dataflow.mjs after docs/performance-sprint05` no novo, com preview em 5173. A SHA base, os hashes de assets e as condições ficam nos JSONs; não interpretar amostras locais como resultados de usuários reais.

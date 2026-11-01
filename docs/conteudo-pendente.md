@@ -39,3 +39,13 @@ Para cada experiência a acrescentar, fornecer: organização, cargo/atuação, 
 Definir domínio, nome autorizado, imagem social com material aprovado e URL canônica. Preservar noindex no HTML e nos cabeçalhos até aprovação explícita de divulgação. Noindex não protege acesso.
 
 A promoção à Main continua bloqueada pela ausência de confirmação do nome e de aprovação editorial completa. Testes aprovados e fotografia aprovada não substituem essas confirmações. Não executar deploy.
+
+## Incremento editorial — Missão 05
+
+A estrutura de publicIdentity e contactChannels está preparada, mas sem nome/assinatura ou destinos até autorização. Não preencher com dados inferidos de Git ou de contas conectadas. Os botões só aparecem quando um canal confirmado existe; o site não exibe links vazios ou currículo inexistente.
+
+Confirmar separadamente conhecimento e experiência prática em T-SQL, consultas, backup/restauração, monitoramento, Windows, Active Directory, Intune, Entra e Microsoft 365. Esses itens sugeridos na missão não foram tratados como histórico comprovado.
+
+Experiências reais: organização pública, cargo, mês/ano inicial e final, responsabilidades divulgáveis, tecnologias efetivamente usadas e contribuições comprováveis. Formação: curso, instituição e período; certificações: título e link verificável; currículo: PDF aprovado e sem dados desnecessários.
+
+Contato: LinkedIn, GitHub público, e-mail profissional e currículo, com autorização explícita para cada destino. Até lá, a conversão permanece incompleta e deve bloquear a divulgação como versão final.

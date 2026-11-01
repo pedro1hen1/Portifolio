@@ -1,9 +1,13 @@
-﻿export const competencies = [
-  { name: 'Banco de Dados', focus: 'SQL Server', description: 'A informação como base para decisões e aplicações empresariais.', detail: 'Estrutura, organização e uso dos dados.' },
-  { name: 'Infraestrutura', focus: 'Ecossistema Microsoft', description: 'A camada que sustenta as aplicações e a operação de tecnologia.', detail: 'Ambientes Microsoft e suas conexões.' },
-  { name: 'Desenvolvimento', focus: 'Aplicações Web', description: 'Soluções digitais que aproximam a tecnologia das necessidades do negócio.', detail: 'Interfaces e soluções empresariais.' },
-  { name: 'Automação e Integrações', focus: 'Processos conectados', description: 'Conexões entre dados, infraestrutura e aplicações para apoiar rotinas.', detail: 'Automação aplicada aos processos.' },
+export const competencies = [
+  { name: 'Banco de Dados', focus: 'SQL Server', description: 'Banco de dados para aplicações e processos empresariais.', detail: 'Especialidade declarada' },
+  { name: 'Infraestrutura Microsoft', focus: 'Ambientes Microsoft', description: 'Infraestrutura que dá suporte aos sistemas utilizados pelas empresas.', detail: 'Especialidade declarada' },
+  { name: 'Automação e Integrações', focus: 'Rotinas e sistemas', description: 'Automação de processos e conexão entre aplicações.', detail: 'Especialidade declarada' },
+  { name: 'Desenvolvimento', focus: 'React · TypeScript · Vite', description: 'Aplicações web com interfaces responsivas e testes de acessibilidade.', detail: 'Tecnologias neste projeto: React, TypeScript, Vite, Playwright e axe. Veja a implementação na seção Projetos.' },
 ]
+
+export const publicIdentity: { name: string | null; signature: string | null } = { name: null, signature: null }
+
+export const contactChannels: { label: string; url: `https://${string}` | `mailto:${string}` | `/${string}` }[] = []
 
 export interface Experience {
   organization: string
@@ -41,9 +45,9 @@ export const projects: CaseStudy[] = [
   {
     id: 'portfolio-profissional',
     name: 'Portfólio profissional',
-    context: 'Reunir competências de Banco de Dados, Infraestrutura e Desenvolvimento em uma apresentação voltada a recrutadores e potenciais clientes.',
-    solution: 'Aplicação estática React e TypeScript, com design system Tech Editorial Premium, conteúdo tipado, fontes locais e testes de navegação e acessibilidade em navegador.',
-    contribution: 'Definição do posicionamento, das especialidades e do escopo; acompanhamento da implementação e dos critérios de aceite do portfólio.',
+    context: 'Apresentar especialidades e projetos a recrutadores e clientes, com informações que possam ser verificadas.',
+    solution: 'Um site em React e TypeScript com fotografia oficial, navegação por seções, estudos de caso e testes automatizados de acessibilidade e responsividade.',
+    contribution: 'Definição do posicionamento e do escopo; acompanhamento da implementação e revisão das entregas.',
     technologies: ['React', 'TypeScript', 'Vite', 'Playwright'],
     status: 'Em desenvolvimento',
     image: {
@@ -57,7 +61,7 @@ export const projects: CaseStudy[] = [
 ]
 
 export const services = [
-  { title: 'Banco de Dados', description: 'Entendimento da necessidade e definição de uma solução com SQL Server.', scope: 'Escopo a combinar: estrutura dos dados e integração com aplicações.' },
-  { title: 'Infraestrutura & Automação', description: 'Soluções para ambientes Microsoft e rotinas tecnológicas.', scope: 'Escopo a combinar: ambiente, processos envolvidos e limites de acesso.' },
-  { title: 'Aplicações Web', description: 'Desenvolvimento de interfaces e soluções para necessidades empresariais.', scope: 'Escopo a combinar: funcionalidades, integrações e critérios de aceite.' },
+  { title: 'Banco de Dados', description: 'Precisa organizar dados ou conectá-los a uma aplicação? O ponto de partida é avaliar a estrutura e a necessidade com SQL Server.', scope: 'Escopo: estrutura de dados e integração com aplicações. Atividades e acessos são definidos antes da contratação.' },
+  { title: 'Infraestrutura & Automação', description: 'Sua equipe depende de tarefas repetitivas ou de sistemas desconectados? Podemos avaliar o ambiente Microsoft e as rotinas envolvidas.', scope: 'Escopo: levantamento do ambiente e proposta de automação. A execução depende da avaliação técnica e das permissões necessárias.' },
+  { title: 'Aplicações Web', description: 'Precisa de uma interface para um processo da empresa? A proposta começa pelas funcionalidades e pelos usuários que vão utilizá-la.', scope: 'Escopo: interface, integrações e critérios de aceite. Prazos e entregáveis são acordados para cada projeto.' },
 ]

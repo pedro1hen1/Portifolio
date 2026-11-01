@@ -1,0 +1,57 @@
+import { test, expect } from '@playwright/test'
+import { createElement } from 'react'
+import { renderToStaticMarkup } from 'react-dom/server'
+import App from '../src/App'
+import { publicIdentity, contactChannels } from '../src/content/portfolio'
+
+test('encontra especialidades, evidências e experiência pela navegação', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Banco de Dados')
+  await expect(page.locator('.hero')).toContainText('SQL Server')
+  const navigation = page.getByRole('navigation', { name: 'Principal' })
+  await navigation.getByRole('link', { name: 'Experiência', exact: true }).click()
+  await expect(page).toHaveURL(/#experiencia$/)
+  await expect(page.locator('#experiencia')).toContainText('Projeto autoral')
+  await navigation.getByRole('link', { name: 'Competências' }).click()
+  await expect(page.locator('#competencias')).toContainText('Tecnologias neste projeto')
+  await expect(page.locator('#competencias')).toContainText('Especialidade declarada')
+  await expect(page.locator('#competencias')).not.toContainText(/Intune|Entra|Active Directory|T-SQL/)
+  await navigation.getByRole('link', { name: 'Contato' }).click()
+  await expect(page.locator('#contato a[href="#servicos"]')).toHaveCount(0)
+  await expect(page.locator('#contato a')).toHaveCount(0)
+  await expect(page.locator('.hero-name')).toHaveCount(0)
+  await expect(page.locator('header .brand')).toHaveAccessibleName(/Portfólio pessoal.*Dados & Infraestrutura/)
+  const levels = await page.locator('h1, h2, h3, h4').evaluateAll(headings => headings.map(heading => Number(heading.tagName.slice(1))))
+  expect(levels.every((level, index) => index === 0 || level <= levels[index - 1] + 1)).toBe(true)
+})
+
+test('prepara identidade e contatos sem publicar dados de teste no site', async ({ page }) => {
+  const original = { ...publicIdentity }
+  try {
+    publicIdentity.name = 'Nome de teste'
+    publicIdentity.signature = 'NT.'
+    contactChannels.push({ label: 'Canal de teste', url: 'https://example.test/perfil' })
+    await page.setContent(renderToStaticMarkup(createElement(App)))
+    await expect(page.locator('.hero-name')).toHaveText('Nome de teste')
+    await expect(page.locator('.brand-signature')).toHaveText('NT.')
+    const action = page.locator('#contato').getByRole('link', { name: 'Canal de teste' })
+    await expect(action).toHaveAttribute('href', 'https://example.test/perfil')
+    await expect(action).not.toHaveAttribute('target', '_blank')
+    await expect(page.locator('.contact-availability')).toHaveCount(0)
+  } finally {
+    Object.assign(publicIdentity, original)
+    contactChannels.length = 0
+  }
+})
+
+test('em movimento reduzido o reveal do projeto permanece estático com foco visível', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.goto('/')
+  const card = page.locator('.interactive-project-card')
+  await card.hover()
+  await expect(card.locator('img')).toHaveCSS('transform', 'none')
+  const action = card.getByRole('link', { name: 'Ver captura da interface' })
+  await action.focus()
+  await expect(action).toHaveCSS('outline-style', 'solid')
+  await expect(card.locator('img')).toHaveCSS('transform', 'none')
+})

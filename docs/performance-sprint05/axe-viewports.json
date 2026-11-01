@@ -1,0 +1,32 @@
+{
+  "at": "2026-11-01T16:44:20.151Z",
+  "browser": "Chromium / Playwright 1.64.1",
+  "rules": "all axe default rules",
+  "results": [
+    {
+      "width": 320,
+      "touch": true,
+      "violations": []
+    },
+    {
+      "width": 375,
+      "touch": true,
+      "violations": []
+    },
+    {
+      "width": 768,
+      "touch": false,
+      "violations": []
+    },
+    {
+      "width": 1024,
+      "touch": false,
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "touch": false,
+      "violations": []
+    }
+  ]
+}
