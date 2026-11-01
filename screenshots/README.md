@@ -1,24 +1,26 @@
-﻿# Evidências visuais — Sprint 02
+﻿# Evidências visuais — Missão 03
 
-Capturas reais do build compilado em Chromium. Código de origem: `7f9e4d1ed54d14f8260be6498932b718fb1c94d2`.
-Data, navegador, viewport e dimensões completas estão no [manifesto](./metadata.json). O commit posterior acrescenta estas evidências e documentação, sem alterar a interface.
+Capturas reais em Chromium sobre o build compilado, código de origem `06603026655eaeb905caa3c655b5012158a4ba44`.
+O [manifesto](./metadata.json) registra data, ambiente, viewport e dimensões finais. O commit posterior acrescenta estas evidências sem alterar a interface.
 
 | Versão | Viewport | Imagem |
 | --- | --- | --- |
-| Sprint 02 — desktop | 1440 × 1000 | [Desktop atual](./desktop.png) |
-| Sprint 02 — celular | 375 × 900 | [Celular atual](./mobile.png) |
-| Sprint 01 — desktop | 1440 × 1000 | [Desktop anterior](./sprint01/desktop.png) |
-| Sprint 01 — celular | 320 × 900 | [Celular anterior](./sprint01/mobile.png) |
+| Missão 03 — desktop | 1440×1000 | [Desktop atual](./desktop.png) |
+| Missão 03 — celular | 375×900 | [Celular atual](./mobile.png) |
+| Sprint 02 — desktop | 1440×1000 | [Antes: desktop](./sprint02/desktop.png) |
+| Sprint 02 — celular | 375×900 | [Antes: celular](./sprint02/mobile.png) |
+| Sprint 01 — desktop | 1440×1000 | [Fundação: desktop](./sprint01/desktop.png) |
+| Sprint 01 — celular | 320×900 | [Fundação: celular](./sprint01/mobile.png) |
 
-As imagens são de página inteira, por isso sua altura excede o viewport. A versão anterior corresponde ao código `790aa86` e foi preservada para comparação.
+As imagens são de página inteira. A [metadata da Sprint 02](./sprint02/metadata.json) preserva o commit original dessa comparação.
 
-## Desktop atual
+## Desktop — fotografia oficial e conteúdo estruturado
 
-![Portfólio Tech Editorial Premium em desktop](./desktop.png)
+![Missão 03 em desktop](./desktop.png)
 
-## Celular atual
+## Celular
 
-![Portfólio Tech Editorial Premium em celular](./mobile.png)
+![Missão 03 em celular](./mobile.png)
 
-As capturas mostram a identidade provisória neutra e a composição reservada para fotografia pessoal. Não há foto fictícia, contato inventado nem produtos apresentados como concluídos.
-Atualizar imagens e manifesto após mudanças visuais. Não incluir dados privados ou conteúdo corporativo sem autorização.
+O retrato é a fotografia explicitamente aprovada pelo proprietário, com versões proporcionais e sem alteração facial. Nome e assinatura ainda não foram confirmados para publicação; a identidade textual permanece neutra.
+Não confundir captura da interface com aprovação editorial, promoção para Main ou deployment. Atualizar evidências e manifesto após novas mudanças visuais.
