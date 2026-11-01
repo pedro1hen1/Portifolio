@@ -2,6 +2,7 @@
 import { CaseStudy } from './components/CaseStudy'
 import { Portrait } from './components/Portrait'
 import { ExperienceTimeline } from './components/ExperienceTimeline'
+import { DataFlowField } from './components/DataFlowField'
 
 export default function App() {
   return (
@@ -22,7 +23,7 @@ export default function App() {
         </div>
       </header>
       <main id="conteudo" tabIndex={-1}>
-        <section className="container hero" aria-labelledby="hero-title">
+        <section className="container hero" aria-labelledby="hero-title" data-dataflow-host="">
           <div className="hero-copy">
             <p className="eyebrow"><span aria-hidden="true" />Banco de Dados · Infraestrutura · Desenvolvimento</p>
             <p className="hero-introduction">Um olhar integrado para desafios de tecnologia.</p>
@@ -33,6 +34,7 @@ export default function App() {
               <a className="button secondary" href="#experiencia">Conhecer experiência <span aria-hidden="true">↓</span></a>
             </div>
             <p className="hero-footnote">SQL Server <span aria-hidden="true">/</span> Microsoft <span aria-hidden="true">/</span> Automação <span aria-hidden="true">/</span> Web</p>
+            <DataFlowField />
           </div>
           <Portrait />
         </section>

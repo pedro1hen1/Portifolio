@@ -79,6 +79,9 @@ test('serve assets compilados e preserva metadados sem recursos externos', async
   page.on('console', message => { if (message.type() === 'error') failedRequests.push(message.text()) })
   await page.goto('/')
   await page.evaluate(() => document.fonts.ready)
+  const hero = (await page.locator('.hero').boundingBox())!
+  await page.mouse.move(hero.x + hero.width * .8, hero.y + hero.height * .7)
+  await expect(page.locator('[data-flow-motion]')).not.toHaveCSS('transform', 'none')
   await page.getByRole('img', { name: /Captura autêntica/ }).scrollIntoViewIfNeeded()
   await expect(page.locator('.portrait img')).toHaveJSProperty('complete', true)
   expect(await page.locator('.portrait img').evaluate(image => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)

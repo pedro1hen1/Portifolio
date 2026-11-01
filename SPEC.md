@@ -1,6 +1,13 @@
 ﻿# Especificação — Sprint 02
 
-## Incremento da Missão 03
+## Incremento da Missão 04 — DataFlow
+
+Implementar exclusivamente em develop uma constelação SVG autoral no Hero, isolada da foto e do título. Movimento por refs e requestAnimationFrame, sem setState por evento, sem loop em repouso e com cleanup de listeners, observer e frames.
+Usar composição estática em movimento reduzido, sem acompanhamento do cursor; ocultar o efeito em touch/ponteiro coarse e em larguras abaixo de 768px. Respeitar mudanças dessas condições durante a sessão.
+Cards devem destacar hover/foco e manter ação visível com destino real, sem deslocar o alvo. Não instalar Motion ou GSAP quando o protótipo nativo atender aos requisitos medidos.
+Registrar baseline e versão final: bundle, LCP/CLS, script, cadência rAF, long tasks, CPU e traces. Validar teclado, foto original, axe, cinco larguras e cleanup. Não alterar Main nem Cloudflare ou executar deploy. Relatório em docs/sprint04.md.
+
+### Base editorial da Missão 03
 
 Tipar a experiência com organização, atuação/cargo, período, atividades, tecnologias e contribuições comprováveis. Mostrar somente o projeto autoral verificável, sem simular empregos.
 Estudos de caso separam contexto, solução e participação pessoal; dimensões da imagem vêm do conteúdo e links externos admitem apenas HTTPS.

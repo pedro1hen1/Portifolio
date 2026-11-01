@@ -1,8 +1,9 @@
 import type { CaseStudy as CaseStudyContent } from '../content/portfolio'
+import { InteractiveProjectCard } from './InteractiveProjectCard'
 
 export function CaseStudy({ project }: { project: CaseStudyContent }) {
   return (
-    <article className="case-study" aria-labelledby={`${project.id}-title`}>
+    <InteractiveProjectCard titleId={`${project.id}-title`}>
       <figure className="case-visual">
         <div className="case-image-window">
           <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} loading="lazy" decoding="async" />
@@ -18,8 +19,9 @@ export function CaseStudy({ project }: { project: CaseStudyContent }) {
         <ul className="tags" aria-label="Tecnologias do projeto">
           {project.technologies.map(technology => <li key={technology}>{technology}</li>)}
         </ul>
+        <a className="text-link project-action" href={project.image.src}>Ver captura da interface <span aria-hidden="true">↗</span></a>
         {project.links?.map(link => <a className="text-link" key={link.url} href={link.url}>{link.label} <span aria-hidden="true">↗</span></a>)}
       </div>
-    </article>
+    </InteractiveProjectCard>
   )
 }

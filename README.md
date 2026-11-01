@@ -42,6 +42,19 @@ npm.cmd run preview
 - [Cloudflare](./docs/cloudflare.md): conexão futura, rotas, assets, SEO e segurança.
 - [Conteúdo pendente](./docs/conteudo-pendente.md): informações ainda não autorizadas; fora do bundle.
 - [Sprint 03](./docs/sprint03.md): implementação parcial, verificações e condições para release candidate.
+- [DataFlow — Sprint 04](./docs/sprint04.md): interação nativa no Hero, cards por hover/foco e evidências de desempenho.
+
+## Medir o DataFlow
+
+Com o build pronto e `npm.cmd run preview -- --port 5173` ativo em outro terminal:
+
+```powershell
+node scripts/measure-dataflow.mjs after
+```
+
+Antes de uma nova implementação, usar `before` para registrar o baseline. O script usa o Playwright existente, executa três amostras por viewport e três interações de cinco segundos, registra métricas e traces em [performance-sprint04](./docs/performance-sprint04/). Não executar junto de outros testes para reduzir interferência nas medições.
+
+O DataFlow funciona a partir de 768px com hover, ponteiro fino e movimento permitido. Em touch/telas pequenas fica oculto; em movimento reduzido mantém composição estática em telas adequadas. Não modifica a foto nem troca o cursor nativo.
 
 ## Design e fontes
 
