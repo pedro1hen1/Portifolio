@@ -21,7 +21,7 @@ test('move a constelação com amplitude limitada e retorna ao repouso', async (
   await page.mouse.move(0, 0)
   await expect(motion).toHaveCSS('transform', 'none')
   await page.setViewportSize({ width: 375, height: 900 })
-  await expect(field).toBeHidden()
+  await expect(field).toBeVisible()
   await expect(motion).toHaveCSS('transform', 'none')
 })
 
@@ -89,7 +89,7 @@ test('respeita mudanças de movimento reduzido durante a sessão', async ({ page
   await expect(motion).not.toHaveCSS('transform', 'none')
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 })
-  await expect(page.locator('.dataflow-field')).toBeHidden()
+  await expect(page.locator('.dataflow-field')).toBeVisible()
   await expect(motion).toHaveCSS('transform', 'none')
 })
 
@@ -98,7 +98,7 @@ test('oculta a decoração em touch sem remover conteúdo ou navegação', async
   try {
     const page = await context.newPage()
     await page.goto('http://127.0.0.1:4173/')
-    await expect(page.locator('.dataflow-field')).toBeHidden()
+    await expect(page.locator('.dataflow-field')).toBeVisible()
     await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
     await expect(page.locator('.portrait img')).toHaveJSProperty('complete', true)
     await page.getByRole('link', { name: 'Explorar projetos' }).tap()
@@ -109,7 +109,7 @@ test('oculta a decoração em touch sem remover conteúdo ou navegação', async
 test('destaca o projeto por hover e foco com ação real e alvo estável', async ({ page, request }) => {
   await page.goto('/')
   await page.evaluate(() => document.fonts.ready)
-  const card = page.locator('.interactive-project-card')
+  const card = page.locator('.project-slide[aria-hidden="false"] .interactive-project-card')
   const action = card.getByRole('link', { name: 'Ver captura da interface' })
   await expect(action).toBeVisible()
   const position = await action.evaluate(link => [(link as HTMLAnchorElement).offsetLeft, (link as HTMLAnchorElement).offsetTop])

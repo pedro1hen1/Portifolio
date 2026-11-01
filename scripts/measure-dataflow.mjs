@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test'
 const phase = process.argv[2]
 assert.ok(['before', 'after'].includes(phase), 'Use: node scripts/measure-dataflow.mjs before|after')
 const directory = process.argv[3] || 'docs/performance-sprint04'
-assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05'].includes(directory), 'Use a sprint performance directory')
+assert.ok(['docs/performance-sprint04', 'docs/performance-sprint05', 'docs/performance-sprint06'].includes(directory), 'Use a sprint performance directory')
 fs.mkdirSync(directory, { recursive: true })
 const browser = await chromium.launch()
 const rows = []
@@ -17,7 +17,7 @@ const median = values => [...values].sort((a, b) => a - b)[Math.floor(values.len
 try {
   for (const [viewport, width, height] of [['desktop', 1440, 1000], ['mobile', 375, 900]]) {
     for (let run = 1; run <= 3; run++) {
-      const context = await browser.newContext({ viewport: { width, height }, hasTouch: viewport === 'mobile' })
+      const context = await browser.newContext({ colorScheme: 'dark', viewport: { width, height }, hasTouch: viewport === 'mobile' })
       const page = await context.newPage()
       const cdp = await context.newCDPSession(page)
       await cdp.send('Network.enable')
@@ -43,7 +43,7 @@ try {
   }
 
   for (let run = 1; run <= 3; run++) {
-    const context = await browser.newContext({ viewport: { width: 1440, height: 1000 } })
+    const context = await browser.newContext({ colorScheme: 'dark', viewport: { width: 1440, height: 1000 } })
     const page = await context.newPage()
     const cdp = await context.newCDPSession(page)
     const browserCdp = await browser.newBrowserCDPSession()

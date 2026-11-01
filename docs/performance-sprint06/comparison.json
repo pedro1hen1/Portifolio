@@ -1,0 +1,108 @@
+{
+  "before": {
+    "load": [
+      {
+        "viewport": "desktop",
+        "medianLcpMs": 2100,
+        "maxCls": 0,
+        "medianScriptMs": 297.76599999999996
+      },
+      {
+        "viewport": "mobile",
+        "medianLcpMs": 1840,
+        "maxCls": 0,
+        "medianScriptMs": 221.836
+      }
+    ],
+    "interaction": {
+      "medianRafHz": 60.26981719514588,
+      "medianScriptMs": 50.666000000000004,
+      "medianBrowserCpuCorePercent": 17.562935012080757,
+      "maxLongTasks": 0
+    }
+  },
+  "after": {
+    "load": [
+      {
+        "viewport": "desktop",
+        "medianLcpMs": 2536,
+        "maxCls": 0,
+        "medianScriptMs": 413.594
+      },
+      {
+        "viewport": "mobile",
+        "medianLcpMs": 2308,
+        "maxCls": 0,
+        "medianScriptMs": 399.386
+      }
+    ],
+    "interaction": {
+      "medianRafHz": 60.28184757888909,
+      "medianScriptMs": 54.493,
+      "medianBrowserCpuCorePercent": 16.81577296966152,
+      "maxLongTasks": 0
+    }
+  },
+  "tableRows": [
+    [
+      "JS gzip (bytes)",
+      72870,
+      94408
+    ],
+    [
+      "CSS gzip (bytes)",
+      3170,
+      4195
+    ],
+    [
+      "LCP desktop mediano (ms)",
+      2100,
+      2536
+    ],
+    [
+      "CLS desktop maximo",
+      0,
+      0
+    ],
+    [
+      "Script desktop mediano (ms)",
+      297.76599999999996,
+      413.594
+    ],
+    [
+      "LCP mobile mediano (ms)",
+      1840,
+      2308
+    ],
+    [
+      "CLS mobile maximo",
+      0,
+      0
+    ],
+    [
+      "Script mobile mediano (ms)",
+      221.836,
+      399.386
+    ],
+    [
+      "CPU navegador (% de um nucleo)",
+      17.562935012080757,
+      16.81577296966152
+    ],
+    [
+      "Script em 5s de movimento (ms)",
+      50.666000000000004,
+      54.493
+    ],
+    [
+      "Cadencia rAF (Hz)",
+      60.26981719514588,
+      60.28184757888909
+    ],
+    [
+      "Long tasks (maximo)",
+      0,
+      0
+    ]
+  ]
+}

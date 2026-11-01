@@ -1,0 +1,243 @@
+{
+  "brand": "Portfólio pessoal",
+  "brandSub": "Dados & Infraestrutura",
+  "skip": "Pular para o conteúdo",
+  "navigation": "Principal",
+  "nav": {
+    "sobre": "Sobre",
+    "experiencia": "Experiência",
+    "competencias": "Competências",
+    "projetos": "Projetos",
+    "servicos": "Serviços",
+    "contato": "Contato"
+  },
+  "language": "Idioma",
+  "theme": "Tema",
+  "system": "Sistema",
+  "light": "Claro",
+  "dark": "Escuro",
+  "portraitLabel": "Retrato profissional oficial",
+  "portraitAlt": "Retrato profissional com blazer azul-marinho e camisa branca, em escritório com fundo desfocado.",
+  "project": {
+    "problem": "Problema",
+    "solution": "O que foi desenvolvido",
+    "goal": "Objetivo e estado atual",
+    "contribution": "Minha contribuição",
+    "technologies": "Tecnologias do projeto",
+    "capture": "Ver captura da interface",
+    "application": "Acessar aplicação",
+    "concept": "Ilustração conceitual",
+    "future": "Protótipo local · respostas simuladas",
+    "previous": "Projeto anterior",
+    "next": "Próximo projeto",
+    "carousel": "Projetos em destaque",
+    "slide": "Projeto",
+    "instructions": "Explore pelas setas, pelo teclado ou deslizando no celular.",
+    "carouselRole": "carrossel",
+    "slideRole": "projeto"
+  },
+  "status": {
+    "published": "Publicado / em evolução",
+    "development": "Em desenvolvimento",
+    "prototype": "Protótipo local / demonstração",
+    "planned": "Em planejamento"
+  },
+  "experienceTech": "Tecnologias da experiência",
+  "meta": {
+    "title": "Banco de Dados & Infraestrutura | Portfólio",
+    "description": "Portfólio profissional: SQL Server, Infraestrutura Microsoft, Automação e Desenvolvimento de Aplicações.",
+    "locale": "pt_BR"
+  },
+  "page": {
+    "eyebrow": "Banco de Dados · Infraestrutura · Automação",
+    "intro": "Soluções para empresas",
+    "title": "Banco de Dados",
+    "titleSecond": "e Infraestrutura.",
+    "description": "SQL Server, ambientes Microsoft e automação. Uma atuação que conecta dados, sistemas e desenvolvimento de aplicações às necessidades do negócio.",
+    "projectsAction": "Explorar projetos",
+    "experienceAction": "Conhecer experiência",
+    "areas": "Minha atuação",
+    "areasIntro": "Quatro especialidades, um olhar integrado para cada projeto.",
+    "areasHint": "Explore as áreas com o mouse ou pelo teclado.",
+    "areasList": [
+      {
+        "name": "Banco de Dados",
+        "description": "SQL Server e dados para aplicações empresariais."
+      },
+      {
+        "name": "Infraestrutura",
+        "description": "Ambientes e serviços do ecossistema Microsoft."
+      },
+      {
+        "name": "Automação",
+        "description": "Rotinas e integrações entre sistemas."
+      },
+      {
+        "name": "Desenvolvimento de Aplicações",
+        "description": "Interfaces e soluções web para empresas."
+      }
+    ],
+    "central": "Soluções tecnológicas",
+    "aboutLabel": "Atuação e evidências",
+    "aboutTitle": "Do contexto",
+    "aboutAccent": "à solução.",
+    "aboutLead": "Meu foco está em SQL Server, infraestrutura Microsoft e soluções para empresas.",
+    "aboutParagraphs": [
+      "Este portfólio reúne minhas especialidades e os projetos que estou construindo. Em cada caso, você encontra o problema, o estado atual e as evidências disponíveis.",
+      "As tecnologias demonstradas nos projetos estão identificadas separadamente das especialidades profissionais declaradas."
+    ],
+    "experienceLabel": "Participação documentada",
+    "experienceTitle": "Experiência",
+    "experienceAccent": "em projetos.",
+    "experienceDescription": "Projeto autoral, com escopo, tecnologias e participação documentados.",
+    "competenciesLabel": "Tecnologias e contexto",
+    "competenciesTitle": "Especialidades",
+    "competenciesAccent": "e tecnologias.",
+    "competenciesDescription": "Áreas declaradas e ferramentas verificadas nos projetos. A listagem não atribui nível avançado a cada tecnologia.",
+    "projectsLabel": "Construção em prática",
+    "projectsTitle": "Projetos com",
+    "projectsAccent": "contexto e evidências.",
+    "projectsDescription": "Da aplicação publicada ao protótipo local. Veja o que existe hoje, o que está em evolução e o papel de cada tecnologia.",
+    "servicesLabel": "Escopos para contratação",
+    "servicesTitle": "Como posso",
+    "servicesAccent": "ajudar seu projeto.",
+    "servicesDescription": "Frentes para contratação, com prazo, acesso e entregáveis definidos após avaliação técnica.",
+    "contactLabel": "Recrutamento e projetos",
+    "contactEyebrow": "Contato profissional",
+    "contactTitle": "Vamos conversar",
+    "contactAccent": "sobre sua necessidade.",
+    "contactDescription": "Para recrutamento, informe a oportunidade e a área de atuação. Para um projeto, descreva o problema e o que espera receber.",
+    "contactUnavailable": "Os canais diretos de contato ainda não estão disponíveis nesta versão.",
+    "footer": "Banco de Dados · Infraestrutura · Soluções Tecnológicas",
+    "backTop": "Voltar ao início"
+  },
+  "content": {
+    "competencies": [
+      {
+        "name": "Banco de Dados",
+        "focus": "SQL Server",
+        "description": "Banco de dados para aplicações e processos empresariais.",
+        "detail": "Especialidade declarada"
+      },
+      {
+        "name": "Infraestrutura Microsoft",
+        "focus": "Ambientes Microsoft",
+        "description": "Infraestrutura que dá suporte aos sistemas utilizados pelas empresas.",
+        "detail": "Especialidade declarada"
+      },
+      {
+        "name": "Automação e Integrações",
+        "focus": "Rotinas e sistemas",
+        "description": "Automação de processos e conexão entre aplicações.",
+        "detail": "Especialidade declarada"
+      },
+      {
+        "name": "Desenvolvimento",
+        "focus": "React · TypeScript · Vite",
+        "description": "Aplicações web com interfaces responsivas e testes de acessibilidade.",
+        "detail": "Tecnologias neste projeto: React, TypeScript, Vite, Playwright e axe. Veja a implementação na seção Projetos."
+      }
+    ],
+    "experiences": [
+      {
+        "organization": "Projeto autoral · Portfólio profissional",
+        "role": "Concepção e coordenação do portfólio",
+        "period": "2026 — atual",
+        "activity": "Definição do posicionamento, das especialidades e dos critérios de aceite; acompanhamento da implementação desta aplicação.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Playwright"
+        ],
+        "contributions": [
+          "Escopo e critérios de acessibilidade, responsividade e preparação para publicação documentados no projeto."
+        ]
+      }
+    ],
+    "services": [
+      {
+        "title": "Banco de Dados",
+        "description": "Precisa organizar dados ou conectá-los a uma aplicação? O ponto de partida é avaliar a estrutura e a necessidade com SQL Server.",
+        "scope": "Escopo: estrutura de dados e integração com aplicações. Atividades e acessos são definidos antes da contratação."
+      },
+      {
+        "title": "Infraestrutura & Automação",
+        "description": "Sua equipe depende de tarefas repetitivas ou de sistemas desconectados? Podemos avaliar o ambiente Microsoft e as rotinas envolvidas.",
+        "scope": "Escopo: levantamento do ambiente e proposta de automação. A execução depende da avaliação técnica e das permissões necessárias."
+      },
+      {
+        "title": "Aplicações Web",
+        "description": "Precisa de uma interface para um processo da empresa? A proposta começa pelas funcionalidades e pelos usuários que vão utilizá-la.",
+        "scope": "Escopo: interface, integrações e critérios de aceite. Prazos e entregáveis são acordados para cada projeto."
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-profissional",
+        "name": "Portfólio Profissional",
+        "context": "Apresentar especialidades e projetos a recrutadores e clientes, com informações que possam ser verificadas.",
+        "solution": "Um site em React e TypeScript com fotografia oficial, navegação por seções, estudos de caso e testes automatizados de acessibilidade e responsividade.",
+        "contribution": "Definição do posicionamento e do escopo; acompanhamento da implementação e revisão das entregas.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Playwright"
+        ],
+        "status": "published",
+        "image": {
+          "src": "/images/portfolio-foundation.png",
+          "alt": "Captura autêntica da versão inicial deste portfólio em desktop",
+          "caption": "Fundação do projeto · Sprint 01 · Captura real da interface",
+          "width": 1440,
+          "height": 3108
+        },
+        "summary": "React, TypeScript e Vite para uma apresentação profissional acessível."
+      },
+      {
+        "id": "obsidian-chess-lab",
+        "name": "Obsidian Chess Lab",
+        "summary": "Xadrez, análise de partidas e estudo no navegador.",
+        "context": "Reunir jogo e revisão de partidas em um ambiente de estudo de xadrez.",
+        "solution": "Aplicação web com jogo contra bot, importação PGN/Chess.com e revisão guiada com Stockfish no navegador. Versão candidata em evolução.",
+        "contribution": "Projeto apresentado a partir do aplicativo público e da documentação verificada. Atribuição individual de atividades ainda não detalhada.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "chess.js",
+          "react-chessboard",
+          "Stockfish.js"
+        ],
+        "status": "development",
+        "image": {
+          "src": "/images/obsidian-chess-lab.png",
+          "alt": "Captura real da página inicial publicada do Obsidian Chess Lab.",
+          "caption": "Aplicação publicada · captura real · 01/11/2026",
+          "width": 1440,
+          "height": 900
+        },
+        "links": [
+          {
+            "label": "application",
+            "url": "https://obsidian-chess-lab.pitterller.workers.dev/"
+          }
+        ]
+      },
+      {
+        "id": "jarvis-desktop",
+        "name": "Jarvis Desktop",
+        "summary": "Assistente visual para Windows em fase de protótipo local.",
+        "context": "Investigar como orientar o usuário em tarefas digitais, mantendo o controle das ações com ele.",
+        "solution": "A branch de desenvolvimento contém chat local com respostas simuladas. IA conectada, contexto de tela e orientação inteligente permanecem previstos; sem instalador público confirmado.",
+        "contribution": "Escopo e estado descritos conforme a documentação verificada. Responsabilidades individuais ainda não detalhadas.",
+        "technologies": [
+          "Electron",
+          "TypeScript"
+        ],
+        "status": "prototype"
+      }
+    ]
+  }
+}

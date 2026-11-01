@@ -59,3 +59,10 @@ Não publicar, não configurar serviços externos, não inventar histórico, fot
 
 Contrato detalhado e matriz heurística em [Sprint 05](./docs/sprint05.md). Hero com especialidade concreta, no máximo dois CTAs reais, navegação direta à experiência e evidências distintas de alegações profissionais. Identidade/canais só com autorização; ausência não gera botões falsos. Preservar fotografia e noindex.
 DataFlow com contraste e amplitude moderados (20×10), convite contextual, mesmo controller nativo e sem loop em repouso. Reveal apenas da imagem do projeto (6px), mantendo alvo do link estável. Reduced motion/touch e cleanup continuam obrigatórios. Registrar vídeo real com entrada, movimento, repouso, card e Tab, comparando CPU/LCP/CLS à Sprint 04. Implementar/publicar apenas develop; não alterar Main ou Cloudflare.
+
+## Incremento da Missão 06
+
+Contrato inicial e decisões finais em [Sprint 06](./docs/sprint06.md). React/TypeScript/Vite/CSS nativo preservados; sem Bootstrap, Tailwind, migração ou deploy. Implementação apenas develop.
+Hero com fotografia original 4:5 e faixa transversal Minha atuação / Areas of Expertise, disponível estaticamente em touch/reduced motion. Dois CTAs reais e navegação acessível. i18next/react-i18next com PT-BR inicial, EN americano, recursos locais, persistência opcional, lang/metadados atualizados. Sistema/Claro/Escuro em tokens semânticos; bootstrap externo antes de CSS/React, compatível com CSP existente.
+Carrossel Scroll Snap sem autoplay, um projeto por vez, indicador/setas/teclado/swipe, conteúdo inativo inert. Casos Portfólio, Obsidian e Jarvis somente após consulta real às branches/READMEs, sem código privado público nem funcionalidades futuras anunciadas como prontas. Aprovação visual, editorial e promoção à Main são etapas separadas.
+Validar npm ci/lint/build/test, seis larguras, quatro combinações idioma/tema, três slides, foto, CSP, preferências, gestos e desempenho. Gravar screenshots/vídeo reais e registrar commit/ambiente. Limites da emulação touch e pendências de conteúdo devem constar no relatório.

@@ -1,15 +1,18 @@
+import { useTranslation } from 'react-i18next'
+
 export function Portrait() {
+  const { t } = useTranslation()
   return (
-    <figure className="portrait" aria-label="Retrato profissional oficial">
+    <figure className="portrait" aria-label={t('portraitLabel')}>
       <picture>
         <source
           type="image/webp"
           srcSet="/images/portrait/portrait-384.webp 384w, /images/portrait/portrait-640.webp 640w, /images/portrait/portrait-768.webp 768w"
-          sizes="(min-width: 488px) 440px, calc(100vw - 48px)"
+          sizes="(min-width: 1024px) 380px, (min-width: 600px) 320px, min(280px, calc(100vw - 48px))"
         />
         <img
           src="/images/portrait/portrait-fallback.jpg"
-          alt="Retrato profissional com blazer azul-marinho e camisa branca, em escritório com fundo desfocado."
+          alt={t('portraitAlt')}
           width="768"
           height="960"
           loading="eager"

@@ -49,3 +49,9 @@ Confirmar separadamente conhecimento e experiência prática em T-SQL, consultas
 Experiências reais: organização pública, cargo, mês/ano inicial e final, responsabilidades divulgáveis, tecnologias efetivamente usadas e contribuições comprováveis. Formação: curso, instituição e período; certificações: título e link verificável; currículo: PDF aprovado e sem dados desnecessários.
 
 Contato: LinkedIn, GitHub público, e-mail profissional e currículo, com autorização explícita para cada destino. Até lá, a conversão permanece incompleta e deve bloquear a divulgação como versão final.
+
+## Atualização — Missão 06
+
+Minha atuação, conteúdo PT-BR/EN, temas e carrossel foram preparados na develop. Nome Pedro Henrique/PH., empregos, currículo e canais permanecem sem autorização; o modo inglês não acrescenta qualificações.
+Obsidian e Jarvis foram investigados via GitHub autenticado. Ambos privados: nenhum link para código foi incluído. Obsidian tem demo pública verificada e screenshot autêntico; Jarvis develop contém protótipo local determinístico sem IA, enquanto main ainda está documental. O card usa ilustração conceitual explícita. Confirmar responsabilidades individuais antes de ampliar a descrição de participação.
+Não há domínio público confirmado do próprio portfólio, URLs localizadas/hreflang ou aprovação de indexação. noindex permanece. Conferir conteúdos nas duas línguas e gesto em dispositivo físico antes de aprovar produção.

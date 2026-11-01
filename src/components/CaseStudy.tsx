@@ -1,26 +1,29 @@
 import type { CaseStudy as CaseStudyContent } from '../content/portfolio'
 import { InteractiveProjectCard } from './InteractiveProjectCard'
+import { useTranslation } from 'react-i18next'
 
-export function CaseStudy({ project }: { project: CaseStudyContent }) {
+export function CaseStudy({ project, inactive = false, loadImage = true }: { project: CaseStudyContent; inactive?: boolean; loadImage?: boolean }) {
+  const { t } = useTranslation()
   return (
-    <InteractiveProjectCard titleId={`${project.id}-title`}>
+    <InteractiveProjectCard titleId={`${project.id}-title`} inactive={inactive}>
       <figure className="case-visual">
-        <div className="case-image-window">
-          <img src={project.image.src} alt={project.image.alt} width={project.image.width} height={project.image.height} loading="lazy" decoding="async" />
-        </div>
-        <figcaption>{project.image.caption}</figcaption>
+        {project.image ? <div className="case-image-window">
+          <img src={loadImage ? project.image.src : undefined} alt={project.image.alt} width={project.image.width} height={project.image.height} loading="lazy" decoding="async" />
+        </div> : <div className="project-concept" role="img" aria-label={`${t('project.concept')}: Jarvis Desktop`}><span className="concept-symbol" aria-hidden="true">◇</span><strong>Jarvis Desktop</strong><span>{t('project.future')}</span></div>}
+        <figcaption>{project.image?.caption ?? t('project.concept')}</figcaption>
       </figure>
       <div className="case-content">
-        <p className="status"><span aria-hidden="true" />{project.status}</p>
+        <p className="status"><span aria-hidden="true" />{t(`status.${project.status}`)}</p>
         <h3 id={`${project.id}-title`}>{project.name}</h3>
-        <div className="case-detail"><h4>Problema</h4><p>{project.context}</p></div>
-        <div className="case-detail"><h4>O que foi desenvolvido</h4><p>{project.solution}</p></div>
-        <div className="case-detail"><h4>Minha contribuição</h4><p>{project.contribution}</p></div>
-        <ul className="tags" aria-label="Tecnologias do projeto">
+        <p className="project-summary">{project.summary}</p>
+        <div className="case-detail"><h4>{t('project.problem')}</h4><p>{project.context}</p></div>
+        <div className="case-detail"><h4>{t(project.status === 'prototype' ? 'project.goal' : 'project.solution')}</h4><p>{project.solution}</p></div>
+        <div className="case-detail"><h4>{t('project.contribution')}</h4><p>{project.contribution}</p></div>
+        <ul className="tags" aria-label={t('project.technologies')}>
           {project.technologies.map(technology => <li key={technology}>{technology}</li>)}
         </ul>
-        <a className="text-link project-action" href={project.image.src}>Ver captura da interface <span aria-hidden="true">↗</span></a>
-        {project.links?.map(link => <a className="text-link" key={link.url} href={link.url}>{link.label} <span aria-hidden="true">↗</span></a>)}
+        {project.image && <a className="text-link project-action" href={project.image.src}>{t('project.capture')} <span aria-hidden="true">↗</span></a>}
+        {project.links?.map(link => <a className="text-link" key={link.url} href={link.url}>{t(`project.${link.label}`)} <span aria-hidden="true">↗</span></a>)}
       </div>
     </InteractiveProjectCard>
   )

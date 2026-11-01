@@ -14,8 +14,10 @@
     "test": "playwright test"
   },
   "dependencies": {
+    "i18next": "26.6.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-i18next": "17.1.10"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",

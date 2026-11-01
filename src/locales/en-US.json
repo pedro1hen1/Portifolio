@@ -1,0 +1,243 @@
+{
+  "brand": "Personal portfolio",
+  "brandSub": "Data & Infrastructure",
+  "skip": "Skip to content",
+  "navigation": "Main navigation",
+  "nav": {
+    "sobre": "About",
+    "experiencia": "Experience",
+    "competencias": "Skills",
+    "projetos": "Projects",
+    "servicos": "Services",
+    "contato": "Contact"
+  },
+  "language": "Language",
+  "theme": "Theme",
+  "system": "System",
+  "light": "Light",
+  "dark": "Dark",
+  "portraitLabel": "Official professional portrait",
+  "portraitAlt": "Professional portrait wearing a navy blazer and white shirt, with a softly blurred office background.",
+  "project": {
+    "problem": "Problem",
+    "solution": "What was built",
+    "goal": "Goal and current stage",
+    "contribution": "My involvement",
+    "technologies": "Project technologies",
+    "capture": "View interface screenshot",
+    "application": "Open application",
+    "concept": "Concept illustration",
+    "future": "Local prototype · simulated responses",
+    "previous": "Previous project",
+    "next": "Next project",
+    "carousel": "Featured projects",
+    "slide": "Project",
+    "instructions": "Use the arrows, keyboard or swipe on your phone to explore.",
+    "carouselRole": "carousel",
+    "slideRole": "slide"
+  },
+  "status": {
+    "published": "Published / evolving",
+    "development": "In development",
+    "prototype": "Local prototype / demo",
+    "planned": "In planning"
+  },
+  "experienceTech": "Technologies used",
+  "meta": {
+    "title": "Database & Infrastructure | Portfolio",
+    "description": "Professional portfolio: SQL Server, Microsoft Infrastructure, Automation and Application Development.",
+    "locale": "en_US"
+  },
+  "page": {
+    "eyebrow": "Database · Infrastructure · Automation",
+    "intro": "Business technology solutions",
+    "title": "Database",
+    "titleSecond": "& Infrastructure.",
+    "description": "SQL Server, Microsoft environments and automation. Connecting data, systems and application development to business needs.",
+    "projectsAction": "Explore projects",
+    "experienceAction": "View experience",
+    "areas": "Areas of Expertise",
+    "areasIntro": "Four disciplines, one integrated perspective on each project.",
+    "areasHint": "Explore the areas with your mouse or keyboard.",
+    "areasList": [
+      {
+        "name": "Database",
+        "description": "SQL Server and data for business applications."
+      },
+      {
+        "name": "Infrastructure",
+        "description": "Environments and services in the Microsoft ecosystem."
+      },
+      {
+        "name": "Automation",
+        "description": "Workflows and integrations between systems."
+      },
+      {
+        "name": "Application Development",
+        "description": "Web interfaces and solutions for businesses."
+      }
+    ],
+    "central": "Technology solutions",
+    "aboutLabel": "Focus and evidence",
+    "aboutTitle": "From understanding",
+    "aboutAccent": "to delivery.",
+    "aboutLead": "My focus is SQL Server, Microsoft infrastructure and business solutions.",
+    "aboutParagraphs": [
+      "This portfolio brings together my areas of expertise and the projects I am building. Each case explains the problem, its current stage and the available evidence.",
+      "Technologies demonstrated in projects are identified separately from my stated professional specialties."
+    ],
+    "experienceLabel": "Documented involvement",
+    "experienceTitle": "Project",
+    "experienceAccent": "experience.",
+    "experienceDescription": "A personal project with documented scope, technologies and involvement.",
+    "competenciesLabel": "Technologies in context",
+    "competenciesTitle": "Expertise",
+    "competenciesAccent": "and technologies.",
+    "competenciesDescription": "Stated specialties and tools verified in projects. Inclusion does not imply advanced proficiency in every technology.",
+    "projectsLabel": "Work in progress",
+    "projectsTitle": "Projects with",
+    "projectsAccent": "context and evidence.",
+    "projectsDescription": "From a published application to a local prototype. See what exists today, what is evolving and how the technologies fit together.",
+    "servicesLabel": "Engagement scopes",
+    "servicesTitle": "How I can",
+    "servicesAccent": "help your project.",
+    "servicesDescription": "Service areas with timelines, access requirements and deliverables defined after a technical assessment.",
+    "contactLabel": "Recruitment and projects",
+    "contactEyebrow": "Professional contact",
+    "contactTitle": "Let's discuss",
+    "contactAccent": "what you need.",
+    "contactDescription": "For recruitment, share the role and area of work. For a project, describe the problem and the outcome you need.",
+    "contactUnavailable": "Direct contact channels are not available in this version yet.",
+    "footer": "Database · Infrastructure · Technology Solutions",
+    "backTop": "Back to top"
+  },
+  "content": {
+    "competencies": [
+      {
+        "name": "Database",
+        "focus": "SQL Server",
+        "description": "Databases for business applications and processes.",
+        "detail": "Stated specialty"
+      },
+      {
+        "name": "Microsoft Infrastructure",
+        "focus": "Microsoft environments",
+        "description": "Infrastructure supporting the systems businesses rely on.",
+        "detail": "Stated specialty"
+      },
+      {
+        "name": "Automation & Integrations",
+        "focus": "Workflows and systems",
+        "description": "Process automation and connections between applications.",
+        "detail": "Stated specialty"
+      },
+      {
+        "name": "Development",
+        "focus": "React · TypeScript · Vite",
+        "description": "Web applications with responsive interfaces and accessibility testing.",
+        "detail": "Demonstrated in this project: React, TypeScript, Vite, Playwright and axe. See the Projects section."
+      }
+    ],
+    "experiences": [
+      {
+        "organization": "Personal project · Professional portfolio",
+        "role": "Portfolio planning and coordination",
+        "period": "2026 — present",
+        "activity": "Defining the positioning, specialties and acceptance criteria; overseeing implementation of this application.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Playwright"
+        ],
+        "contributions": [
+          "Project scope, accessibility and responsiveness criteria, and publishing preparation documented in the repository."
+        ]
+      }
+    ],
+    "services": [
+      {
+        "title": "Database",
+        "description": "Need to organize data or connect it to an application? Start by assessing the structure and requirements with SQL Server.",
+        "scope": "Scope: data structures and application integration. Activities and access are agreed before the engagement."
+      },
+      {
+        "title": "Infrastructure & Automation",
+        "description": "Does your team rely on repetitive tasks or disconnected systems? We can assess the Microsoft environment and the workflows involved.",
+        "scope": "Scope: environment assessment and an automation proposal. Implementation depends on technical evaluation and the necessary permissions."
+      },
+      {
+        "title": "Web Applications",
+        "description": "Need an interface for a business process? The proposal starts with the features and the people who will use them.",
+        "scope": "Scope: interface, integrations and acceptance criteria. Timelines and deliverables are agreed for each project."
+      }
+    ],
+    "projects": [
+      {
+        "id": "portfolio-profissional",
+        "name": "Professional Portfolio",
+        "summary": "React, TypeScript and Vite for an accessible professional presentation.",
+        "context": "Present specialties and projects to recruiters and clients with information they can verify.",
+        "solution": "A React and TypeScript site with an official portrait, section navigation, case studies and automated accessibility and responsive layout tests.",
+        "contribution": "Defining the positioning and scope; overseeing implementation and reviewing deliverables.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Playwright"
+        ],
+        "status": "published",
+        "image": {
+          "src": "/images/portfolio-foundation.png",
+          "alt": "Authentic screenshot of the first desktop version of this portfolio.",
+          "caption": "Project foundation · Sprint 01 · actual interface screenshot",
+          "width": 1440,
+          "height": 3108
+        }
+      },
+      {
+        "id": "obsidian-chess-lab",
+        "name": "Obsidian Chess Lab",
+        "summary": "Chess, game analysis and study in the browser.",
+        "context": "Bring chess play and game review together in a study environment.",
+        "solution": "A web application with bot play, PGN/Chess.com imports and guided review with Stockfish in the browser. An evolving release candidate.",
+        "contribution": "Presented using the public application and verified documentation. Individual responsibilities have not been detailed yet.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "chess.js",
+          "react-chessboard",
+          "Stockfish.js"
+        ],
+        "status": "development",
+        "image": {
+          "src": "/images/obsidian-chess-lab.png",
+          "alt": "Actual screenshot of the published Obsidian Chess Lab homepage.",
+          "caption": "Published application · actual screenshot · November 1, 2026",
+          "width": 1440,
+          "height": 900
+        },
+        "links": [
+          {
+            "label": "application",
+            "url": "https://obsidian-chess-lab.pitterller.workers.dev/"
+          }
+        ]
+      },
+      {
+        "id": "jarvis-desktop",
+        "name": "Jarvis Desktop",
+        "summary": "A visual Windows assistant at the local prototype stage.",
+        "context": "Explore how to guide users through digital tasks while keeping them in control of their actions.",
+        "solution": "The development branch contains local chat with simulated responses. Connected AI, screen context and intelligent guidance remain planned; no public installer is confirmed.",
+        "contribution": "Scope and status reflect verified documentation. Individual responsibilities have not been detailed yet.",
+        "technologies": [
+          "Electron",
+          "TypeScript"
+        ],
+        "status": "prototype"
+      }
+    ]
+  }
+}

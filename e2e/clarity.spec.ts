@@ -47,7 +47,7 @@ test('prepara identidade e contatos sem publicar dados de teste no site', async 
 test('em movimento reduzido o reveal do projeto permanece estático com foco visível', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/')
-  const card = page.locator('.interactive-project-card')
+  const card = page.locator('.project-slide[aria-hidden="false"] .interactive-project-card')
   await card.hover()
   await expect(card.locator('img')).toHaveCSS('transform', 'none')
   const action = card.getByRole('link', { name: 'Ver captura da interface' })

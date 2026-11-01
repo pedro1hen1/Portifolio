@@ -1,0 +1,143 @@
+{
+  "phase": "after",
+  "measuredAt": "2026-11-01T18:05:57.265Z",
+  "gitHeadAtMeasurement": "12bdbc1e6587afc88f1824330942510074349635",
+  "browser": "Chromium / Playwright 1.64.1 / Windows x64",
+  "conditions": {
+    "load": "150ms RTT, 200000 bytes/s download, CPU 4x, cache disabled, 3 fresh contexts per viewport",
+    "interaction": "3 x 5s, native CPU/network, synthetic pointer events on rAF; timing includes benchmark overhead",
+    "caveats": "rAF cadence is not presented-frame FPS. Missed 60Hz slots are estimates. CPU sums matching processes of this isolated browser, as percent of one core; not total device utilization. Trace counts do not guarantee compositor delivery or GPU acceleration."
+  },
+  "assets": [
+    {
+      "file": "index-B9TNfQno.js",
+      "bytes": 305982,
+      "gzipBytes": 94302
+    },
+    {
+      "file": "index-wRP_Ve9F.css",
+      "bytes": 18206,
+      "gzipBytes": 4195
+    }
+  ],
+  "rows": [
+    {
+      "viewport": "desktop",
+      "run": 1,
+      "lcpMs": 2580,
+      "cls": 0,
+      "scriptMs": 432.287,
+      "taskMs": 1959.029
+    },
+    {
+      "viewport": "desktop",
+      "run": 2,
+      "lcpMs": 2180,
+      "cls": 0,
+      "scriptMs": 286.59200000000004,
+      "taskMs": 1449.046
+    },
+    {
+      "viewport": "desktop",
+      "run": 3,
+      "lcpMs": 2572,
+      "cls": 0,
+      "scriptMs": 440.87,
+      "taskMs": 1892.489
+    },
+    {
+      "viewport": "mobile",
+      "run": 1,
+      "lcpMs": 2240,
+      "cls": 0,
+      "scriptMs": 425.605,
+      "taskMs": 1519.7830000000001
+    },
+    {
+      "viewport": "mobile",
+      "run": 2,
+      "lcpMs": 2392,
+      "cls": 0,
+      "scriptMs": 458.92199999999997,
+      "taskMs": 1646.242
+    },
+    {
+      "viewport": "mobile",
+      "run": 3,
+      "lcpMs": 2576,
+      "cls": 0,
+      "scriptMs": 543.9770000000001,
+      "taskMs": 1892.4730000000002
+    }
+  ],
+  "interactions": [
+    {
+      "run": 1,
+      "elapsedMs": 5106.300000011921,
+      "frames": 301,
+      "rafHz": 60.169915042478756,
+      "p95FrameMs": 16.799999999999727,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 56.248,
+      "layoutMs": 0.7070000000000132,
+      "styleMs": 40.332,
+      "browserCpuCorePercent": 17.30460411644316,
+      "trace": {
+        "DrawFrame": 305,
+        "DroppedFrame": 1,
+        "Paint": 3,
+        "Layout": 1,
+        "UpdateLayoutTree": 306
+      }
+    },
+    {
+      "run": 2,
+      "elapsedMs": 5110.100000023842,
+      "frames": 302,
+      "rafHz": 60.299902161979816,
+      "p95FrameMs": 16.799999999999272,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 48.409,
+      "layoutMs": 0.23999999999999022,
+      "styleMs": 35.75299999999999,
+      "browserCpuCorePercent": 13.738517837160222
+    },
+    {
+      "run": 3,
+      "elapsedMs": 5128.899999976158,
+      "frames": 302,
+      "rafHz": 60.24456901209244,
+      "p95FrameMs": 16.799999999999727,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 53.196999999999996,
+      "layoutMs": 0.16900000000000248,
+      "styleMs": 39.949000000000005,
+      "browserCpuCorePercent": 15.587123944777954
+    }
+  ],
+  "summary": {
+    "load": [
+      {
+        "viewport": "desktop",
+        "medianLcpMs": 2572,
+        "maxCls": 0,
+        "medianScriptMs": 432.287
+      },
+      {
+        "viewport": "mobile",
+        "medianLcpMs": 2392,
+        "maxCls": 0,
+        "medianScriptMs": 458.92199999999997
+      }
+    ],
+    "interaction": {
+      "medianRafHz": 60.24456901209244,
+      "medianScriptMs": 53.196999999999996,
+      "medianBrowserCpuCorePercent": 15.587123944777954,
+      "maxLongTasks": 0
+    }
+  }
+}

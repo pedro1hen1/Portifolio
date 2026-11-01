@@ -1,0 +1,150 @@
+{
+  "measuredAt": "2026-11-01T18:14:17.245Z",
+  "conditions": "Chromium, native CPU/network, 3 fresh contexts. Script/task costs include automation overhead and rendering; not INP. JSON source gzip is not an isolated production bundle contribution.",
+  "samples": [
+    {
+      "run": 1,
+      "name": "language-pt-to-en",
+      "scriptMs": 13.587000000000002,
+      "taskMs": 70.891
+    },
+    {
+      "run": 1,
+      "name": "theme-dark-to-light",
+      "scriptMs": 4.421000000000001,
+      "taskMs": 29.110999999999997
+    },
+    {
+      "run": 1,
+      "name": "carousel-first-to-second",
+      "scriptMs": 22.149999999999995,
+      "taskMs": 173.26399999999998
+    },
+    {
+      "run": 1,
+      "name": "initial-network",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-CFByLiGg.js",
+          "bytes": 94708
+        },
+        {
+          "path": "/assets/index-wRP_Ve9F.css",
+          "bytes": 4495
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "bytes": 24832
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "name": "language-pt-to-en",
+      "scriptMs": 9.767999999999999,
+      "taskMs": 54.474000000000025
+    },
+    {
+      "run": 2,
+      "name": "theme-dark-to-light",
+      "scriptMs": 1.5320000000000056,
+      "taskMs": 16.703000000000024
+    },
+    {
+      "run": 2,
+      "name": "carousel-first-to-second",
+      "scriptMs": 18.902,
+      "taskMs": 136.57399999999998
+    },
+    {
+      "run": 2,
+      "name": "initial-network",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-CFByLiGg.js",
+          "bytes": 94708
+        },
+        {
+          "path": "/assets/index-wRP_Ve9F.css",
+          "bytes": 4495
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "bytes": 24832
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "name": "language-pt-to-en",
+      "scriptMs": 10.203000000000003,
+      "taskMs": 49.46899999999999
+    },
+    {
+      "run": 3,
+      "name": "theme-dark-to-light",
+      "scriptMs": 1.9859999999999947,
+      "taskMs": 13.71
+    },
+    {
+      "run": 3,
+      "name": "carousel-first-to-second",
+      "scriptMs": 21.039999999999996,
+      "taskMs": 133.27999999999994
+    },
+    {
+      "run": 3,
+      "name": "initial-network",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-CFByLiGg.js",
+          "bytes": 94708
+        },
+        {
+          "path": "/assets/index-wRP_Ve9F.css",
+          "bytes": 4495
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "bytes": 24832
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "locale": "pt-BR",
+      "sourceBytes": 11091,
+      "sourceGzipBytes": 3526
+    },
+    {
+      "locale": "en-US",
+      "sourceBytes": 10609,
+      "sourceGzipBytes": 3292
+    }
+  ]
+}

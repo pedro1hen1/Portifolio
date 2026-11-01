@@ -74,3 +74,14 @@ A auditoria de desenvolvimento continua com alertas moderados, detalhados na [va
 
 [Relatório e matriz de clareza](./docs/sprint05.md), [pendências editoriais](./docs/conteudo-pendente.md) e [evidências reais](./screenshots/README.md).
 Para comparar com o build da Sprint 04 sem sobrescrever seus registros, usar `node scripts/measure-dataflow.mjs before docs/performance-sprint05` no build anterior e `node scripts/measure-dataflow.mjs after docs/performance-sprint05` no novo, com preview em 5173. A SHA base, os hashes de assets e as condições ficam nos JSONs; não interpretar amostras locais como resultados de usuários reais.
+
+## Sprint 06 — Experience 2.0
+
+[Relatório e auditoria](./docs/sprint06.md): composição integrada do Hero, Minha atuação, PT-BR/EN, temas Sistema/Claro/Escuro e três projetos em carrossel nativo. Desenvolvimento exclusivo na develop; Main e Cloudflare preservadas.
+
+- [Traduções](./src/locales/): recursos locais; [configuração i18next](./src/i18n.ts).
+- [Preferência de tema](./src/useTheme.ts) e [bootstrap anterior ao React](./public/preferences.js), sem script inline.
+- [Cabeçalho](./src/components/Header.tsx), [atuação](./src/components/AreasOfExpertise.tsx) e [carrossel](./src/components/ProjectCarousel.tsx).
+- [Evidências e vídeo](./screenshots/README.md). Alterar nome, assinatura ou contatos somente após autorização explícita.
+
+Medição: com preview em 5173, `node scripts/measure-dataflow.mjs after docs/performance-sprint06` e `node scripts/measure-experience.mjs`. Os dados não são métricas de usuários reais nem garantia de FPS/INP. Os scripts escrevem evidências de laboratório; não executam deploy.

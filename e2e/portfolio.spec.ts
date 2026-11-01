@@ -16,7 +16,7 @@ test('apresenta a identidade técnica e permite navegar por teclado', async ({ p
   await page.getByRole('link', { name: 'Explorar projetos' }).click()
   await expect(page).toHaveURL(/#projetos$/)
   await expect(page.locator('#projetos')).toBeInViewport()
-  await expect(page.getByRole('article', { name: 'Portfólio profissional' })).toContainText('Em desenvolvimento')
+  await expect(page.getByRole('article', { name: 'Portfólio profissional' })).toContainText('Publicado / em evolução')
   const caseStudy = page.getByRole('article', { name: 'Portfólio profissional' })
   await expect(caseStudy.getByRole('heading', { name: 'Problema' })).toBeVisible()
   await expect(caseStudy.getByRole('heading', { name: 'O que foi desenvolvido', exact: true })).toBeVisible()
@@ -64,6 +64,7 @@ test('respeita movimento reduzido e mantém foco visível', async ({ page }) => 
 })
 
 test('serve assets compilados e preserva metadados sem recursos externos', async ({ page, request }) => {
+  await page.setViewportSize({ width: 1440, height: 1000 })
   const requests: string[] = []
   const failedRequests: string[] = []
   const headersFile = await request.get('/_headers')
@@ -124,6 +125,6 @@ test('preserva o original e carrega variantes do retrato sem distorção', async
   try {
     const highDensityPage = await highDensity.newPage()
     await highDensityPage.goto('http://127.0.0.1:4173/')
-    await expect(highDensityPage.locator('.portrait img')).toHaveJSProperty('currentSrc', 'http://127.0.0.1:4173/images/portrait/portrait-768.webp')
+    await expect(highDensityPage.locator('.portrait img')).toHaveJSProperty('currentSrc', 'http://127.0.0.1:4173/images/portrait/portrait-640.webp')
   } finally { await highDensity.close() }
 })
