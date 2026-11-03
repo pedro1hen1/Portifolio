@@ -59,3 +59,7 @@ Não há domínio público confirmado do próprio portfólio, URLs localizadas/h
 ## Atualização — Missão 07
 
 Formação, ITIL 4 Foundation e estudos AZ-104/SQL Server preparados conforme os fatos informados pelo proprietário. Instituições acadêmicas, datas e conclusões desconhecidas não são inferidas. Consulte o [controle editorial da formação](formacao-editorial.md) para os campos confirmados e pendentes; nenhuma credencial Microsoft é atribuída pelo treinamento AZ-104. Não houve análise de diplomas ou certificados nesta sessão.
+
+## Atualização — Missão 08
+
+SQL Server e Infraestrutura Microsoft são o foco técnico, sem título sênior ou cargo corporativo atribuído. [Controle editorial DBA](editorial-dba.md): identidade, currículo/contatos PT/EN, responsabilidades profissionais e publicação dos estudos exigem aprovação. Quatro laboratórios seguem draft, sem resultados. [Sprint 09](labs/backup-recovery-sprint09.md) planeja o primeiro restore real; não usar a instância local existente sem autorização específica. Domínio gratuito e noindex preservados.

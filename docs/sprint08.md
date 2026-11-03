@@ -123,3 +123,9 @@ Criados: TechnicalProjects, modelos Experience/TechnicalCaseStudy, testes DBA, s
 [Galeria](../screenshots/sprint08/README.md): Hero Dark/Light, atuação, experiência, categorias de projetos, formação, mobile, inglês, homepage e navegação. Comparação com imagens reais arquivadas de Sprint 07; vídeo de navegação real. Metadados identificam código de origem, ambiente e resoluções; não se apresentam capturas de SQL inexistente.
 
 Recomendação: pronta para revisão visual/editorial na develop; não promover à produção nesta missão. Confirmar identidade, contato/currículos, experiências e formação; medir comportamento em aparelho real. A Sprint 09 depende da aprovação do ambiente de laboratório e executará a primeira evidência DBA real, não uma promessa de trabalho já concluído.
+
+## Origem das evidências e estado Git
+
+Implementação e código das capturas: `0122050da5d3b9758ece057edbda9407db7993d0`. Foram gerados 30 PNGs e um vídeo real, com PT/EN, Dark/Light e desktop/mobile. A revisão visual confirmou o Hero corrigido, a prioridade SQL Server, a mensagem técnica sem laboratório fictício e a separação das aplicações. O commit seguinte acrescenta apenas evidências e documentação.
+
+Main remota de referência: `19b1641d838eda263606114860d829b6b77ebf45`. A branch Main local permaneceu em `12bdbc1e6587afc88f1824330942510074349635`, sem sincronização ou checkout, conforme a restrição de não modificá-la. A produção segue a referência remota, não essa cópia local antiga. A SHA remota final da develop será conferida e informada na entrega após push sem force.

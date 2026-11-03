@@ -1,4 +1,4 @@
-Entrega atual: [Sprint 07 - formacao, idiomas e temas](./sprint07/README.md). Historico: [Missao 06.1](./sprint06-1/README.md).
+Entrega atual: [Sprint 08 - DBA-first](./sprint08/README.md). Historico: [Sprint 07](./sprint07/README.md) e [Missao 06.1](./sprint06-1/README.md).
 
 # Evidências visuais — Sprint 06
 

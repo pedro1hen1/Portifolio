@@ -1,0 +1,82 @@
+{
+  "sourceCommit": "0122050da5d3b9758ece057edbda9407db7993d0",
+  "capturedAt": "2026-11-03T00:40:20.348Z",
+  "node": "v24.20.0",
+  "environment": "Windows, Playwright Chromium 1.64.1, Vite compiled preview 5173",
+  "staticMotion": "reduce",
+  "videoMotion": "no-preference",
+  "captures": [
+    {
+      "language": "pt-BR",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "language": "pt-BR",
+      "theme": "dark",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      }
+    },
+    {
+      "language": "pt-BR",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "language": "pt-BR",
+      "theme": "light",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      }
+    },
+    {
+      "language": "en-US",
+      "theme": "dark",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "language": "en-US",
+      "theme": "dark",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      }
+    },
+    {
+      "language": "en-US",
+      "theme": "light",
+      "device": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      }
+    },
+    {
+      "language": "en-US",
+      "theme": "light",
+      "device": "mobile",
+      "viewport": {
+        "width": 375,
+        "height": 900
+      }
+    }
+  ]
+}
