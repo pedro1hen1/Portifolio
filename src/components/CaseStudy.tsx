@@ -14,7 +14,7 @@ export function CaseStudy({ project, inactive = false, loadImage = true }: { pro
       </figure>
       <div className="case-content">
         <p className="status"><span aria-hidden="true" />{t(`status.${project.status}`)}</p>
-        <h3 id={`${project.id}-title`}>{project.name}</h3>
+        <h4 id={`${project.id}-title`}>{project.name}</h4>
         <p className="project-summary">{project.summary}</p>
         <ul className="tags" aria-label={t('project.technologies')}>
           {project.technologies.map(technology => <li key={technology}>{technology}</li>)}
@@ -23,9 +23,9 @@ export function CaseStudy({ project, inactive = false, loadImage = true }: { pro
         {project.links?.map(link => <a className="text-link" key={link.url} href={link.url}>{t(`project.${link.label}`)} <span aria-hidden="true">↗</span></a>)}
         <details className="case-details">
           <summary>{t('project.details')}</summary>
-          <div className="case-detail"><h4>{t('project.problem')}</h4><p>{project.context}</p></div>
-          <div className="case-detail"><h4>{t(project.status === 'prototype' ? 'project.goal' : 'project.solution')}</h4><p>{project.solution}</p></div>
-          <div className="case-detail"><h4>{t('project.contribution')}</h4><p>{project.contribution}</p></div>
+          <div className="case-detail"><h5>{t('project.problem')}</h5><p>{project.context}</p></div>
+          <div className="case-detail"><h5>{t(project.status === 'prototype' ? 'project.goal' : 'project.solution')}</h5><p>{project.solution}</p></div>
+          <div className="case-detail"><h5>{t('project.contribution')}</h5><p>{project.contribution}</p></div>
         </details>
       </div>
     </InteractiveProjectCard>

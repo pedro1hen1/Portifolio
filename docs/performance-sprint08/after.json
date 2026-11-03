@@ -1,0 +1,352 @@
+{
+  "phase": "after",
+  "measuredAt": "2026-11-03T00:37:49.511Z",
+  "gitHeadAtMeasurement": "19b1641d838eda263606114860d829b6b77ebf45",
+  "browser": "Chromium / Playwright 1.64.1 / Windows x64",
+  "conditions": {
+    "load": "150ms RTT, 200000 bytes/s download, CPU 4x, cache disabled, 3 fresh contexts per viewport",
+    "interaction": "3 x 5s, native CPU/network, synthetic pointer events on rAF; timing includes benchmark overhead",
+    "caveats": "rAF cadence is not presented-frame FPS. Missed 60Hz slots are estimates. CPU sums matching processes of this isolated browser, as percent of one core; not total device utilization. Trace counts do not guarantee compositor delivery or GPU acceleration."
+  },
+  "assets": [
+    {
+      "file": "embla-carousel.esm-BEQKEzAB.js",
+      "bytes": 17966,
+      "gzipBytes": 7210
+    },
+    {
+      "file": "index-CUx2dIpc.css",
+      "bytes": 20288,
+      "gzipBytes": 4490
+    },
+    {
+      "file": "index-DxbV0CT9.js",
+      "bytes": 319054,
+      "gzipBytes": 97775
+    }
+  ],
+  "rows": [
+    {
+      "viewport": "desktop",
+      "run": 1,
+      "lcpMs": 2372,
+      "cls": 0,
+      "lcpElement": "IMG",
+      "lcpUrl": "http://127.0.0.1:5173/images/portrait/portrait-384.webp",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 214.69999998807907,
+          "endMs": 396,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 220.30000001192093,
+          "endMs": 938,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 222.80000001192093,
+          "endMs": 455.9000000357628,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1348.4000000357628,
+          "endMs": 1634.5,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1432.800000011921,
+          "endMs": 1744.300000011921,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 413.24300000000005,
+      "taskMs": 1733.0749999999998
+    },
+    {
+      "viewport": "desktop",
+      "run": 2,
+      "lcpMs": 2388,
+      "cls": 0,
+      "lcpElement": "IMG",
+      "lcpUrl": "http://127.0.0.1:5173/images/portrait/portrait-384.webp",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 216.9000000357628,
+          "endMs": 399.7000000476837,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 220,
+          "endMs": 923.4000000357628,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 221.30000001192093,
+          "endMs": 445,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1315.300000011921,
+          "endMs": 1616.800000011921,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1392.5,
+          "endMs": 1710.5,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 387.531,
+      "taskMs": 1690.9080000000001
+    },
+    {
+      "viewport": "desktop",
+      "run": 3,
+      "lcpMs": 2376,
+      "cls": 0,
+      "lcpElement": "IMG",
+      "lcpUrl": "http://127.0.0.1:5173/images/portrait/portrait-384.webp",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 196.89999997615814,
+          "endMs": 372.19999998807907,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 198.5,
+          "endMs": 911.3999999761581,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 199.30000001192093,
+          "endMs": 418.80000001192093,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1253.300000011921,
+          "endMs": 1527.8999999761581,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1331.6000000238419,
+          "endMs": 1651.1000000238419,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 344.03099999999995,
+      "taskMs": 1673.6100000000001
+    },
+    {
+      "viewport": "mobile",
+      "run": 1,
+      "lcpMs": 2072,
+      "cls": 0,
+      "lcpElement": "H1",
+      "lcpUrl": "",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 211.60000002384186,
+          "endMs": 389.80000001192093,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 215.10000002384186,
+          "endMs": 915.5,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 219,
+          "endMs": 450.5,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1194.1000000238419,
+          "endMs": 1484.9000000357628,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1266.5,
+          "endMs": 1592.800000011921,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 272.902,
+      "taskMs": 1356.851
+    },
+    {
+      "viewport": "mobile",
+      "run": 2,
+      "lcpMs": 2624,
+      "cls": 0,
+      "lcpElement": "H1",
+      "lcpUrl": "",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 197.10000002384186,
+          "endMs": 368.10000002384186,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 199.69999998807907,
+          "endMs": 906.5,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 201.19999998807907,
+          "endMs": 413.89999997615814,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1453.699999988079,
+          "endMs": 1728.6000000238419,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1578.8999999761581,
+          "endMs": 1881.800000011921,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 547.6170000000001,
+      "taskMs": 1945.944
+    },
+    {
+      "viewport": "mobile",
+      "run": 3,
+      "lcpMs": 2528,
+      "cls": 0,
+      "lcpElement": "H1",
+      "lcpUrl": "",
+      "resources": [
+        {
+          "path": "/preferences.js",
+          "startMs": 214.69999998807907,
+          "endMs": 388.5999999642372,
+          "bytes": 811
+        },
+        {
+          "path": "/assets/index-DxbV0CT9.js",
+          "startMs": 215.89999997615814,
+          "endMs": 936.6999999880791,
+          "bytes": 98075
+        },
+        {
+          "path": "/assets/index-CUx2dIpc.css",
+          "startMs": 216.39999997615814,
+          "endMs": 433.5,
+          "bytes": 4790
+        },
+        {
+          "path": "/images/portrait/portrait-384.webp",
+          "startMs": 1386.7999999523163,
+          "endMs": 1687.5999999642372,
+          "bytes": 19658
+        },
+        {
+          "path": "/fonts/manrope-latin-variable.woff2",
+          "startMs": 1464.0999999642372,
+          "endMs": 1795.199999988079,
+          "bytes": 24832
+        }
+      ],
+      "scriptMs": 442.54900000000004,
+      "taskMs": 1781.892
+    }
+  ],
+  "interactions": [
+    {
+      "run": 1,
+      "elapsedMs": 5103.799999952316,
+      "frames": 301,
+      "rafHz": 60.191573180185294,
+      "p95FrameMs": 16.799999999999272,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 70.59199999999998,
+      "layoutMs": 1.1569999999999914,
+      "styleMs": 55.911,
+      "browserCpuCorePercent": 25.02897840847868,
+      "trace": {
+        "DrawFrame": 305,
+        "DroppedFrame": 1,
+        "Paint": 3,
+        "Layout": 1,
+        "UpdateLayoutTree": 306
+      }
+    },
+    {
+      "run": 2,
+      "elapsedMs": 5108.900000035763,
+      "frames": 302,
+      "rafHz": 60.32037710179419,
+      "p95FrameMs": 16.700000000000728,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 71.09200000000001,
+      "layoutMs": 0.24599999999996847,
+      "styleMs": 55.657,
+      "browserCpuCorePercent": 22.40061461355652
+    },
+    {
+      "run": 3,
+      "elapsedMs": 5112.699999988079,
+      "frames": 302,
+      "rafHz": 60.28184757917598,
+      "p95FrameMs": 16.700000000000728,
+      "estimatedMissed60HzSlots": 0,
+      "longTasks": [],
+      "scriptMs": 58.82800000000002,
+      "layoutMs": 0.30199999999996896,
+      "styleMs": 46.88300000000001,
+      "browserCpuCorePercent": 19.611712011311784
+    }
+  ],
+  "summary": {
+    "load": [
+      {
+        "viewport": "desktop",
+        "medianLcpMs": 2376,
+        "maxCls": 0,
+        "medianScriptMs": 387.531
+      },
+      {
+        "viewport": "mobile",
+        "medianLcpMs": 2528,
+        "maxCls": 0,
+        "medianScriptMs": 442.54900000000004
+      }
+    ],
+    "interaction": {
+      "medianRafHz": 60.28184757917598,
+      "medianScriptMs": 70.59199999999998,
+      "medianBrowserCpuCorePercent": 22.40061461355652,
+      "maxLongTasks": 0
+    }
+  }
+}

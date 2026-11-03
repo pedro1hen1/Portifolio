@@ -50,7 +50,7 @@ main:focus { outline: none; }
 ::selection { color: var(--accent-ink); background: var(--accent); }
 figure, p, ul, ol { margin: 0; }
 p { line-height: 1.75; }
-h1, h2, h3, h4 { font-family: var(--font-heading); margin: 0; }
+h1, h2, h3, h4, h5 { font-family: var(--font-heading); margin: 0; }
 h1, h2 { font-weight: 500; letter-spacing: -.055em; }
 h2 { font-size: clamp(2rem, 4vw, 3.5rem); line-height: 1.18; }
 h2 em { font-style: normal; color: var(--accent); }
@@ -135,13 +135,24 @@ h1 > span { color: var(--accent); }
 .case-content { padding: var(--space-8); min-width: 0; }
 .status { display: flex; align-items: center; gap: var(--space-2); color: var(--accent); font: .625rem var(--font-mono); margin-bottom: var(--space-6); }
 .status > span { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
-.case-content h3 { font-size: 1.75rem; margin-bottom: var(--space-6); }
+.case-content > h4 { font-size: 1.75rem; margin-bottom: var(--space-6); }
 .case-content p:not(.status) { font-size: .875rem; color: var(--text-secondary); }
 .case-detail { margin-bottom: var(--space-6); }
-.case-detail h4 { color: var(--text); font-size: .8125rem; margin-bottom: var(--space-2); }
+.case-detail h5 { color: var(--text); font-size: .8125rem; margin-bottom: var(--space-2); }
 .tags { display: flex; flex-wrap: wrap; list-style: none; padding: 0; gap: var(--space-2); margin-block: var(--space-6); }
 .tags li { border: 1px solid var(--border); padding: var(--space-2) var(--space-3); color: var(--text-secondary); font: .625rem var(--font-mono); }
 .education-grid { display: grid; gap: var(--space-8); }
+.area-link:first-child { border-color: var(--accent); background: var(--surface); }
+.technical-projects { border: 1px solid var(--border); padding: var(--space-6); background: var(--surface-soft); }
+.technical-intro, .technical-empty > p:last-child, .authorial-heading p, .experience-unavailable { color: var(--text-secondary); font-size: .9375rem; }
+.technical-intro { margin-top: var(--space-3); }
+.technical-empty { margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid var(--border); }
+.technical-empty > p:last-child { margin-top: var(--space-3); max-width: 70ch; }
+.technical-case { margin-top: var(--space-6); border-top: 1px solid var(--border); padding-top: var(--space-6); }
+.authorial-heading { margin-block: var(--space-12) var(--space-6); }
+.authorial-heading h3 { font-size: 1.25rem; margin-bottom: var(--space-3); }
+.authorial-experience { margin-top: var(--space-6); border-top: 1px solid var(--border); }
+.authorial-experience summary { padding-block: var(--space-4); color: var(--accent); cursor: pointer; }
 .education-academic { border: 1px solid var(--border); background: var(--surface-soft); padding: var(--space-6); }
 .education-grid h3 { margin-bottom: var(--space-6); }
 .education-entry { padding-block: var(--space-6); border-top: 1px solid var(--border); }
@@ -241,7 +252,7 @@ button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 
 .theme-switcher { display: flex; align-items: center; gap: var(--space-2); color: var(--text-secondary); font-size: .75rem; }
 .theme-switcher select { min-height: 44px; color: var(--text); border: 1px solid var(--border); background: var(--surface-soft); padding: var(--space-2); border-radius: 3px; }
 .hero { padding-block: var(--space-12); gap: var(--space-8); }
-.hero h1 { font-size: clamp(2.25rem, 4.7vw, 4.25rem); margin-block: var(--space-6); }
+.hero h1 { font-size: clamp(2rem, 3.6vw, 3.25rem); margin-block: var(--space-6); }
 .hero-description { max-width: 50ch; font-size: 1rem; }
 .portrait { max-width: 320px; border-radius: 4px; box-shadow: var(--portrait-shadow); }
 .areas-of-expertise { min-width: 0; grid-column: 1 / -1; padding: var(--space-6); background: var(--surface-soft); border: 1px solid var(--border); border-radius: 4px; }
@@ -274,7 +285,7 @@ button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 
 .project-slide > article { width: 100%; }
 .case-study { grid-template-columns: 1fr; }
 .case-content { padding: var(--space-6); }
-.case-content h3 { margin-bottom: var(--space-3); }
+.case-content > h4 { margin-bottom: var(--space-3); }
 .case-content .project-summary { color: var(--text); font-size: 1rem; margin-bottom: var(--space-6); }
 .case-image-window { max-height: 320px; }
 .case-image-window img { min-height: 180px; object-fit: cover; object-position: top; }

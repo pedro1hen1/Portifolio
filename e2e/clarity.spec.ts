@@ -12,16 +12,16 @@ test('encontra especialidades, evidências e experiência pela navegação', asy
   await navigation.getByRole('link', { name: 'Experiência', exact: true }).click()
   await expect(page).toHaveURL(/#experiencia$/)
   await expect(page.locator('#experiencia')).toContainText('Projeto autoral')
-  await navigation.getByRole('link', { name: 'Competências' }).click()
+  await navigation.getByRole('link', { name: 'Atuação' }).click()
   await expect(page.locator('#competencias')).toContainText('Tecnologias neste projeto')
-  await expect(page.locator('#competencias')).toContainText('Especialidade declarada')
+  await expect(page.locator('#competencias')).toContainText('Foco técnico declarado')
   await expect(page.locator('#competencias')).not.toContainText(/Intune|Entra|Active Directory|T-SQL/)
   await navigation.getByRole('link', { name: 'Contato' }).click()
   await expect(page.locator('#contato a[href="#servicos"]')).toHaveCount(0)
   await expect(page.locator('#contato a')).toHaveCount(0)
   await expect(page.locator('.hero-name')).toHaveCount(0)
-  await expect(page.locator('header .brand')).toHaveAccessibleName(/Portfólio pessoal.*Dados & Infraestrutura/)
-  const levels = await page.locator('h1, h2, h3, h4').evaluateAll(headings => headings.map(heading => Number(heading.tagName.slice(1))))
+  await expect(page.locator('header .brand')).toHaveAccessibleName(/Portfólio pessoal.*SQL Server & Infraestrutura/)
+  const levels = await page.locator('h1, h2, h3, h4, h5').evaluateAll(headings => headings.map(heading => Number(heading.tagName.slice(1))))
   expect(levels.every((level, index) => index === 0 || level <= levels[index - 1] + 1)).toBe(true)
 })
 
@@ -30,7 +30,7 @@ test('prepara identidade e contatos sem publicar dados de teste no site', async 
   try {
     publicIdentity.name = 'Nome de teste'
     publicIdentity.signature = 'NT.'
-    contactChannels.push({ label: 'Canal de teste', url: 'https://example.test/perfil' })
+    contactChannels.push({ label: 'Canal de teste', url: 'https://example.test/perfil', kind: 'github', approved: true })
     await page.setContent(renderToStaticMarkup(createElement(App)))
     await expect(page.locator('.hero-name')).toHaveText('Nome de teste')
     await expect(page.locator('.brand-signature')).toHaveText('NT.')

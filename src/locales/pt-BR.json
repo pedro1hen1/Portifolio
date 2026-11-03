@@ -1,12 +1,12 @@
 {
   "brand": "Portfólio pessoal",
-  "brandSub": "Dados & Infraestrutura",
+  "brandSub": "SQL Server & Infraestrutura",
   "skip": "Pular para o conteúdo",
   "navigation": "Principal",
   "nav": {
     "sobre": "Sobre",
     "experiencia": "Experiência",
-    "competencias": "Competências",
+    "competencias": "Atuação",
     "formacao": "Formação",
     "projetos": "Projetos",
     "servicos": "Serviços",
@@ -20,8 +20,17 @@
     "certifications": "Certificações",
     "training": "Cursos e treinamentos",
     "validate": "Validar credencial",
-    "categories": { "degree": "Graduação tecnológica", "postgraduate": "Pós-graduação", "certification": "Certificação profissional", "training": "Curso / preparação" },
-    "completion": { "completed": "Concluída", "inProgress": "Em andamento", "planned": "Planejada" },
+    "categories": {
+      "degree": "Graduação tecnológica",
+      "postgraduate": "Pós-graduação",
+      "certification": "Certificação profissional",
+      "training": "Curso / preparação"
+    },
+    "completion": {
+      "completed": "Concluída",
+      "inProgress": "Em andamento",
+      "planned": "Planejada"
+    },
     "descriptions": {
       "ads": "Formação superior na área de desenvolvimento de sistemas.",
       "data-science": "Área de especialização: Ciência de Dados.",
@@ -64,60 +73,60 @@
   },
   "experienceTech": "Tecnologias da experiência",
   "meta": {
-    "title": "Banco de Dados & Infraestrutura | Portfólio",
-    "description": "Portfólio profissional: SQL Server, Infraestrutura Microsoft, Automação e Desenvolvimento de Aplicações.",
+    "title": "SQL Server & Infraestrutura Microsoft | Portfólio",
+    "description": "Foco técnico em administração SQL Server e Infraestrutura Microsoft. Sustentação, monitoramento, automação e evidências de projetos autorais.",
     "locale": "pt_BR"
   },
   "page": {
     "eyebrow": "Banco de Dados · Infraestrutura · Automação",
-    "intro": "Soluções para empresas",
-    "title": "Banco de Dados",
-    "titleSecond": "e Infraestrutura.",
-    "description": "SQL Server, ambientes Microsoft e automação. Uma atuação que conecta dados, sistemas e desenvolvimento de aplicações às necessidades do negócio.",
-    "projectsAction": "Explorar projetos",
-    "experienceAction": "Conhecer experiência",
+    "intro": "Foco técnico · DBA SQL Server",
+    "title": "Banco de Dados SQL Server",
+    "titleSecond": "e Infraestrutura Microsoft.",
+    "description": "Foco em SQL Server, sustentação, monitoramento e infraestrutura Microsoft. Automação e desenvolvimento complementam essa direção técnica.",
+    "projectsAction": "Explorar projetos técnicos",
+    "experienceAction": "Conhecer minha atuação",
     "areas": "Minha atuação",
-    "areasIntro": "Quatro especialidades, um olhar integrado para cada projeto.",
+    "areasIntro": "SQL Server em primeiro plano. Infraestrutura e automação como apoio; desenvolvimento como diferencial.",
     "areasHint": "Explore as áreas com o mouse ou pelo teclado.",
     "areasList": [
       {
-        "name": "Banco de Dados",
-        "description": "SQL Server e dados para aplicações empresariais."
+        "name": "Administração SQL Server",
+        "description": "Foco em administração, sustentação, monitoramento e diagnóstico."
       },
       {
-        "name": "Infraestrutura",
-        "description": "Ambientes e serviços do ecossistema Microsoft."
+        "name": "Infraestrutura Microsoft",
+        "description": "Ambientes Windows Server e serviços da plataforma Microsoft."
       },
       {
-        "name": "Automação",
-        "description": "Rotinas e integrações entre sistemas."
+        "name": "Automação de Operações",
+        "description": "Rotinas de manutenção, integração e tarefas técnicas."
       },
       {
-        "name": "Desenvolvimento de Aplicações",
-        "description": "Interfaces e soluções web para empresas."
+        "name": "Desenvolvimento de Soluções",
+        "description": "Aplicações e interfaces como recurso complementar para necessidades de negócio."
       }
     ],
     "central": "Soluções tecnológicas",
     "aboutLabel": "Atuação e evidências",
-    "aboutTitle": "Do contexto",
-    "aboutAccent": "à solução.",
-    "aboutLead": "Meu foco está em SQL Server, infraestrutura Microsoft e soluções para empresas.",
+    "aboutTitle": "SQL Server",
+    "aboutAccent": "como foco.",
+    "aboutLead": "Minha direção de especialização é a administração e sustentação de bancos de dados SQL Server, com infraestrutura Microsoft como área complementar.",
     "aboutParagraphs": [
-      "Este portfólio reúne minhas especialidades e os projetos que estou construindo. Em cada caso, você encontra o problema, o estado atual e as evidências disponíveis.",
-      "As tecnologias demonstradas nos projetos estão identificadas separadamente das especialidades profissionais declaradas."
+      "Monitoramento, diagnóstico e operação de ambientes são o centro dessa proposta. Automação e desenvolvimento apoiam a criação de ferramentas e soluções.",
+      "Os projetos autorais demonstram desenvolvimento de aplicações. Os laboratórios DBA terão evidências próprias de execução; planejamento e experiência profissional são apresentados separadamente."
     ],
     "experienceLabel": "Participação documentada",
     "experienceTitle": "Experiência",
-    "experienceAccent": "em projetos.",
-    "experienceDescription": "Projeto autoral, com escopo, tecnologias e participação documentados.",
+    "experienceAccent": "e contexto.",
+    "experienceDescription": "Histórico profissional e trabalhos autorais têm categorias e evidências distintas.",
     "competenciesLabel": "Tecnologias e contexto",
-    "competenciesTitle": "Especialidades",
-    "competenciesAccent": "e tecnologias.",
-    "competenciesDescription": "Áreas declaradas e ferramentas verificadas nos projetos. A listagem não atribui nível avançado a cada tecnologia.",
+    "competenciesTitle": "Atuação técnica",
+    "competenciesAccent": "e diferenciais.",
+    "competenciesDescription": "SQL Server e infraestrutura primeiro. As áreas de foco não equivalem a comprovação de experiência avançada em produção.",
     "projectsLabel": "Construção em prática",
-    "projectsTitle": "Projetos com",
-    "projectsAccent": "contexto e evidências.",
-    "projectsDescription": "Da aplicação publicada ao protótipo local. Veja o que existe hoje, o que está em evolução e o papel de cada tecnologia.",
+    "projectsTitle": "Projetos técnicos",
+    "projectsAccent": "e autorais.",
+    "projectsDescription": "Banco de dados e infraestrutura como prioridade. Aplicações complementares com seus estados e evidências reais.",
     "servicesLabel": "Escopos para contratação",
     "servicesTitle": "Como posso",
     "servicesAccent": "ajudar seu projeto.",
@@ -128,34 +137,36 @@
     "contactAccent": "sobre sua necessidade.",
     "contactDescription": "Para recrutamento, informe a oportunidade e a área de atuação. Para um projeto, descreva o problema e o que espera receber.",
     "contactUnavailable": "Os canais diretos de contato ainda não estão disponíveis nesta versão.",
-    "footer": "Banco de Dados · Infraestrutura · Soluções Tecnológicas",
-    "backTop": "Voltar ao início"
+    "footer": "SQL Server · Infraestrutura Microsoft · Automação",
+    "backTop": "Voltar ao início",
+    "experienceUnavailable": "O histórico profissional será apresentado após aprovação dos cargos, períodos e responsabilidades divulgáveis.",
+    "experienceAuthorial": "Ver participação em projeto autoral"
   },
   "content": {
     "competencies": [
       {
-        "name": "Banco de Dados",
-        "focus": "SQL Server",
-        "description": "Banco de dados para aplicações e processos empresariais.",
-        "detail": "Especialidade declarada"
+        "name": "Administração SQL Server",
+        "focus": "SQL Server · Operação e sustentação",
+        "description": "Monitoramento, diagnóstico e recuperação como frentes de estudo e especialização.",
+        "detail": "Foco técnico declarado. Laboratórios próprios ainda em preparação, sem resultados de produção atribuídos."
       },
       {
         "name": "Infraestrutura Microsoft",
-        "focus": "Ambientes Microsoft",
-        "description": "Infraestrutura que dá suporte aos sistemas utilizados pelas empresas.",
-        "detail": "Especialidade declarada"
+        "focus": "Windows Server · Ecossistema Microsoft",
+        "description": "Administração e suporte de ambientes que sustentam os sistemas corporativos.",
+        "detail": "Área complementar. Responsabilidades profissionais específicas dependem de confirmação editorial."
       },
       {
-        "name": "Automação e Integrações",
-        "focus": "Rotinas e sistemas",
-        "description": "Automação de processos e conexão entre aplicações.",
-        "detail": "Especialidade declarada"
+        "name": "Automação de Operações",
+        "focus": "Rotinas · Integrações",
+        "description": "Manutenção e automação de tarefas técnicas como apoio à operação.",
+        "detail": "Direção de atuação; scripts operacionais próprios serão identificados quando houver evidências."
       },
       {
-        "name": "Desenvolvimento",
+        "name": "Desenvolvimento de Soluções",
         "focus": "React · TypeScript · Vite",
-        "description": "Aplicações web com interfaces responsivas e testes de acessibilidade.",
-        "detail": "Tecnologias neste projeto: React, TypeScript, Vite, Playwright e axe. Veja a implementação na seção Projetos."
+        "description": "Aplicações web e interfaces como diferencial complementar.",
+        "detail": "Tecnologias neste projeto: React, TypeScript, Vite, Playwright e axe. Evidências na categoria de projetos autorais."
       }
     ],
     "experiences": [
@@ -172,49 +183,31 @@
         ],
         "contributions": [
           "Escopo e critérios de acessibilidade, responsividade e preparação para publicação documentados no projeto."
-        ]
+        ],
+        "id": "portfolio-involvement",
+        "kind": "authorial",
+        "visibility": "public",
+        "approved": true
       }
     ],
     "services": [
       {
-        "title": "Banco de Dados",
-        "description": "Precisa organizar dados ou conectá-los a uma aplicação? O ponto de partida é avaliar a estrutura e a necessidade com SQL Server.",
-        "scope": "Escopo: estrutura de dados e integração com aplicações. Atividades e acessos são definidos antes da contratação."
+        "title": "SQL Server: sustentação e diagnóstico",
+        "description": "Precisa investigar lentidão, falhas ou rotinas de backup? A proposta começa pelo levantamento do cenário e dos acessos autorizados.",
+        "scope": "Escopo a avaliar: diagnóstico, documentação e plano de ações. A execução é acordada após análise técnica."
       },
       {
-        "title": "Infraestrutura & Automação",
-        "description": "Sua equipe depende de tarefas repetitivas ou de sistemas desconectados? Podemos avaliar o ambiente Microsoft e as rotinas envolvidas.",
-        "scope": "Escopo: levantamento do ambiente e proposta de automação. A execução depende da avaliação técnica e das permissões necessárias."
+        "title": "Infraestrutura Microsoft e operações",
+        "description": "Avaliação de ambientes Windows Server e dos serviços que apoiam as aplicações da empresa.",
+        "scope": "Escopo a avaliar: levantamento, rotinas operacionais e oportunidades de automação, com permissões definidas."
       },
       {
-        "title": "Aplicações Web",
-        "description": "Precisa de uma interface para um processo da empresa? A proposta começa pelas funcionalidades e pelos usuários que vão utilizá-la.",
-        "scope": "Escopo: interface, integrações e critérios de aceite. Prazos e entregáveis são acordados para cada projeto."
+        "title": "Automação e soluções complementares",
+        "description": "Ferramentas e interfaces para apoiar rotinas técnicas e necessidades do negócio.",
+        "scope": "Escopo: aplicações, integrações e automações acordadas por projeto. Sem promessa de resultados antes da avaliação."
       }
     ],
     "projects": [
-      {
-        "id": "portfolio-profissional",
-        "name": "Portfólio Profissional",
-        "context": "Apresentar especialidades e projetos a recrutadores e clientes, com informações que possam ser verificadas.",
-        "solution": "Um site em React e TypeScript com fotografia oficial, navegação por seções, estudos de caso e testes automatizados de acessibilidade e responsividade.",
-        "contribution": "Definição do posicionamento e do escopo; acompanhamento da implementação e revisão das entregas.",
-        "technologies": [
-          "React",
-          "TypeScript",
-          "Vite",
-          "Playwright"
-        ],
-        "status": "published",
-        "image": {
-          "src": "/images/portfolio-experience.png",
-          "alt": "Captura autêntica do Portfólio Profissional na Sprint 06.",
-          "caption": "Interface real · Sprint 06 · 6c2a6e2",
-          "width": 1440,
-          "height": 1000
-        },
-        "summary": "React, TypeScript e Vite para uma apresentação profissional acessível."
-      },
       {
         "id": "obsidian-chess-lab",
         "name": "Obsidian Chess Lab",
@@ -257,7 +250,51 @@
           "TypeScript"
         ],
         "status": "prototype"
+      },
+      {
+        "id": "portfolio-profissional",
+        "name": "Portfólio Profissional",
+        "context": "Apresentar especialidades e projetos a recrutadores e clientes, com informações que possam ser verificadas.",
+        "solution": "Um site em React e TypeScript com fotografia oficial, navegação por seções, estudos de caso e testes automatizados de acessibilidade e responsividade.",
+        "contribution": "Definição do posicionamento e do escopo; acompanhamento da implementação e revisão das entregas.",
+        "technologies": [
+          "React",
+          "TypeScript",
+          "Vite",
+          "Playwright"
+        ],
+        "status": "published",
+        "image": {
+          "src": "/images/portfolio-experience.png",
+          "alt": "Captura autêntica do Portfólio Profissional na Sprint 06.",
+          "caption": "Interface real · Sprint 06 · 6c2a6e2",
+          "width": 1440,
+          "height": 1000
+        },
+        "summary": "React, TypeScript e Vite para uma apresentação profissional acessível."
       }
     ]
+  },
+  "experienceKinds": {
+    "professional": "Experiência profissional",
+    "authorial": "Projeto autoral",
+    "lab": "Laboratório técnico",
+    "training": "Treinamento"
+  },
+  "technical": {
+    "title": "Banco de Dados e Infraestrutura",
+    "intro": "Espaço reservado a estudos técnicos com documentação e evidências reproduzíveis.",
+    "preparing": "Laboratórios em preparação",
+    "empty": "Ainda não há laboratório DBA executado e validado para apresentar. Os planos permanecem separados das evidências publicadas.",
+    "authorial": "Aplicações e projetos autorais",
+    "authorialIntro": "Desenvolvimento como diferencial: aplicações existentes e um protótipo local, sem atribuí-los a experiência DBA em produção.",
+    "source": "Consultar fonte e documentação",
+    "status": {
+      "planned": "Planejado",
+      "development": "Em desenvolvimento",
+      "implemented": "Implementado",
+      "lab-validated": "Validado em laboratório",
+      "published": "Publicado"
+    }
   }
 }

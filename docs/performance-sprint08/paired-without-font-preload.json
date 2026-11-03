@@ -1,0 +1,145 @@
+{
+  "measuredAt": "2026-11-03T00:21:25.333Z",
+  "controlCommit": "19b1641d838eda263606114860d829b6b77ebf45",
+  "conditions": "Sequential alternating builds, fresh contexts, Chromium Windows, 150ms RTT, 200000 bytes/s download, CPU 4x, cache disabled. Control port 5174 archived Sprint 07; candidate port 5173. Same browser and machine; 3 pairs per viewport. Not field data.",
+  "rows": [
+    {
+      "variant": "control",
+      "viewport": "desktop",
+      "run": 1,
+      "lcpMs": 5508,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 638.525
+    },
+    {
+      "variant": "candidate",
+      "viewport": "desktop",
+      "run": 1,
+      "lcpMs": 7024,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 1307.9099999999999
+    },
+    {
+      "variant": "candidate",
+      "viewport": "desktop",
+      "run": 2,
+      "lcpMs": 5992,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 1480.498
+    },
+    {
+      "variant": "control",
+      "viewport": "desktop",
+      "run": 2,
+      "lcpMs": 4612,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 1075.667
+    },
+    {
+      "variant": "control",
+      "viewport": "desktop",
+      "run": 3,
+      "lcpMs": 3168,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 893.2280000000001
+    },
+    {
+      "variant": "candidate",
+      "viewport": "desktop",
+      "run": 3,
+      "lcpMs": 4112,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 724.589
+    },
+    {
+      "variant": "control",
+      "viewport": "mobile",
+      "run": 1,
+      "lcpMs": 3652,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 704.557
+    },
+    {
+      "variant": "candidate",
+      "viewport": "mobile",
+      "run": 1,
+      "lcpMs": 1556,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 157.93699999999998
+    },
+    {
+      "variant": "candidate",
+      "viewport": "mobile",
+      "run": 2,
+      "lcpMs": 3740,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 1048.0910000000001
+    },
+    {
+      "variant": "control",
+      "viewport": "mobile",
+      "run": 2,
+      "lcpMs": 4876,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 998.709
+    },
+    {
+      "variant": "control",
+      "viewport": "mobile",
+      "run": 3,
+      "lcpMs": 2228,
+      "cls": 0,
+      "element": "IMG",
+      "scriptMs": 426.238
+    },
+    {
+      "variant": "candidate",
+      "viewport": "mobile",
+      "run": 3,
+      "lcpMs": 3628,
+      "cls": 0,
+      "element": "H1",
+      "scriptMs": 699.8259999999999
+    }
+  ],
+  "summary": [
+    {
+      "viewport": "desktop",
+      "variant": "control",
+      "medianLcpMs": 4612,
+      "medianScriptMs": 893.2280000000001,
+      "maxCls": 0
+    },
+    {
+      "viewport": "desktop",
+      "variant": "candidate",
+      "medianLcpMs": 5992,
+      "medianScriptMs": 1307.9099999999999,
+      "maxCls": 0
+    },
+    {
+      "viewport": "mobile",
+      "variant": "control",
+      "medianLcpMs": 3652,
+      "medianScriptMs": 704.557,
+      "maxCls": 0
+    },
+    {
+      "viewport": "mobile",
+      "variant": "candidate",
+      "medianLcpMs": 3628,
+      "medianScriptMs": 699.8259999999999,
+      "maxCls": 0
+    }
+  ]
+}

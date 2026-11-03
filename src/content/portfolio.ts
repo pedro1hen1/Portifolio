@@ -1,17 +1,10 @@
 import pt from '../locales/pt-BR.json' with { type: 'json' }
+import type { Experience } from './experience'
+export type { Experience } from './experience'
 
 export const publicIdentity: { name: string | null; signature: string | null } = { name: null, signature: null }
 
-export const contactChannels: { label: string; url: `https://${string}` | `mailto:${string}` | `/${string}` }[] = []
-
-export interface Experience {
-  organization: string
-  role: string
-  period: string
-  activity: string
-  technologies: string[]
-  contributions?: string[]
-}
+export const contactChannels: { label: string; url: `https://${string}` | `mailto:${string}` | `/${string}`; kind: 'linkedin' | 'github' | 'email' | 'resume'; locale?: 'pt-BR' | 'en-US'; approved: boolean }[] = []
 
 export interface CaseStudy {
   id: string
@@ -28,7 +21,7 @@ export interface CaseStudy {
 
 
 export const competencies = pt.content.competencies
-export const experiences: Experience[] = pt.content.experiences
+export const experiences = pt.content.experiences as Experience[]
 export const projects = pt.content.projects as CaseStudy[]
 export const services = pt.content.services
 export interface PortfolioContent {

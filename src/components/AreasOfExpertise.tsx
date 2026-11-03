@@ -5,7 +5,7 @@ import { DataFlowField } from './DataFlowField'
 export function AreasOfExpertise() {
   const { t, i18n } = useTranslation()
   const areas = (i18n.getResourceBundle(i18n.resolvedLanguage ?? 'pt-BR', 'translation') as typeof pt).page.areasList
-  return <section className="areas-of-expertise" aria-labelledby="areas-title">
+  return <section className="areas-of-expertise" id="atuacao" aria-labelledby="areas-title">
     <div className="areas-heading"><div><h2 id="areas-title">{t('page.areas')}</h2><p>{t('page.areasIntro')}</p></div>
       <div className="expertise-map" aria-hidden="true"><DataFlowField /><span>{t('page.central')}</span></div>
     </div>

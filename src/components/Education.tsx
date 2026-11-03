@@ -15,7 +15,7 @@ export function Education({ entries }: { entries: EducationEntry[] }) {
     </article>
   }
   return <section className="container section" id="formacao" aria-labelledby="education-title">
-    <div className="section-label"><span>04 / {t('nav.formacao')}</span><span>{t('education.label')}</span></div>
+    <div className="section-label"><span>05 / {t('nav.formacao')}</span><span>{t('education.label')}</span></div>
     <div className="section-heading"><h2 id="education-title">{t('education.title')}</h2><p>{t('education.intro')}</p></div>
     <div className="education-grid">
       <div className="education-academic"><h3>{t('education.academic')}</h3>{visible.filter(entry => entry.category === 'degree' || entry.category === 'postgraduate').map(renderEntry)}</div>
