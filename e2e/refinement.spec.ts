@@ -1,5 +1,19 @@
 import { test, expect } from '@playwright/test'
 
+test('seleção direta mostra um projeto completo sem exibir o próximo', async ({ page }) => {
+  await page.goto('/')
+  await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+  const before = await page.locator('.carousel-viewport').boundingBox()
+  await page.locator('.project-selector button').last().click()
+  await expect(page.getByRole('status')).toHaveText('03 / 03')
+  await expect(page.locator('.project-selector button').last()).toHaveAttribute('aria-pressed', 'true')
+  const sizes = await page.locator('.carousel-viewport').evaluate(viewport => ({ viewport: viewport.getBoundingClientRect().width, slide: viewport.querySelector('.project-slide')!.getBoundingClientRect().width }))
+  expect(Math.abs(sizes.viewport - sizes.slide)).toBeLessThan(1)
+  const after = await page.locator('.carousel-viewport').boundingBox()
+  expect(Math.abs(before!.height - after!.height)).toBeLessThan(1)
+  await expect(page.locator('.project-slide[aria-hidden="true"] article[inert]')).toHaveCount(2)
+})
+
 test('apresentação editorial recorta slides e preserva detalhes acessíveis', async ({ page }) => {
   await page.goto('/')
   const viewport = page.locator('.carousel-viewport')
@@ -25,7 +39,7 @@ test('retrato não recebe camada inferior em nenhum tema', async ({ page }) => {
   }
 })
 
-test('mouse não arrasta e setas enquadram um slide completo', async ({ page }) => {
+test('mouse arrasta e setas enquadram um slide completo', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 })
   await page.goto('/')
   await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
@@ -34,6 +48,8 @@ test('mouse não arrasta e setas enquadram um slide completo', async ({ page }) 
   await page.mouse.down()
   await page.mouse.move(bounds.x + 40, bounds.y + 60, { steps: 15 })
   await page.mouse.up()
+  await expect(page.getByRole('status')).toHaveText('02 / 03')
+  await page.locator('.carousel-controls button').first().click()
   await expect(page.getByRole('status')).toHaveText('01 / 03')
   const next = page.locator('.carousel-controls button').last()
   await next.focus()

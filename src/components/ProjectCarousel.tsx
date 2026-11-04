@@ -12,6 +12,8 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
   const [ready, setReady] = useState(false)
   const [failed, setFailed] = useState(false)
   const [active, setActive] = useState(0)
+  const [direction, setDirection] = useState<'next' | 'previous'>('next')
+  const previousIndex = useRef(0)
   const [loadImages, setLoadImages] = useState(false)
   const track = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -27,15 +29,17 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
     import('embla-carousel').then(({ default: EmblaCarousel }) => {
       if (cancelled) return
       const instance = EmblaCarousel(viewportRef.current!, {
-        align: 'start', loop: false, slidesToScroll: 1, duration: 20,
-        watchDrag: (_api, event) => event.type === 'touchstart',
+        align: 'start', loop: false, slidesToScroll: 1, duration: 24, containScroll: false,
         breakpoints: { '(prefers-reduced-motion: reduce)': { duration: 0 } },
       })
       api.current = instance
+      previousIndex.current = instance.selectedScrollSnap()
       instance.on('select', select).on('reInit', select).on('pointerUp', release)
       setReady(true)
       function select() {
         const index = instance.selectedScrollSnap()
+        if (index !== previousIndex.current) setDirection(index > previousIndex.current ? 'next' : 'previous')
+        previousIndex.current = index
         const root = track.current!
         if (root.contains(document.activeElement) && !root.children[index].contains(document.activeElement)) root.focus({ preventScroll: true })
         setActive(index)
@@ -51,7 +55,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
     api.current?.scrollTo(index, matchMedia('(prefers-reduced-motion: reduce)').matches)
   }
 
-  return <div className={`project-carousel${failed ? ' is-static' : ''}`} role="region" aria-roledescription={t('project.carouselRole')} aria-label={t('project.carousel')}
+  return <div className={`project-carousel carousel-spotlight${failed ? ' is-static' : ''}`} data-direction={direction} role="region" aria-roledescription={t('project.carouselRole')} aria-label={t('project.carousel')}
     onKeyDown={event => {
       if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); move(active + (event.key === 'ArrowRight' ? 1 : -1)) }
     }}>
@@ -62,9 +66,9 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
         </div>)}
       </div>
     </div>
-    <div className="carousel-toolbar"><p>{t('project.instructions')}</p><div className="carousel-controls">
+    <div className="carousel-toolbar"><div><p>{t('project.instructions')}</p><div className="project-selector" role="group" aria-label={t('project.carousel')}>{projects.map((project, index) => <button type="button" key={project.id} aria-pressed={active === index} disabled={!ready} onClick={() => move(index)}>{project.name}</button>)}</div></div><div className="carousel-controls">
       <Button className="secondary carousel-arrow" disabled={!ready} aria-label={t('project.previous')} aria-disabled={active === 0} onClick={() => move(active - 1)}>&larr;</Button>
-      <span role="status" aria-live="polite" aria-atomic="true">{String(active + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}</span>
+      <span className="carousel-position"><span role="status" aria-live="polite" aria-atomic="true">{String(active + 1).padStart(2, '0')} / {String(projects.length).padStart(2, '0')}</span><span className="carousel-dots" aria-hidden="true">{projects.map((project, index) => <i key={project.id} data-current={index === active} />)}</span></span>
       <Button className="secondary carousel-arrow" disabled={!ready} aria-label={t('project.next')} aria-disabled={active === projects.length - 1} onClick={() => move(active + 1)}>&rarr;</Button>
     </div></div>
   </div>

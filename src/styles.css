@@ -1,4 +1,4 @@
-﻿@font-face {
+@font-face {
   font-family: Manrope;
   src: url('/fonts/manrope-latin-variable.woff2') format('woff2');
   font-style: normal;
@@ -279,6 +279,40 @@ button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 
 .carousel-track { display: flex; touch-action: pan-y pinch-zoom; }
 .project-slide { flex: 0 0 100%; min-width: 0; display: flex; }
 .carousel-arrow[aria-disabled='true'] { opacity: .45; cursor: default; }
+.carousel-viewport { cursor: grab; }
+.carousel-viewport:active { cursor: grabbing; }
+.carousel-track { gap: 0; }
+.project-slide { flex-basis: 100%; }
+.carousel-position { display: grid; gap: .5rem; justify-items: center; }
+.carousel-dots { display: flex; gap: .35rem; }
+.carousel-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--border); }
+.carousel-dots i[data-current='true'] { width: 18px; border-radius: 6px; background: var(--accent); }
+.carousel-arrow { border-radius: 50%; font-size: 1.25rem; }
+.carousel-arrow:not([aria-disabled='true']):is(:hover, :focus-visible) { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.carousel-arrow:not([aria-disabled='true']):active { transform: scale(.94); }
+@media (prefers-reduced-motion: no-preference) { .carousel-arrow { transition: opacity .2s ease, color .2s ease, background-color .2s ease, border-color .2s ease, transform .2s ease; } }
+@media (hover: none) { .carousel-viewport { cursor: auto; } }
+
+.carousel-variant, .project-selector { display: flex; flex-wrap: wrap; gap: .5rem; }
+.carousel-variant { margin-bottom: 1rem; }
+.project-selector { margin-top: 1rem; }
+.carousel-variant button, .project-selector button { min-height: 44px; padding: .55rem .8rem; border: 1px solid var(--border); border-radius: .35rem; background: var(--surface-soft); color: var(--text); cursor: pointer; font: inherit; font-size: .8rem; }
+.carousel-variant button[aria-pressed='true'], .project-selector button[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.carousel-variant button:focus-visible, .project-selector button:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 3px; }
+.case-image-window { max-height: none; display: grid; place-items: center; }
+.case-image-window img { max-height: 360px; width: 100%; object-fit: contain; }
+.carousel-spotlight { --spotlight-entry: 12px; }
+.carousel-spotlight[data-direction='previous'] { --spotlight-entry: -12px; }
+.carousel-spotlight .interactive-project-card:is(:hover, :focus-within) .case-image-window img { transform: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .carousel-spotlight .project-slide[aria-hidden='false'] .case-content > * { animation: spotlight-enter .5s var(--motion-ease) both; }
+  .carousel-spotlight .project-slide[aria-hidden='false'] .case-content > :nth-child(3) { animation-delay: .04s; }
+  .carousel-spotlight .project-slide[aria-hidden='false'] .case-content > :nth-child(4) { animation-delay: .08s; }
+  .carousel-spotlight .project-slide[aria-hidden='false'] .case-image-window img { animation: spotlight-image .55s var(--motion-ease) both; }
+  @keyframes spotlight-enter { from { transform: translateX(var(--spotlight-entry)); } to { transform: translateX(0); } }
+  @keyframes spotlight-image { from { opacity: .65; transform: scale(.985); } to { opacity: 1; transform: scale(1); } }
+}
+
 .case-details { margin-top: var(--space-6); border-top: 1px solid var(--border); }
 .case-details summary { padding-block: var(--space-4); color: var(--accent); cursor: pointer; font-size: .875rem; }
 .case-details .case-detail:last-child { margin-bottom: 0; }
