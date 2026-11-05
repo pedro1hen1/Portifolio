@@ -1,4 +1,4 @@
-export type EducationCategory = 'degree' | 'postgraduate' | 'certification' | 'training'
+export type EducationCategory = 'degree' | 'postgraduate' | 'certification' | 'training' | 'study'
 
 export interface EducationEntry {
   id: string
@@ -15,9 +15,12 @@ export interface EducationEntry {
 
 // Only confirmed fields belong here; unapproved details stay in the editorial document.
 export const education: EducationEntry[] = [
-  { id: 'ads', category: 'degree', title: 'Análise e Desenvolvimento de Sistemas', completion: 'completed', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'dates', 'validation'] },
-  { id: 'data-science', category: 'postgraduate', title: 'Ciência de Dados', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'completion', 'dates', 'validation'] },
-  { id: 'itil', category: 'certification', title: 'ITIL 4 Foundation', visibility: 'public', editorialState: 'partial', pendingFields: ['institution', 'dates', 'validation'] },
+  { id: 'ads', category: 'degree', title: 'Análise e Desenvolvimento de Sistemas', institution: 'Faculdade Projeção', completion: 'completed', date: '2021', visibility: 'public', editorialState: 'partial', pendingFields: ['validation'] },
+  { id: 'data-science', category: 'postgraduate', title: 'Ciência de Dados', institution: 'Gran Faculdade', completion: 'completed', date: '2025', visibility: 'public', editorialState: 'partial', pendingFields: ['validation'] },
+  { id: 'itil', category: 'certification', title: 'ITIL 4 Foundation', institution: 'PeopleCert', visibility: 'public', editorialState: 'partial', pendingFields: ['dates', 'validation'] },
   { id: 'azure', category: 'training', title: 'Microsoft Azure — AZ-104', visibility: 'public', editorialState: 'partial', pendingFields: ['completion', 'dates', 'validation'] },
   { id: 'sql-server', category: 'training', title: 'SQL Server', institution: 'Alura', visibility: 'public', editorialState: 'partial', pendingFields: ['officialTitle', 'completion', 'dates', 'validation'] },
+  { id: 'postgresql', category: 'study', title: 'PostgreSQL', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
+  { id: 'oracle', category: 'study', title: 'Oracle Database', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
+  { id: 'power-automate', category: 'study', title: 'Power Automate', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
 ]

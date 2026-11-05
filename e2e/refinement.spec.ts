@@ -3,6 +3,7 @@ import { test, expect } from '@playwright/test'
 test('seleção direta mostra um projeto completo sem exibir o próximo', async ({ page }) => {
   await page.goto('/')
   await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+  await expect(page.locator('.project-selector button').first()).toBeEnabled()
   const before = await page.locator('.carousel-viewport').boundingBox()
   await page.locator('.project-selector button').last().click()
   await expect(page.getByRole('status')).toHaveText('03 / 03')
@@ -43,6 +44,7 @@ test('mouse arrasta e setas enquadram um slide completo', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 1000 })
   await page.goto('/')
   await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
+  await expect(page.locator('.project-selector button').first()).toBeEnabled()
   const bounds = (await page.locator('.carousel-viewport').boundingBox())!
   await page.mouse.move(bounds.x + bounds.width - 40, bounds.y + 60)
   await page.mouse.down()

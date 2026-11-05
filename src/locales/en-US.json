@@ -1,6 +1,7 @@
 {
-  "brand": "Personal portfolio",
-  "brandSub": "SQL Server & Infrastructure",
+  "brand": "SQL Server & Microsoft Infrastructure",
+  "brandSub": "SQL Server & Microsoft Infrastructure",
+  "reviewSpecialty": "SQL Server & Microsoft Infrastructure",
   "skip": "Skip to content",
   "navigation": "Main navigation",
   "nav": {
@@ -24,7 +25,8 @@
       "degree": "Undergraduate technology degree",
       "postgraduate": "Postgraduate studies",
       "certification": "Professional certification",
-      "training": "Course / exam preparation"
+      "training": "Course / exam preparation",
+      "study": "Ongoing study"
     },
     "completion": {
       "completed": "Completed",
@@ -36,8 +38,12 @@
       "data-science": "Field of specialization: data science.",
       "itil": "IT service management.",
       "azure": "Preparation focused on Azure environment administration.",
-      "sql-server": "SQL Server studies through Alura."
-    }
+      "sql-server": "SQL Server studies through Alura.",
+      "postgresql": "Study of PostgreSQL.",
+      "oracle": "Study of Oracle Database.",
+      "power-automate": "Studying Power Automate."
+    },
+    "studies": "Areas of study"
   },
   "language": "Language",
   "theme": "Theme",
@@ -47,6 +53,8 @@
   "portraitLabel": "Official professional portrait",
   "portraitAlt": "Professional portrait wearing a navy blazer and white shirt, with a softly blurred office background.",
   "project": {
+    "parallax": "Experimental parallax",
+    "comparison": "Carousel comparison",
     "problem": "Problem",
     "solution": "What was built",
     "goal": "Goal and current stage",
@@ -73,7 +81,7 @@
   },
   "experienceTech": "Technologies used",
   "meta": {
-    "title": "SQL Server & Microsoft Infrastructure | Portfolio",
+    "title": "Pedro Silva | SQL Server & Microsoft Infrastructure",
     "description": "Technical focus on SQL Server administration and Microsoft infrastructure. Operations, monitoring, automation and evidence from independent projects.",
     "locale": "en_US"
   },
@@ -83,7 +91,7 @@
     "title": "SQL Server Databases",
     "titleSecond": "& Microsoft Infrastructure.",
     "description": "Focused on SQL Server operations, monitoring and Microsoft infrastructure. Automation and application development complement this technical direction.",
-    "projectsAction": "Explore technical projects",
+    "projectsAction": "Explore projects",
     "experienceAction": "Explore my expertise",
     "areas": "Areas of Expertise",
     "areasIntro": "SQL Server first. Infrastructure and automation provide support; application development adds another capability.",
@@ -115,17 +123,17 @@
       "Monitoring, diagnosis and environment operations are central to this direction. Automation and development support tools and solutions.",
       "Independent projects demonstrate application development. DBA labs will provide their own execution evidence; plans and professional experience are presented separately."
     ],
-    "experienceLabel": "Documented involvement",
-    "experienceTitle": "Experience",
-    "experienceAccent": "in context.",
-    "experienceDescription": "Professional history and independent work have distinct categories and evidence.",
+    "experienceLabel": "Professional background",
+    "experienceTitle": "Professional",
+    "experienceAccent": "experience.",
+    "experienceDescription": "My background spans specialized technical support, corporate infrastructure operations and hands-on SQL Server database administration.",
     "competenciesLabel": "Technologies in context",
     "competenciesTitle": "Technical focus",
     "competenciesAccent": "& supporting skills.",
-    "competenciesDescription": "SQL Server and infrastructure first. Focus areas do not establish advanced production experience.",
+    "competenciesDescription": "Areas of focus and technologies, with SQL Server first.",
     "projectsLabel": "Work in progress",
-    "projectsTitle": "Technical projects",
-    "projectsAccent": "& independent work.",
+    "projectsTitle": "Independent",
+    "projectsAccent": "projects.",
     "projectsDescription": "Databases and infrastructure take priority. Complementary applications retain their actual status and evidence.",
     "servicesLabel": "Engagement scopes",
     "servicesTitle": "How I can",
@@ -133,13 +141,13 @@
     "servicesDescription": "Service areas with timelines, access requirements and deliverables defined after a technical assessment.",
     "contactLabel": "Recruitment and projects",
     "contactEyebrow": "Professional contact",
-    "contactTitle": "Let's discuss",
-    "contactAccent": "what you need.",
-    "contactDescription": "For recruitment, share the role and area of work. For a project, describe the problem and the outcome you need.",
+    "contactTitle": "Let's connect.",
+    "contactAccent": "New connections, new projects.",
+    "contactDescription": "I work with SQL Server administration and operations, Microsoft infrastructure, and technology solutions. Whether you're looking to strengthen your team, discuss a project, or exchange ideas about technology, I'd be glad to connect.",
     "contactUnavailable": "Direct contact channels are not available in this version yet.",
     "footer": "SQL Server · Microsoft Infrastructure · Automation",
     "backTop": "Back to top",
-    "experienceUnavailable": "Professional history will be added after roles, dates and publishable responsibilities are approved.",
+    "experienceUnavailable": "Professional background under review.",
     "experienceAuthorial": "View independent project involvement"
   },
   "content": {
@@ -287,7 +295,7 @@
     "preparing": "Labs in preparation",
     "empty": "No executed and validated DBA lab is available to present yet. Plans remain separate from published evidence.",
     "authorial": "Applications & Independent Projects",
-    "authorialIntro": "Application development as a complementary skill: existing applications and a local prototype, not DBA production experience.",
+    "authorialIntro": "Web applications and a local prototype.",
     "source": "View source and documentation",
     "status": {
       "planned": "Planned",

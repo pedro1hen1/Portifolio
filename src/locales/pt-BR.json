@@ -1,6 +1,7 @@
 {
-  "brand": "Portfólio pessoal",
-  "brandSub": "SQL Server & Infraestrutura",
+  "brand": "SQL Server & Infraestrutura Microsoft",
+  "brandSub": "SQL Server & Infraestrutura Microsoft",
+  "reviewSpecialty": "SQL Server & Infraestrutura Microsoft",
   "skip": "Pular para o conteúdo",
   "navigation": "Principal",
   "nav": {
@@ -24,7 +25,8 @@
       "degree": "Graduação tecnológica",
       "postgraduate": "Pós-graduação",
       "certification": "Certificação profissional",
-      "training": "Curso / preparação"
+      "training": "Curso / preparação",
+      "study": "Estudo em desenvolvimento"
     },
     "completion": {
       "completed": "Concluída",
@@ -36,8 +38,12 @@
       "data-science": "Área de especialização: Ciência de Dados.",
       "itil": "Gestão de serviços de tecnologia da informação.",
       "azure": "Preparação voltada à administração de ambientes Azure.",
-      "sql-server": "Estudos de SQL Server pela plataforma Alura."
-    }
+      "sql-server": "Estudos de SQL Server pela plataforma Alura.",
+      "postgresql": "Estudo de PostgreSQL.",
+      "oracle": "Estudo de Oracle Database.",
+      "power-automate": "Estudo de Power Automate."
+    },
+    "studies": "Áreas de estudo"
   },
   "language": "Idioma",
   "theme": "Tema",
@@ -47,6 +53,8 @@
   "portraitLabel": "Retrato profissional oficial",
   "portraitAlt": "Retrato profissional com blazer azul-marinho e camisa branca, em escritório com fundo desfocado.",
   "project": {
+    "parallax": "Parallax experimental",
+    "comparison": "Comparação de carrosséis",
     "problem": "Problema",
     "solution": "O que foi desenvolvido",
     "goal": "Objetivo e estado atual",
@@ -73,7 +81,7 @@
   },
   "experienceTech": "Tecnologias da experiência",
   "meta": {
-    "title": "SQL Server & Infraestrutura Microsoft | Portfólio",
+    "title": "Pedro Silva | SQL Server e Infraestrutura Microsoft",
     "description": "Foco técnico em administração SQL Server e Infraestrutura Microsoft. Sustentação, monitoramento, automação e evidências de projetos autorais.",
     "locale": "pt_BR"
   },
@@ -83,7 +91,7 @@
     "title": "Banco de Dados SQL Server",
     "titleSecond": "e Infraestrutura Microsoft.",
     "description": "Foco em SQL Server, sustentação, monitoramento e infraestrutura Microsoft. Automação e desenvolvimento complementam essa direção técnica.",
-    "projectsAction": "Explorar projetos técnicos",
+    "projectsAction": "Explorar projetos",
     "experienceAction": "Conhecer minha atuação",
     "areas": "Minha atuação",
     "areasIntro": "SQL Server em primeiro plano. Infraestrutura e automação como apoio; desenvolvimento como diferencial.",
@@ -115,17 +123,17 @@
       "Monitoramento, diagnóstico e operação de ambientes são o centro dessa proposta. Automação e desenvolvimento apoiam a criação de ferramentas e soluções.",
       "Os projetos autorais demonstram desenvolvimento de aplicações. Os laboratórios DBA terão evidências próprias de execução; planejamento e experiência profissional são apresentados separadamente."
     ],
-    "experienceLabel": "Participação documentada",
+    "experienceLabel": "Trajetória profissional",
     "experienceTitle": "Experiência",
-    "experienceAccent": "e contexto.",
-    "experienceDescription": "Histórico profissional e trabalhos autorais têm categorias e evidências distintas.",
+    "experienceAccent": "profissional.",
+    "experienceDescription": "Minha trajetória reúne suporte técnico especializado, sustentação de infraestrutura corporativa e atuação prática na administração operacional de bancos de dados SQL Server.",
     "competenciesLabel": "Tecnologias e contexto",
     "competenciesTitle": "Atuação técnica",
     "competenciesAccent": "e diferenciais.",
-    "competenciesDescription": "SQL Server e infraestrutura primeiro. As áreas de foco não equivalem a comprovação de experiência avançada em produção.",
+    "competenciesDescription": "Tecnologias e áreas de atuação, com SQL Server em primeiro plano.",
     "projectsLabel": "Construção em prática",
-    "projectsTitle": "Projetos técnicos",
-    "projectsAccent": "e autorais.",
+    "projectsTitle": "Projetos",
+    "projectsAccent": "autorais.",
     "projectsDescription": "Banco de dados e infraestrutura como prioridade. Aplicações complementares com seus estados e evidências reais.",
     "servicesLabel": "Escopos para contratação",
     "servicesTitle": "Como posso",
@@ -133,13 +141,13 @@
     "servicesDescription": "Frentes para contratação, com prazo, acesso e entregáveis definidos após avaliação técnica.",
     "contactLabel": "Recrutamento e projetos",
     "contactEyebrow": "Contato profissional",
-    "contactTitle": "Vamos conversar",
-    "contactAccent": "sobre sua necessidade.",
-    "contactDescription": "Para recrutamento, informe a oportunidade e a área de atuação. Para um projeto, descreva o problema e o que espera receber.",
+    "contactTitle": "Vamos conversar?",
+    "contactAccent": "Novas conexões, novos projetos.",
+    "contactDescription": "Atuo com administração e sustentação de SQL Server, infraestrutura Microsoft e soluções tecnológicas. Se você procura um profissional para fortalecer sua equipe, deseja conversar sobre um projeto ou simplesmente trocar experiências sobre tecnologia, será um prazer conectar com você.",
     "contactUnavailable": "Os canais diretos de contato ainda não estão disponíveis nesta versão.",
     "footer": "SQL Server · Infraestrutura Microsoft · Automação",
     "backTop": "Voltar ao início",
-    "experienceUnavailable": "O histórico profissional será apresentado após aprovação dos cargos, períodos e responsabilidades divulgáveis.",
+    "experienceUnavailable": "Trajetória profissional em revisão.",
     "experienceAuthorial": "Ver participação em projeto autoral"
   },
   "content": {
@@ -287,7 +295,7 @@
     "preparing": "Laboratórios em preparação",
     "empty": "Ainda não há laboratório DBA executado e validado para apresentar. Os planos permanecem separados das evidências publicadas.",
     "authorial": "Aplicações e projetos autorais",
-    "authorialIntro": "Desenvolvimento como diferencial: aplicações existentes e um protótipo local, sem atribuí-los a experiência DBA em produção.",
+    "authorialIntro": "Aplicações web e um protótipo local.",
     "source": "Consultar fonte e documentação",
     "status": {
       "planned": "Planejado",

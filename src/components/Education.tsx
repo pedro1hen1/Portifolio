@@ -22,6 +22,7 @@ export function Education({ entries }: { entries: EducationEntry[] }) {
       <div className="education-secondary">
         <div><h3>{t('education.certifications')}</h3>{visible.filter(entry => entry.category === 'certification').map(renderEntry)}</div>
         <div><h3>{t('education.training')}</h3>{visible.filter(entry => entry.category === 'training').map(renderEntry)}</div>
+        <div><h3>{t('education.studies')}</h3>{visible.filter(entry => entry.category === 'study').map(renderEntry)}</div>
       </div>
     </div>
   </section>

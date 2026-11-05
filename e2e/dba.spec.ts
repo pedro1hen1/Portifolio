@@ -18,12 +18,12 @@ test('DBA vem primeiro sem promover planos a evidências ou cargo', async ({ pag
   await expect(page).toHaveURL(/#atuacao$/)
   const main = page.getByRole('main')
   await expect(main).not.toContainText(/DBA Sênior|Arquiteto SQL Server|Microsoft Certified|99\.9%|servidores gerenciados/)
-  await expect(page.locator('.technical-projects')).toContainText('Laboratórios em preparação')
+  await expect(page.locator('.technical-projects')).toHaveCount(0)
   await expect(page.locator('.technical-case')).toHaveCount(0)
   for (const draft of technicalProjects) await expect(main).not.toContainText(draft.title)
-  await expect(page.locator('#experiencia')).toContainText('após aprovação')
-  await page.locator('.authorial-experience summary').click()
-  await expect(page.locator('.timeline')).toContainText('Projeto autoral')
+  await expect(page.locator('#experiencia')).toContainText('SEST SENAT')
+  await expect(page.locator('#experiencia .timeline > li')).toHaveCount(4)
+  await expect(page.locator('.authorial-experience')).toHaveCount(0)
   await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
   await expect(page.locator('.project-slide[aria-hidden="false"] h4')).toHaveText('Obsidian Chess Lab')
   await expect(page.locator('a[href=""], a[href="#"]')).toHaveCount(0)
@@ -52,8 +52,8 @@ test('dados corporativos e contatos não aprovados ficam fora do HTML', () => {
     const app = renderToStaticMarkup(createElement(App))
     expect(app).not.toContain('UNAPPROVED CONTACT')
     expect(app).not.toContain('EN CV FIXTURE')
-    expect(publicIdentity.name).toBeNull()
-  } finally { contactChannels.length = 0 }
+    expect(publicIdentity.name).toBe('Pedro Silva.')
+  } finally { contactChannels.splice(-2) }
 })
 
 test('Hero mantém título equilibrado com foto e símbolos legíveis', async ({ page }) => {

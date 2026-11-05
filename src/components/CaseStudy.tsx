@@ -8,7 +8,7 @@ export function CaseStudy({ project, inactive = false, loadImage = true }: { pro
     <InteractiveProjectCard titleId={`${project.id}-title`} inactive={inactive}>
       <figure className="case-visual">
         {project.image ? <div className="case-image-window">
-          <img src={loadImage ? project.image.src : undefined} alt={project.image.alt} width={project.image.width} height={project.image.height} loading="lazy" decoding="async" />
+          <div className="parallax-layer"><img src={loadImage ? project.image.src : undefined} alt={project.image.alt} width={project.image.width} height={project.image.height} loading={loadImage ? 'eager' : 'lazy'} decoding="async" /></div>
         </div> : <div className="project-concept" role="img" aria-label={`${t('project.concept')}: Jarvis Desktop`}><span className="concept-symbol" aria-hidden="true">◇</span><strong>Jarvis Desktop</strong><span>{t('project.future')}</span></div>}
         <figcaption>{project.image?.caption ?? t('project.concept')}</figcaption>
       </figure>
