@@ -52,7 +52,7 @@ test('dados corporativos e contatos não aprovados ficam fora do HTML', () => {
     const app = renderToStaticMarkup(createElement(App))
     expect(app).not.toContain('UNAPPROVED CONTACT')
     expect(app).not.toContain('EN CV FIXTURE')
-    expect(publicIdentity.name).toBe('Pedro Silva.')
+    expect(publicIdentity.name).toBe('Pedro Silva')
   } finally { contactChannels.splice(-2) }
 })
 

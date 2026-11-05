@@ -1,4 +1,47 @@
-# Backlog consolidado — Missão 09.2A
+# Backlog consolidado — Missões 09.2A e 09.2B
+
+## Atualização vigente — Missão 09.2B
+
+Continuação local do commit `65029476196c53ea9062a83aff1ada2e0adf27d7`, na mesma worktree e branch. Nenhuma publicação. Os IDs abaixo seguem a nomenclatura pedida na 09.2B. O histórico 09.2A mantido ao final deve ser lido com o prefixo `09.2A/`: sua antiga UX-02 (geometria) corresponde agora a VIS-02; a antiga UX-03 (mapa versus competências) continua concluída e não é o item atual de remoção de Power Automate.
+
+| ID atual | Problema e evidência | Proposta/resultado | Aceite e estado | Prioridade; esforço; risco |
+| --- | --- | --- | --- | --- |
+| UX-01 | Proprietário considera cargo/período em resumos ainda densos | Resumo só organização e `+`/`−`; todas fechadas, dados completos no corpo | Teclado/toque, múltiplas abertas e troca de idioma preservados. **Validado tecnicamente**, visual a aprovar | P1; baixo; médio de ocultar informação |
+| UX-02 | Marca tinha ponto final não desejado | `publicIdentity` é Pedro Silva, cabeçalho/rodapé e testes ajustados | Sem substituição global de pontuação ou alteração do PDF. **Validado** | P2; baixo; baixo |
+| UX-03 | Power Automate não deve ser apresentado no site | Retirado do modelo público e dos dois catálogos | Não aparece em UI/assets JS; PDF ainda o contém e permanece intacto. **Validado** | P1 editorial; baixo; médio documental |
+| MOT-01 | Hover isolado não comunica exploração acumulativa | Preview geométrico por intervalo origem/destino, reversível, com linhas/ícones/cards sincronizados | Saltos rápidos e sentidos espelhados, saída limpa preview. **Experimento funcional validado** | P1; médio; médio de interação |
+| MOT-02 | Seleção única não atende comparação de áreas | Seleção multivalor por botão/card; desmarcação e limpeza; marca visual distinta | `aria-pressed` só persistência, teclado e toque, sem filtro que oculte conteúdo. **Validado** | P1; médio; médio semântico |
+| VIS-01 | Tema claro considerado neutro pelo proprietário (avaliação estética) | A Editorial Pearl, B Modern Tech, referência atual selecionável | Tokens separados, axe PT/EN claro/escuro, sem escolha definitiva. **Experimentos para aprovação visual** | P2; médio; médio de contraste |
+| VIS-02 | Densidade e espaçamento de organizações longas | Letter-spacing normal no resumo, linha confortável e controle consistente; demais tokens preservados | 375/768/1440 e suíte de seis larguras sem overflow. **Validado tecnicamente** | P2; baixo; baixo |
+| MOT-03 | Microinterações precisam ser comparáveis e úteis | Botões de Hero/Contato respondem a hover/foco/active; corpo do disclosure tem entrada curta | Só no build Lab e opt-in; reduced motion desliga; Spotlight excluído. **Experimento implementado** | P3; baixo; baixo |
+| MOT-04 | Desejo de entrada editorial alternativa | Sequência coordenada de Hero, foto, texto e CTAs, com replay local | Sem loops, texto sem fade, até 600 ms; reduced motion estático. **Experimento implementado** | P3; baixo; médio visual |
+| VIS-03 | Profundidade sutil no claro | Sombras leves em superfícies de formação e campos ativos | Opt-in no Lab e restrito ao claro, sem transformar/reduzir imagem. **Experimento implementado** | P3; baixo; baixo |
+| DBA-01 | Falta evidência própria de laboratório SQL Server | Plano anterior preservado, sem execução | **Adiado explicitamente** até consolidar interface; só dados sintéticos em ambiente autorizado | Futuro; médio/alto; alto fora de isolamento |
+| DOC-01 | Currículo mantém Power Automate e metadados históricos | Detectada divergência com site, sem alterar arquivo | Duas páginas e SHA-256 iguais; revisão documental requer instrução própria. **Adiado** | P2; baixo; editorial |
+| UX-04 | Atribuição individual de Obsidian/Jarvis incompleta | Redação honesta da 09.2A preservada | Continua dependendo de confirmação do proprietário. **Pendente** | P2; baixo; editorial |
+| QA-01 | Capturas manuais não são regressão visual automática; alertas dev históricos | Novos testes de interação e laboratório; nenhuma atualização de dependência | Snapshots e manutenção de dependências ficam em escopo próprio. **Pendente** | P2; médio; médio |
+
+### Componentes e separação
+
+- UX-01: `ExperienceTimeline.tsx` e regras de timeline; nenhum campo removido do modelo de experiências.
+- MOT-01/02: `AreasOfExpertise.tsx`; eventos locais, proximidade a oito retângulos (quatro ícones/quatro cards), sem listeners de janela. Navegação para ferramentas permanece em links distintos dos botões de seleção.
+- VIS-01/MOT-03/04/VIS-03: módulo `src/motion-lab/`, importado apenas quando o modo explícito é `motion-lab`. Build normal não inclui controles, paletas ou efeitos opcionais. URL guarda opções locais; o tema do site continua Sistema/Claro/Escuro.
+- O mapa funcional e os ajustes editoriais pertencem à candidata local. O toggle não torna essas alterações publicadas: Main/develop permanecem intactas.
+- Mantida referência compilada 09.2A fora do Git para comparação. Nenhum trabalho parte novamente da Main.
+
+### Defeito encontrado durante a validação
+
+O carregamento assíncrono do painel do Lab deslocava o Hero em 45 px (teste reproduzível; CLS de laboratório 0,045 mobile/0,03125 desktop nas amostras iniciais). Reserva síncrona do espaço do painel antes da renderização corrige a causa. O teste bloqueia o chunk para verificar a mesma posição antes/depois, sem mascarar com espera arbitrária. A medição inicial foi preservada separadamente da medição final.
+
+### Decisões preservadas
+
+Spotlight, retrato original, projetos, contatos e PDF não foram redesenhados. Não há bibliotecas novas, cursor magnético, WebGL, efeitos contínuos, promessas de desempenho ou dados corporativos novos. As propostas de paleta e de motion aguardam avaliação visual; testes não demonstram preferência de usuários reais.
+
+---
+
+## Histórico fechado — 09.2A
+
+Os estados e identificadores abaixo descrevem a entrega 09.2A, antes das decisões mais recentes. Em caso de diferença, prevalece a atualização 09.2B acima.
 
 Base: release 09.1, `8aac04bbe82def70f612b03cb6c932c88cba8ee1`. Trabalho local na branch `experiment/ux-harmonization-09-2a`, sem promoção ou publicação.
 

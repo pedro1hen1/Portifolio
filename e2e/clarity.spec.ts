@@ -21,7 +21,7 @@ test('encontra especialidades, evidências e experiência pela navegação', asy
   await expect(page.locator('#contato a')).toHaveCount(2)
   await expect(page.locator('#contato').getByRole('link', { name: 'Conversar pelo LinkedIn' })).toHaveAttribute('href', 'https://www.linkedin.com/in/pedro1hen1/')
   await expect(page.locator('.hero-name')).toHaveCount(0)
-  await expect(page.locator('header .brand')).toHaveAccessibleName('Pedro Silva. SQL Server & Infraestrutura Microsoft')
+  await expect(page.locator('header .brand')).toHaveAccessibleName('Pedro Silva SQL Server & Infraestrutura Microsoft')
   const levels = await page.locator('h1, h2, h3, h4, h5').evaluateAll(headings => headings.map(heading => Number(heading.tagName.slice(1))))
   expect(levels.every((level, index) => index === 0 || level <= levels[index - 1] + 1)).toBe(true)
 })

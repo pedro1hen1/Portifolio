@@ -22,5 +22,4 @@ export const education: EducationEntry[] = [
   { id: 'sql-server', category: 'training', title: 'SQL Server', institution: 'Alura', visibility: 'public', editorialState: 'partial', pendingFields: ['officialTitle', 'completion', 'dates', 'validation'] },
   { id: 'postgresql', category: 'study', title: 'PostgreSQL', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
   { id: 'oracle', category: 'study', title: 'Oracle Database', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
-  { id: 'power-automate', category: 'study', title: 'Power Automate', visibility: 'public', editorialState: 'confirmed', pendingFields: [] },
 ]

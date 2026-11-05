@@ -40,8 +40,7 @@
       "azure": "Preparation focused on Azure environment administration.",
       "sql-server": "SQL Server studies through Alura.",
       "postgresql": "Study of PostgreSQL.",
-      "oracle": "Study of Oracle Database.",
-      "power-automate": "Studying Power Automate."
+      "oracle": "Study of Oracle Database."
     },
     "studies": "Areas of study"
   },
@@ -95,7 +94,7 @@
     "experienceAction": "Explore my expertise",
     "areas": "Areas of Expertise",
     "areasIntro": "SQL Server first. Infrastructure and automation provide support; application development adds another capability.",
-    "areasHint": "Explore the areas with your mouse or keyboard.",
+    "areasHint": "Move across the map to explore. Click or tap to select areas.",
     "areasList": [
       {
         "name": "SQL Server Administration",
@@ -149,7 +148,9 @@
     "backTop": "Back to top",
     "experienceUnavailable": "Professional background under review.",
     "experienceAuthorial": "View independent project involvement",
-    "connectAction": "Connect on LinkedIn"
+    "connectAction": "Connect on LinkedIn",
+    "clearAreas": "Clear selections",
+    "areaTools": "Explore tools"
   },
   "content": {
     "competencies": [

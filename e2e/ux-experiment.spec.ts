@@ -7,7 +7,7 @@ test('technical studies are clearly separate from professional certification', a
   await expect(education.getByText('Oracle Database', { exact: true })).toBeVisible()
   await expect(education.getByText('Áreas de estudo', { exact: true })).toBeVisible()
   await expect(page.locator('#experiencia')).toContainText('SEST SENAT')
-  await expect(page.getByRole('banner')).toContainText('Pedro Silva.')
+  await expect(page.getByRole('banner')).toContainText('Pedro Silva')
   await expect(page.getByRole('navigation', { name: 'Principal' }).locator('a')).toHaveCount(5)
 })
 

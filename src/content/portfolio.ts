@@ -2,7 +2,7 @@ import pt from '../locales/pt-BR.json' with { type: 'json' }
 import type { Experience } from './experience'
 export type { Experience } from './experience'
 
-export const publicIdentity: { name: string | null; signature: string | null } = { name: 'Pedro Silva.', signature: null }
+export const publicIdentity: { name: string | null; signature: string | null } = { name: 'Pedro Silva', signature: null }
 
 export const contactChannels: { label: string; url: `https://${string}` | `mailto:${string}` | `/${string}`; kind: 'linkedin' | 'github' | 'email' | 'resume'; locale?: 'pt-BR' | 'en-US'; approved: boolean }[] = [
   { label: 'Conversar pelo LinkedIn', url: 'https://www.linkedin.com/in/pedro1hen1/', kind: 'linkedin', locale: 'pt-BR', approved: true },
