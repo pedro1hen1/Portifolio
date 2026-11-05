@@ -13,7 +13,7 @@ test('apresenta a identidade técnica e permite navegar por teclado', async ({ p
   await expect(page.getByRole('link', { name: 'Pular para o conteúdo' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()
-  await page.getByRole('link', { name: 'Explorar projetos' }).click()
+  await page.getByRole('navigation', { name: 'Principal' }).getByRole('link', { name: 'Projetos', exact: true }).click()
   await expect(page).toHaveURL(/#projetos$/)
   await expect(page.locator('#projetos')).toBeInViewport()
   await page.locator('.carousel-controls button').last().click()

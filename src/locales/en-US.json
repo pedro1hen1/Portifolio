@@ -128,17 +128,17 @@
     "experienceAccent": "experience.",
     "experienceDescription": "My background spans specialized technical support, corporate infrastructure operations and hands-on SQL Server database administration.",
     "competenciesLabel": "Technologies in context",
-    "competenciesTitle": "Technical focus",
-    "competenciesAccent": "& supporting skills.",
-    "competenciesDescription": "Areas of focus and technologies, with SQL Server first.",
+    "competenciesTitle": "Tools",
+    "competenciesAccent": "in practice.",
+    "competenciesDescription": "Technologies and activities supporting database operations, infrastructure and independent projects.",
     "projectsLabel": "Work in progress",
     "projectsTitle": "Independent",
     "projectsAccent": "projects.",
-    "projectsDescription": "Databases and infrastructure take priority. Complementary applications retain their actual status and evidence.",
+    "projectsDescription": "Applications that complement my work in databases and infrastructure. Explore each project's demo and context.",
     "servicesLabel": "Engagement scopes",
     "servicesTitle": "How I can",
     "servicesAccent": "help your project.",
-    "servicesDescription": "Service areas with timelines, access requirements and deliverables defined after a technical assessment.",
+    "servicesDescription": "Ways to collaborate. Scope, access and timelines are defined after an initial conversation and technical assessment.",
     "contactLabel": "Recruitment and projects",
     "contactEyebrow": "Professional contact",
     "contactTitle": "Let's connect.",
@@ -148,33 +148,34 @@
     "footer": "SQL Server · Microsoft Infrastructure · Automation",
     "backTop": "Back to top",
     "experienceUnavailable": "Professional background under review.",
-    "experienceAuthorial": "View independent project involvement"
+    "experienceAuthorial": "View independent project involvement",
+    "connectAction": "Connect on LinkedIn"
   },
   "content": {
     "competencies": [
       {
-        "name": "SQL Server Administration",
-        "focus": "SQL Server · Database operations",
-        "description": "Monitoring, diagnosis and recovery as areas of study and specialization.",
-        "detail": "Declared technical focus. Independent labs are being prepared; no production outcomes are claimed."
+        "name": "Database operations & recovery",
+        "focus": "SQL Server · T-SQL · SQL Server Agent",
+        "description": "Backup and restore, routine checks, queries, permissions and operational monitoring.",
+        "detail": "Activities supported by approved professional experience. Corporate environment data is not disclosed."
       },
       {
-        "name": "Microsoft Infrastructure",
-        "focus": "Windows Server · Microsoft ecosystem",
-        "description": "Administration and support of environments underpinning business systems.",
-        "detail": "Complementary area. Specific professional responsibilities require editorial approval."
+        "name": "Windows environment support",
+        "focus": "Windows · Networking · Microsoft platform",
+        "description": "Support for systems, workstations and connectivity, including incident diagnosis and operational maintenance.",
+        "detail": "Support and infrastructure responsibilities are presented in the professional timeline."
       },
       {
-        "name": "Operations Automation",
-        "focus": "Routines · Integrations",
-        "description": "Maintenance and automation of technical tasks supporting operations.",
-        "detail": "Focus area; independent operational scripts will be identified when evidence is available."
+        "name": "Routines & integrations",
+        "focus": "T-SQL · Operational routines",
+        "description": "Scripts and technical task monitoring to support environment maintenance and operations.",
+        "detail": "Corporate scripts are not disclosed and planned automation is not presented as completed work."
       },
       {
-        "name": "Solution Development",
+        "name": "Applications & quality",
         "focus": "React · TypeScript · Vite",
-        "description": "Web applications and interfaces as a complementary capability.",
-        "detail": "Technologies in this project: React, TypeScript, Vite, Playwright and axe. Evidence is in independent projects."
+        "description": "Independent interfaces and applications, using Playwright and axe to check navigation, responsive layout and accessibility.",
+        "detail": "Demos and the current status of each application are presented in independent projects."
       }
     ],
     "experiences": [
@@ -201,28 +202,28 @@
     "services": [
       {
         "title": "SQL Server operations & diagnosis",
-        "description": "Need to investigate slowdowns, failures or backup routines? The proposal starts with the scenario and authorized access.",
-        "scope": "Potential scope: diagnosis, documentation and an action plan. Execution is agreed after a technical assessment."
+        "description": "Investigate failures, slowdowns and backup routines with authorized access to the environment.",
+        "scope": "Potential deliverables: documented diagnosis and an action plan. Execution follows the agreed scope."
       },
       {
         "title": "Microsoft infrastructure & operations",
-        "description": "Assessment of Windows Server environments and services supporting business applications.",
-        "scope": "Potential scope: environment review, operational routines and automation opportunities with defined permissions."
+        "description": "Assess incidents in Windows environments and the services supporting applications.",
+        "scope": "Potential deliverables: an environment overview, documentation and a review of operational routines."
       },
       {
         "title": "Automation & supporting solutions",
-        "description": "Tools and interfaces supporting technical routines and business needs.",
-        "scope": "Scope: applications, integrations and automation agreed per project. Outcomes are not promised before assessment."
+        "description": "Assess repetitive tasks that could be supported by scripts, integrations or an application.",
+        "scope": "Potential deliverables: a routine or interface with agreed scope, limitations and documentation."
       }
     ],
     "projects": [
       {
         "id": "obsidian-chess-lab",
-        "name": "Obsidian Chess Lab",
+        "name": "Obsidian",
         "summary": "Chess, game analysis and study in the browser.",
         "context": "Bring chess play and game review together in a study environment.",
         "solution": "A web application with bot play, PGN/Chess.com imports and guided review with Stockfish in the browser. An evolving release candidate.",
-        "contribution": "Presented using the public application and verified documentation. Individual responsibilities have not been detailed yet.",
+        "contribution": "An evolving independent project. The public demo documents the scope shown here; individual responsibilities for each feature have not been specified.",
         "technologies": [
           "React",
           "TypeScript",
@@ -234,7 +235,7 @@
         "status": "development",
         "image": {
           "src": "/images/obsidian-chess-lab.png",
-          "alt": "Actual screenshot of the published Obsidian Chess Lab homepage.",
+          "alt": "Actual screenshot of the Obsidian chess project homepage.",
           "caption": "Published application · actual screenshot · November 1, 2026",
           "width": 1440,
           "height": 900
@@ -252,7 +253,7 @@
         "summary": "A visual Windows assistant at the local prototype stage.",
         "context": "Explore how to guide users through digital tasks while keeping them in control of their actions.",
         "solution": "The development branch contains local chat with simulated responses. Connected AI, screen context and intelligent guidance remain planned; no public installer is confirmed.",
-        "contribution": "Scope and status reflect verified documentation. Individual responsibilities have not been detailed yet.",
+        "contribution": "A local independent prototype shown through a concept illustration. Individual implementation responsibilities have not been specified.",
         "technologies": [
           "Electron",
           "TypeScript"
@@ -275,8 +276,8 @@
         "status": "published",
         "image": {
           "src": "/images/portfolio-experience.png",
-          "alt": "Authentic screenshot of the Professional Portfolio in Sprint 06.",
-          "caption": "Actual interface · Sprint 06 · 6c2a6e2",
+          "alt": "Authentic screenshot of the published Editorial A Professional Portfolio, release 09.1.",
+          "caption": "Published interface · Release 09.1 · 8aac04b · November 5, 2026",
           "width": 1440,
           "height": 1000
         }

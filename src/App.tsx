@@ -21,6 +21,7 @@ export default function App() {
   const content = copy.content as PortfolioContent
   const name = publicIdentity.name ?? t('brand')
   const contacts = contactChannels.filter(channel => channel.approved && (!channel.locale || channel.locale === i18n.resolvedLanguage))
+  const linkedIn = contacts.find(channel => channel.kind === 'linkedin')
   const professional = professionalExperiences[i18n.resolvedLanguage === 'en-US' ? 'en-US' : 'pt-BR'].filter(entry => entry.approved && entry.visibility === 'public')
   return <>
     <a className="skip-link" href="#conteudo">{t('skip')}</a>
@@ -31,7 +32,7 @@ export default function App() {
           <p className="eyebrow"><span aria-hidden="true" />{page.intro}</p>
           <h1 id="hero-title">{page.title}<br /><span>{page.titleSecond}</span></h1>
           <p className="hero-description">{page.description}</p>
-          <div className="actions"><Button href="#atuacao">{page.experienceAction}<span aria-hidden="true">↓</span></Button><Button className="secondary" href="#projetos">{page.projectsAction}<span aria-hidden="true">↗</span></Button></div>
+          <div className="actions"><Button href="#atuacao">{page.experienceAction}<span aria-hidden="true">↓</span></Button><Button className="secondary" href={linkedIn?.url ?? '#projetos'}>{linkedIn ? page.connectAction : page.projectsAction}<span aria-hidden="true">↗</span></Button></div>
         </div>
         <Portrait />
         <AreasOfExpertise />

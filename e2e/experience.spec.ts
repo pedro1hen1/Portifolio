@@ -157,7 +157,7 @@ test('sem JavaScript apresenta fallback honesto dos três projetos', async ({ br
     const page = await context.newPage()
     await page.goto('http://127.0.0.1:4173/')
     await expect(page.getByRole('heading', { level: 1 })).toContainText('SQL Server')
-    await expect(page.getByRole('link', { name: 'Obsidian Chess Lab' })).toHaveAttribute('href', 'https://obsidian-chess-lab.pitterller.workers.dev/')
+    await expect(page.getByRole('link', { name: 'Obsidian', exact: true })).toHaveAttribute('href', 'https://obsidian-chess-lab.pitterller.workers.dev/')
     await expect(page.getByText(/Jarvis Desktop — protótipo local/)).toBeVisible()
   } finally { await context.close() }
 })

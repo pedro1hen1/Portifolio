@@ -128,17 +128,17 @@
     "experienceAccent": "profissional.",
     "experienceDescription": "Minha trajetória reúne suporte técnico especializado, sustentação de infraestrutura corporativa e atuação prática na administração operacional de bancos de dados SQL Server.",
     "competenciesLabel": "Tecnologias e contexto",
-    "competenciesTitle": "Atuação técnica",
-    "competenciesAccent": "e diferenciais.",
-    "competenciesDescription": "Tecnologias e áreas de atuação, com SQL Server em primeiro plano.",
+    "competenciesTitle": "Ferramentas",
+    "competenciesAccent": "na prática.",
+    "competenciesDescription": "Tecnologias e atividades que apoiam a operação de bancos, a infraestrutura e os projetos autorais.",
     "projectsLabel": "Construção em prática",
     "projectsTitle": "Projetos",
     "projectsAccent": "autorais.",
-    "projectsDescription": "Banco de dados e infraestrutura como prioridade. Aplicações complementares com seus estados e evidências reais.",
+    "projectsDescription": "Aplicações que complementam minha atuação em bancos de dados e infraestrutura. Explore as demonstrações e o contexto de cada projeto.",
     "servicesLabel": "Escopos para contratação",
     "servicesTitle": "Como posso",
     "servicesAccent": "ajudar seu projeto.",
-    "servicesDescription": "Frentes para contratação, com prazo, acesso e entregáveis definidos após avaliação técnica.",
+    "servicesDescription": "Possibilidades de colaboração. Escopo, acessos e prazo são definidos após uma conversa e avaliação técnica.",
     "contactLabel": "Recrutamento e projetos",
     "contactEyebrow": "Contato profissional",
     "contactTitle": "Vamos conversar?",
@@ -148,33 +148,34 @@
     "footer": "SQL Server · Infraestrutura Microsoft · Automação",
     "backTop": "Voltar ao início",
     "experienceUnavailable": "Trajetória profissional em revisão.",
-    "experienceAuthorial": "Ver participação em projeto autoral"
+    "experienceAuthorial": "Ver participação em projeto autoral",
+    "connectAction": "Conversar pelo LinkedIn"
   },
   "content": {
     "competencies": [
       {
-        "name": "Administração SQL Server",
-        "focus": "SQL Server · Operação e sustentação",
-        "description": "Monitoramento, diagnóstico e recuperação como frentes de estudo e especialização.",
-        "detail": "Foco técnico declarado. Laboratórios próprios ainda em preparação, sem resultados de produção atribuídos."
+        "name": "Operação e recuperação de bases",
+        "focus": "SQL Server · T-SQL · SQL Server Agent",
+        "description": "Backup e restauração, acompanhamento de rotinas, consultas, permissões e monitoramento operacional.",
+        "detail": "Atividades respaldadas pela experiência profissional aprovada. Não são divulgados dados de ambientes corporativos."
       },
       {
-        "name": "Infraestrutura Microsoft",
-        "focus": "Windows Server · Ecossistema Microsoft",
-        "description": "Administração e suporte de ambientes que sustentam os sistemas corporativos.",
-        "detail": "Área complementar. Responsabilidades profissionais específicas dependem de confirmação editorial."
+        "name": "Sustentação de ambientes Windows",
+        "focus": "Windows · Redes · Plataforma Microsoft",
+        "description": "Suporte a sistemas, estações e conectividade, com diagnóstico de incidentes e manutenção operacional.",
+        "detail": "Experiências de suporte e infraestrutura apresentadas na trajetória profissional."
       },
       {
-        "name": "Automação de Operações",
-        "focus": "Rotinas · Integrações",
-        "description": "Manutenção e automação de tarefas técnicas como apoio à operação.",
-        "detail": "Direção de atuação; scripts operacionais próprios serão identificados quando houver evidências."
+        "name": "Rotinas e integrações",
+        "focus": "T-SQL · Rotinas operacionais",
+        "description": "Scripts e acompanhamento de tarefas técnicas para apoiar a manutenção e a sustentação dos ambientes.",
+        "detail": "Sem divulgar scripts corporativos ou apresentar automações planejadas como entregas executadas."
       },
       {
-        "name": "Desenvolvimento de Soluções",
+        "name": "Aplicações e qualidade",
         "focus": "React · TypeScript · Vite",
-        "description": "Aplicações web e interfaces como diferencial complementar.",
-        "detail": "Tecnologias neste projeto: React, TypeScript, Vite, Playwright e axe. Evidências na categoria de projetos autorais."
+        "description": "Interfaces e aplicações autorais, com Playwright e axe para verificar navegação, responsividade e acessibilidade.",
+        "detail": "As demonstrações e os estados de cada aplicação estão nos projetos autorais."
       }
     ],
     "experiences": [
@@ -201,28 +202,28 @@
     "services": [
       {
         "title": "SQL Server: sustentação e diagnóstico",
-        "description": "Precisa investigar lentidão, falhas ou rotinas de backup? A proposta começa pelo levantamento do cenário e dos acessos autorizados.",
-        "scope": "Escopo a avaliar: diagnóstico, documentação e plano de ações. A execução é acordada após análise técnica."
+        "description": "Investigar falhas, lentidão e rotinas de backup em um cenário com acessos autorizados.",
+        "scope": "Possíveis entregáveis: diagnóstico documentado e plano de ações. Execução conforme escopo acordado."
       },
       {
         "title": "Infraestrutura Microsoft e operações",
-        "description": "Avaliação de ambientes Windows Server e dos serviços que apoiam as aplicações da empresa.",
-        "scope": "Escopo a avaliar: levantamento, rotinas operacionais e oportunidades de automação, com permissões definidas."
+        "description": "Avaliar incidentes em ambientes Windows e nos serviços que apoiam as aplicações.",
+        "scope": "Possíveis entregáveis: levantamento do ambiente, documentação e revisão de rotinas operacionais."
       },
       {
         "title": "Automação e soluções complementares",
-        "description": "Ferramentas e interfaces para apoiar rotinas técnicas e necessidades do negócio.",
-        "scope": "Escopo: aplicações, integrações e automações acordadas por projeto. Sem promessa de resultados antes da avaliação."
+        "description": "Avaliar tarefas repetitivas que podem ser apoiadas por scripts, integrações ou uma aplicação.",
+        "scope": "Possíveis entregáveis: rotina ou interface com escopo, limitações e documentação definidos por projeto."
       }
     ],
     "projects": [
       {
         "id": "obsidian-chess-lab",
-        "name": "Obsidian Chess Lab",
+        "name": "Obsidian",
         "summary": "Xadrez, análise de partidas e estudo no navegador.",
         "context": "Reunir jogo e revisão de partidas em um ambiente de estudo de xadrez.",
         "solution": "Aplicação web com jogo contra bot, importação PGN/Chess.com e revisão guiada com Stockfish no navegador. Versão candidata em evolução.",
-        "contribution": "Projeto apresentado a partir do aplicativo público e da documentação verificada. Atribuição individual de atividades ainda não detalhada.",
+        "contribution": "Projeto autoral em evolução. A demonstração pública documenta o escopo apresentado; a participação individual em cada recurso ainda não está discriminada.",
         "technologies": [
           "React",
           "TypeScript",
@@ -234,7 +235,7 @@
         "status": "development",
         "image": {
           "src": "/images/obsidian-chess-lab.png",
-          "alt": "Captura real da página inicial publicada do Obsidian Chess Lab.",
+          "alt": "Captura real da página inicial do projeto de xadrez Obsidian.",
           "caption": "Aplicação publicada · captura real · 01/11/2026",
           "width": 1440,
           "height": 900
@@ -252,7 +253,7 @@
         "summary": "Assistente visual para Windows em fase de protótipo local.",
         "context": "Investigar como orientar o usuário em tarefas digitais, mantendo o controle das ações com ele.",
         "solution": "A branch de desenvolvimento contém chat local com respostas simuladas. IA conectada, contexto de tela e orientação inteligente permanecem previstos; sem instalador público confirmado.",
-        "contribution": "Escopo e estado descritos conforme a documentação verificada. Responsabilidades individuais ainda não detalhadas.",
+        "contribution": "Protótipo autoral local, apresentado com ilustração conceitual. A participação individual nas implementações ainda não está discriminada.",
         "technologies": [
           "Electron",
           "TypeScript"
@@ -274,8 +275,8 @@
         "status": "published",
         "image": {
           "src": "/images/portfolio-experience.png",
-          "alt": "Captura autêntica do Portfólio Profissional na Sprint 06.",
-          "caption": "Interface real · Sprint 06 · 6c2a6e2",
+          "alt": "Captura autêntica da versão A Editorial publicada do Portfólio Profissional na release 09.1.",
+          "caption": "Interface publicada · Release 09.1 · 8aac04b · 05/11/2026",
           "width": 1440,
           "height": 1000
         },

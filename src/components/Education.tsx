@@ -6,10 +6,10 @@ export function Education({ entries }: { entries: EducationEntry[] }) {
   const visible = entries.filter(entry => entry.visibility === 'public' && entry.editorialState !== 'pending')
   function renderEntry(entry: EducationEntry) {
     return <article className="education-entry" data-credential={entry.id} data-category={entry.category} key={entry.id}>
-      <p className="education-category">{t(`education.categories.${entry.category}`)}</p>
+      {entry.category !== 'study' && <p className="education-category">{t(`education.categories.${entry.category}`)}</p>}
       <h4>{entry.title}</h4>
       {entry.institution && <p className="education-institution">{entry.institution}</p>}
-      <p>{t(`education.descriptions.${entry.id}`)}</p>
+      {entry.category !== 'study' && <p>{t(`education.descriptions.${entry.id}`)}</p>}
       {(entry.completion || entry.date) && <p className="education-meta">{entry.completion && <span>{t(`education.completion.${entry.completion}`)}</span>}{entry.date && <span>{entry.date}</span>}</p>}
       {entry.validationUrl && <a className="text-link" href={entry.validationUrl}>{t('education.validate')}</a>}
     </article>
@@ -22,7 +22,7 @@ export function Education({ entries }: { entries: EducationEntry[] }) {
       <div className="education-secondary">
         <div><h3>{t('education.certifications')}</h3>{visible.filter(entry => entry.category === 'certification').map(renderEntry)}</div>
         <div><h3>{t('education.training')}</h3>{visible.filter(entry => entry.category === 'training').map(renderEntry)}</div>
-        <div><h3>{t('education.studies')}</h3>{visible.filter(entry => entry.category === 'study').map(renderEntry)}</div>
+        <div><h3>{t('education.studies')}</h3><p className="education-studies-note">{t('education.categories.study')}</p><div className="education-studies">{visible.filter(entry => entry.category === 'study').map(renderEntry)}</div></div>
       </div>
     </div>
   </section>
