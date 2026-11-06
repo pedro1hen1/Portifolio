@@ -35,7 +35,7 @@ npm.cmd run preview
 - [Linha do tempo](./src/components/ExperienceTimeline.tsx): organização, atuação, período, tecnologias e contribuições verificáveis.
 - [Retrato oficial](./src/components/Portrait.tsx): fotografia aprovada com WebP responsivo e fallback JPEG.
 - [Conteúdo](./src/content/portfolio.ts): competências, experiência verificável, projetos e serviços.
-- [Estilos](./src/styles.css): tokens, fonte local e layouts adaptativos.
+- [Estilos](./src/styles/site.css): tokens, fonte local e layouts adaptativos.
 - [Testes](./e2e/portfolio.spec.ts): teclado, foco, axe, cinco larguras, assets e compatibilidade CSP.
 - [Especificação](./SPEC.md): escopo atual.
 - [Screenshots](./screenshots/README.md): evidências com resolução e commit de origem.

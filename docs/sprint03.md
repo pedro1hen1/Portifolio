@@ -20,7 +20,7 @@ Não foram sobrescritas mudanças de terceiros. Remotos são conferidos novament
 - [ExperienceTimeline](../src/components/ExperienceTimeline.tsx): estrutura tipada com organização, atuação/cargo, período, atividades, tecnologias e contribuições opcionais comprováveis.
 - [CaseStudy](../src/components/CaseStudy.tsx): contexto/objetivo, solução, participação pessoal, status, tecnologias, screenshot autêntico e links opcionais HTTPS. As dimensões da imagem vêm do conteúdo.
 - [Portrait](../src/components/Portrait.tsx): substitui PortraitPlaceholder pela fotografia oficial, com picture, WebP responsivo, fallback JPEG, alt descritivo, dimensões e prioridade alta.
-- [App](../src/App.tsx), [conteúdo](../src/content/portfolio.ts) e [estilos](../src/styles.css): integração preservando tokens, hierarquia e responsividade. Removidos os círculos e textos gráficos do retrato anterior, sem sobreposições no rosto.
+- [App](../src/App.tsx), [conteúdo](../src/content/portfolio.ts) e [estilos](../src/styles/site.css): integração preservando tokens, hierarquia e responsividade. Removidos os círculos e textos gráficos do retrato anterior, sem sobreposições no rosto.
 - [Testes](../e2e/portfolio.spec.ts): seis fluxos incluindo o retrato, original, variantes, fallback e alta densidade.
 - [Pendências](./conteudo-pendente.md), [especificação](../SPEC.md) e [README](../README.md): limites editoriais e condições de release atualizados.
 

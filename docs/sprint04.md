@@ -32,7 +32,7 @@ Fontes consultadas: [Motion values](https://motion.dev/docs/react-motion-value),
 - [attachDataFlowMotion](../src/components/attachDataFlowMotion.ts): controller nativo usado pelo useEffect; refs/variáveis locais, rAF agrupado, interpolação exponencial e limites de 8px horizontal/5px vertical.
 - [InteractiveProjectCard](../src/components/InteractiveProjectCard.tsx): article reutilizável com foco/hover, sem tornar todo o card um falso botão.
 - [CaseStudy](../src/components/CaseStudy.tsx): mantém conteúdo e semântica e acrescenta o link visível "Ver captura da interface" para a imagem autêntica já disponível. Não há ações de Código ou Explorar sem destino.
-- [Tokens CSS](../src/styles.css): duração de 180ms, easing, tempo de acompanhamento de 110ms e amplitudes. Cursor nativo preservado.
+- [Tokens CSS](../src/styles/site.css): duração de 180ms, easing, tempo de acompanhamento de 110ms e amplitudes. Cursor nativo preservado.
 
 Os nós se deslocam como uma composição: as conexões permanecem alinhadas e não há animação contínua. Não há setState no movimento nem re-render do App por evento.
 
