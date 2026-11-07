@@ -9,6 +9,7 @@ export function AreasOfExpertise() {
   const [focused, setFocused] = useState<number | null>(null)
   const [selected, setSelected] = useState<number[]>([])
   const areas = (i18n.getResourceBundle(i18n.resolvedLanguage ?? 'pt-BR', 'translation') as typeof pt).page.areasList
+  // Preview e foco apenas iluminam; aria-pressed deve refletir somente uma ativação persistente.
   const isLit = (index: number) => selected.includes(index) || focused === index || !!(preview && index >= Math.min(...preview) && index <= Math.max(...preview))
   function toggle(index: number) {
     setSelected(current => current.includes(index) ? current.filter(value => value !== index) : [...current, index])
@@ -22,7 +23,7 @@ export function AreasOfExpertise() {
     if (event.pointerType === 'touch') return
     let nearest = 0
     let distance = Infinity
-    // Use rendered rectangles, including wrapped cards; fast moves can skip pointerenter events.
+    // Movimentos rápidos podem saltar pointerenter; os retângulos preservam o intervalo mesmo com cards em várias linhas.
     for (const field of event.currentTarget.querySelectorAll<HTMLElement>('[data-map-field]')) {
       const rect = field.getBoundingClientRect()
       const dx = Math.max(rect.left - event.clientX, 0, event.clientX - rect.right)

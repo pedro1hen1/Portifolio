@@ -30,6 +30,7 @@ export const technicalProjects: TechnicalCaseStudy[] = [
 ]
 
 export function isPublicTechnicalCase(study: TechnicalCaseStudy) {
+  // Este filtro controla exibição, não sigilo: dados privados não podem entrar em módulos distribuídos.
   if (!study.approved || study.visibility !== 'public' || study.status === 'planned' || !study.source || !study.evidence.length) return false
   const executionIds = study.evidence.filter(item => item.kind === 'execution').map(item => item.id)
   const validated = !!study.validation?.checksPassed && !!study.validation.executedAt && !!study.validation.environment && !!study.validation.procedure && !!study.validation.evidenceIds.length && study.validation.evidenceIds.every(id => executionIds.includes(id))

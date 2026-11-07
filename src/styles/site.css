@@ -240,7 +240,7 @@ h1 > span { color: var(--accent); }
   }
 }
 
-/* Experience 2.0: semantic theme tokens and a shared hero composition. */
+/* Tokens semânticos mantêm contraste e superfícies coerentes ao trocar de tema. */
 :root { --focus-ring: var(--accent); --portrait-shadow: 0 24px 64px #0004; }
 :root[data-theme='light'] {
   color-scheme: light;

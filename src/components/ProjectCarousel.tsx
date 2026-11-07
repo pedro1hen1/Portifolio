@@ -17,6 +17,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
   const [loadImages, setLoadImages] = useState(false)
   const [loaded, setLoaded] = useState<number[]>([])
   const track = useRef<HTMLDivElement>(null)
+  // Imagens e Embla aguardam a proximidade da seção para não competir com o retrato na abertura.
   useEffect(() => {
     const observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) { setLoaded([0, 1]); setLoadImages(true); observer.disconnect() }
@@ -42,11 +43,13 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
         if (index !== previousIndex.current) setDirection(index > previousIndex.current ? 'next' : 'previous')
         previousIndex.current = index
         const root = track.current!
+        // Mova o foco antes de tornar o slide anterior inert, evitando deixá-lo em um controle indisponível.
         if (root.contains(document.activeElement) && !root.children[index].contains(document.activeElement)) root.focus({ preventScroll: true })
         setActive(index)
         setLoaded(previous => [...new Set([...previous, index - 1, index, index + 1])])
       }
       function release() {
+        // No modo reduzido, o gesto deve terminar alinhado ao slide, sem inércia residual.
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) instance.scrollTo(instance.selectedScrollSnap(), true)
       }
     }).catch(() => { if (!cancelled) setFailed(true) })
