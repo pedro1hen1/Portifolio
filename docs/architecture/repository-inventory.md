@@ -24,7 +24,7 @@ Main/develop remotas conferidas em `8aac04bbe82def70f612b03cb6c932c88cba8ee1`. N
 | `src/main.tsx` | Entry React, ordem CSS e gate literal do Lab | Manter, atualizar imports movidos | Único vínculo aplicação/laboratório | Médio: preservar carregamento condicional e espaço reservado |
 | `src/components/AreasOfExpertise.tsx` | Estado local do mapa, quatro áreas do catálogo | Manter | Não há segundo consumidor que exija hook ou serviço | Médio: não alterar seleção/preview |
 | `src/components/ExperienceTimeline.tsx` | Disclosure nativo e filtro editorial | Manter | Um componente não justifica uma pasta feature sozinho | Baixo |
-| `ProjectCarousel`, `CaseStudy`, `InteractiveProjectCard` | Embla → estudo de caso → cartão, Button compartilhado | Manter em `components` | Grafo já direto e apenas 13 componentes; não criar wrappers/barrels | Médio: física, foco e lazy load não mudam |
+| `ProjectCarousel`, `CaseStudy`, `InteractiveProjectCard` | Embla → estudo de caso → cartão, Button compartilhado | Manter em `components` | Grafo já direto e apenas 12 componentes; não criar wrappers/barrels | Médio: física, foco e lazy load não mudam |
 | `Education`, `TechnicalProjects` | Renderização de conteúdo filtrado | Manter | Fonte de dados já separada | Baixo |
 | Header, Button, Portrait, seletores | UI compartilhada; Header consome seletores | Manter | Sem pasta `ui` artificial para um único botão | Baixo |
 | `src/useTheme.ts`, `src/i18n.ts` | Preferências e metadados | Manter | Pastas individuais aumentariam caminhos sem separar responsabilidade | Médio para bootstrap |

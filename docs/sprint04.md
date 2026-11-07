@@ -28,8 +28,8 @@ Fontes consultadas: [Motion values](https://motion.dev/docs/react-motion-value),
 
 ## Arquitetura e composição
 
-- [DataFlowField](../src/components/DataFlowField.tsx): SVG decorativo com quatro domínios e dois nós secundários, linhas finas e opacidade contida. Não é exposto à árvore de acessibilidade nem ao foco.
-- [attachDataFlowMotion](../src/components/attachDataFlowMotion.ts): controller nativo usado pelo useEffect; refs/variáveis locais, rAF agrupado, interpolação exponencial e limites de 8px horizontal/5px vertical.
+- [DataFlowField](https://github.com/pedro1hen1/Portifolio/blob/8f6d550d4aa658dee374db6ea92c86ec50e37764/src/components/DataFlowField.tsx): SVG decorativo com quatro domínios e dois nós secundários, linhas finas e opacidade contida. Não é exposto à árvore de acessibilidade nem ao foco.
+- [attachDataFlowMotion](https://github.com/pedro1hen1/Portifolio/blob/8f6d550d4aa658dee374db6ea92c86ec50e37764/src/components/attachDataFlowMotion.ts): controller nativo usado pelo useEffect; refs/variáveis locais, rAF agrupado, interpolação exponencial e limites de 8px horizontal/5px vertical.
 - [InteractiveProjectCard](../src/components/InteractiveProjectCard.tsx): article reutilizável com foco/hover, sem tornar todo o card um falso botão.
 - [CaseStudy](../src/components/CaseStudy.tsx): mantém conteúdo e semântica e acrescenta o link visível "Ver captura da interface" para a imagem autêntica já disponível. Não há ações de Código ou Explorar sem destino.
 - [Tokens CSS](../src/styles/site.css): duração de 180ms, easing, tempo de acompanhamento de 110ms e amplitudes. Cursor nativo preservado.

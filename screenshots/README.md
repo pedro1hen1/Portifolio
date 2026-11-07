@@ -1,6 +1,8 @@
-Entrega atual: [Sprint 08 - DBA-first](./sprint08/README.md). Historico: [Sprint 07](./sprint07/README.md) e [Missao 06.1](./sprint06-1/README.md).
+# Índice de evidências visuais
 
-# Evidências visuais — Sprint 06
+Esta pasta preserva evidências históricas. A mais recente aqui é a [Sprint 08](./sprint08/README.md); também há índices da [Sprint 07](./sprint07/README.md) e [06.1](./sprint06-1/README.md). As entregas posteriores usam pacotes locais externos, descritos no [índice de releases](../docs/releases/README.md).
+
+## Registro original da Sprint 06
 
 Build compilado em Chromium/Windows, código da interface `6c2a6e2b7ef5050efa3b2feaf02b25ea83e47dac`. O commit posterior acrescenta documentação e evidências, sem alterar a interface.
 
@@ -35,4 +37,4 @@ Jarvis usa uma ilustração conceitual identificada, não uma captura de aplicat
 | 02 | [Desktop](./sprint02/desktop.png) | [Mobile](./sprint02/mobile.png) |
 | 01 | [Desktop](./sprint01/desktop.png) | [Mobile](./sprint01/mobile.png) |
 
-Os aliases desktop.png/mobile.png na raiz mostram PT-BR Dark atual. Aprovação visual/editorial deve ser feita pelo proprietário. Não confundir capturas e testes com autorização de promoção ou publicação. A Sprint 06 permanece exclusivamente na develop.
+Os aliases desktop.png/mobile.png na raiz correspondem à Sprint 06 em PT-BR Dark, não ao estado atual do site. Naquela entrega, a implementação permanecia na develop. Capturas e testes não constituem autorização de promoção ou publicação; as decisões posteriores estão nos respectivos relatórios.

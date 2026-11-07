@@ -70,7 +70,7 @@ A barra de princípios foi removida por repetir o Hero/Sobre. O posicionamento f
 - [Conteúdo](../src/content/portfolio.ts): especialidades e serviços revisados; publicIdentity e contactChannels ficam sem dados até confirmação. Destinos admitem HTTPS, mailto ou arquivo local; isso é um contrato de conteúdo interno, não validação de input externo. Antes de preencher, conferir endereço, arquivo e autorização.
 - [CaseStudy](../src/components/CaseStudy.tsx): rótulos mais simples, mesma evidência autêntica.
 - [CSS](../src/styles/site.css): amplitude 20×10, suavização de 100ms, contraste de conexões .7, painel de descoberta e instrução apenas no modo apropriado. Reveal de 6px na imagem; o card/link não se desloca. Sublinhado de navegação por transform. Sem animação constante.
-- [Controller](../src/components/attachDataFlowMotion.ts): preservado, sem setState ou listeners globais; tokens fazem o ajuste visual. Cleanup e preferências dinâmicas continuam testados.
+- [Controller](https://github.com/pedro1hen1/Portifolio/blob/13f85394f7cc3a5a8c91d3a7d6c8eaef5751ab15/src/components/attachDataFlowMotion.ts): preservado, sem setState ou listeners globais; tokens fazem o ajuste visual. Cleanup e preferências dinâmicas continuam testados.
 - [Benchmark](../scripts/measure-dataflow.mjs): reutilizado com diretório explícito permitido para preservar as evidências da Sprint 04.
 
 A composição continua independente do retrato. Desktop mostra a interação e o convite; touch/mobile não exibem decoração vazia nem instrução impossível. Reduced motion mantém constelação estática em telas elegíveis, sem reveal ou sublinhado animado. Cursor nativo preservado.

@@ -14,7 +14,8 @@
     "test": "playwright test",
     "build:lab": "tsc --noEmit && vite build --mode motion-lab --outDir dist-motion-lab",
     "preview:lab": "vite preview --host 127.0.0.1 --outDir dist-motion-lab",
-    "test:lab": "playwright test --config playwright.motion.config.ts"
+    "test:lab": "playwright test --config playwright.motion.config.ts",
+    "check:docs": "node scripts/check-doc-links.mjs"
   },
   "dependencies": {
     "embla-carousel": "8.6.0",
