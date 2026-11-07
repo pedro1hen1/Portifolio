@@ -4,7 +4,6 @@ import App from './App'
 import './styles/site.css'
 import './styles/editorial.css'
 
-document.documentElement.dataset.experiment = 'editorial'
 if (import.meta.env.MODE === 'motion-lab') {
   // O gate de build elimina controles e CSS experimentais da distribuição normal; localhost não basta.
   const container = document.createElement('div')

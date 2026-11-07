@@ -27,6 +27,7 @@ export default function App() {
     <a className="skip-link" href="#conteudo">{t('skip')}</a>
     <Header />
     <main id="conteudo" tabIndex={-1}>
+      <div className="intro-surface">
       <section className="container hero" aria-labelledby="hero-title">
         <div className="hero-copy">
           <p className="eyebrow"><span aria-hidden="true" />{page.intro}</p>
@@ -35,13 +36,9 @@ export default function App() {
           <div className="actions"><Button href="#atuacao">{page.experienceAction}<span aria-hidden="true">↓</span></Button><Button className="secondary" href={linkedIn?.url ?? '#projetos'}>{linkedIn ? page.connectAction : page.projectsAction}<span aria-hidden="true">↗</span></Button></div>
         </div>
         <Portrait />
-        <AreasOfExpertise />
       </section>
-      <section className="section competencies-section" id="competencias" aria-labelledby="competencies-title"><div className="container">
-        <div className="section-label"><span>02 / {t('nav.competencias')}</span><span>{page.competenciesLabel}</span></div>
-        <div className="section-heading"><h2 id="competencies-title">{page.competenciesTitle}<br /><em>{page.competenciesAccent}</em></h2><p>{page.competenciesDescription}</p></div>
-        <div className="competencies-grid">{content.competencies.map((competency, index) => <article className="competency" id={`competency-${index}`} key={competency.name}><div className="competency-top"><span>0{index + 1}</span><span aria-hidden="true">↗</span></div><h3>{competency.name}</h3><p className="competency-focus">{competency.focus}</p><p>{competency.description}</p></article>)}</div>
-      </div></section>
+      <AreasOfExpertise />
+      </div>
       <section className="container section" id="experiencia" aria-labelledby="experience-title">
         <div className="section-label"><span>03 / {t('nav.experiencia')}</span><span>{page.experienceLabel}</span></div>
         <div className="experience"><div><h2 id="experience-title">{page.experienceTitle}<br /><em>{page.experienceAccent}</em></h2><p>{page.experienceDescription}</p></div><div>{professional.length ? <ExperienceTimeline experiences={professional} /> : <p className="experience-unavailable">{page.experienceUnavailable}</p>}</div></div>

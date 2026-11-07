@@ -108,7 +108,7 @@ test('bootstrap aplica tema antes do React e funciona com CSP sem inline', async
   await page.goto('/')
   await expect(page.locator('#root')).toBeEmpty()
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light')
-  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(247, 248, 246)')
+  await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(243, 247, 252)')
 })
 
 test('carrossel responde a gesto touch preservando atuação estática', async ({ browser }) => {
@@ -117,7 +117,7 @@ test('carrossel responde a gesto touch preservando atuação estática', async (
     const page = await context.newPage()
     await page.goto('http://127.0.0.1:4173/')
     await expect(page.getByRole('heading', { name: 'Minha atuação' })).toBeVisible()
-    await expect(page.locator('.areas-grid a')).toHaveCount(4)
+    await expect(page.locator('.areas-grid .area-link')).toHaveCount(4)
     await expect(page.locator('.expertise-lines')).toBeVisible()
     await page.locator('.carousel-toolbar').scrollIntoViewIfNeeded()
     await page.locator('.carousel-controls button').last().tap()

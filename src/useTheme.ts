@@ -14,7 +14,7 @@ export function useTheme() {
       const resolved = preference === 'system' ? (system.matches ? 'dark' : 'light') : preference
       document.documentElement.dataset.theme = resolved
       document.documentElement.dataset.themePreference = preference
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0B0E14' : '#F7F8F6')
+      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', resolved === 'dark' ? '#0B0E14' : '#F3F7FC')
     }
     apply()
     try { localStorage.setItem('portfolio-theme', preference) } catch { /* Optional preference. */ }

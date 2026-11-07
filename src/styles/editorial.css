@@ -1,5 +1,5 @@
-[data-experiment='editorial'] .hero { column-gap: clamp(2rem, 6vw, 7rem); }
-[data-experiment='editorial'] .portrait { border-radius: 2rem 5rem 1rem 1rem; }
-[data-experiment='editorial'] .areas-of-expertise { border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; padding-inline: 0; }
-[data-experiment='editorial'] .area-link, [data-experiment='editorial'] .competency { border-radius: 1rem 0 1rem 0; }
-[data-experiment='editorial'] .education-academic { border-radius: 2rem 0 2rem 0; }
+.hero { column-gap: clamp(2rem, 6vw, 7rem); }
+.portrait { border-radius: 2rem 5rem 1rem 1rem; }
+.areas-of-expertise { border: 0; border-top: 1px solid var(--border); border-radius: 0; background: transparent; padding: var(--space-8) 0 var(--space-16); }
+.area-link, .competency { border-radius: 1rem 0 1rem 0; }
+.education-academic { border-radius: 2rem 0 2rem 0; }

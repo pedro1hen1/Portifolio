@@ -3,6 +3,7 @@ dist/
 dist-motion-lab/
 playwright-report/
 test-results/
+test-results-lab/
 .env
 .env.*
 !.env.example

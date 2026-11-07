@@ -70,7 +70,7 @@
     "instructions": "Drag or use the arrows to explore.",
     "carouselRole": "carousel",
     "slideRole": "slide",
-    "details": "Context and my involvement"
+    "details": "Project details"
   },
   "status": {
     "published": "Published / evolving",
@@ -93,8 +93,8 @@
     "projectsAction": "Explore projects",
     "experienceAction": "Explore my expertise",
     "areas": "Areas of Expertise",
-    "areasIntro": "SQL Server first. Infrastructure and automation provide support; application development adds another capability.",
-    "areasHint": "Move across the map to explore. Click or tap to select areas.",
+    "areasIntro": "Specialties and tools that support my professional work.",
+    "areasHint": "Explore the connections. Click or tap to keep areas highlighted.",
     "areasList": [
       {
         "name": "SQL Server Administration",
@@ -161,7 +161,7 @@
         "detail": "Activities supported by approved professional experience. Corporate environment data is not disclosed."
       },
       {
-        "name": "Windows environment support",
+        "name": "Environment support",
         "focus": "Windows · Networking · Microsoft platform",
         "description": "Support for systems, workstations and connectivity, including incident diagnosis and operational maintenance.",
         "detail": "Support and infrastructure responsibilities are presented in the professional timeline."
@@ -224,7 +224,6 @@
         "summary": "Chess, game analysis and study in the browser.",
         "context": "Bring chess play and game review together in a study environment.",
         "solution": "A web application with bot play, PGN/Chess.com imports and guided review with Stockfish in the browser. An evolving release candidate.",
-        "contribution": "An evolving independent project. The public demo documents the scope shown here; individual responsibilities for each feature have not been specified.",
         "technologies": [
           "React",
           "TypeScript",
@@ -253,8 +252,7 @@
         "name": "Jarvis Desktop",
         "summary": "A visual Windows assistant at the local prototype stage.",
         "context": "Explore how to guide users through digital tasks while keeping them in control of their actions.",
-        "solution": "The development branch contains local chat with simulated responses. Connected AI, screen context and intelligent guidance remain planned; no public installer is confirmed.",
-        "contribution": "A local independent prototype shown through a concept illustration. Individual implementation responsibilities have not been specified.",
+        "solution": "A local chat prototype with simulated responses. Connected AI, screen context and intelligent guidance remain planned; no public installer is confirmed.",
         "technologies": [
           "Electron",
           "TypeScript"
@@ -277,8 +275,8 @@
         "status": "published",
         "image": {
           "src": "/images/portfolio-experience.png",
-          "alt": "Authentic screenshot of the published Editorial A Professional Portfolio, release 09.1.",
-          "caption": "Published interface · Release 09.1 · 8aac04b · November 5, 2026",
+          "alt": "Authentic screenshot of the published Professional Portfolio.",
+          "caption": "Actual screenshot of the published portfolio",
           "width": 1440,
           "height": 1000
         }

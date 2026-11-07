@@ -61,16 +61,15 @@ test('mapa leva a capacidades práticas distintas sem perder seus quatro destino
   expect(competencies.every(title => !areas.includes(title))).toBe(true)
   await expect(page.locator('#competencias')).toContainText('T-SQL')
   await expect(page.locator('#competencias')).toContainText('SQL Server Agent')
-  await expect(page.locator('.area-details')).toHaveCount(4)
-  for (const link of await page.locator('.area-details').all()) {
-    const target = await link.getAttribute('href')
-    await link.click()
-    await expect(page.locator(target!)).toBeInViewport()
+  await expect(page.locator('.area-details')).toHaveCount(0)
+  for (let index = 0; index < 4; index++) {
+    await expect(page.locator('.area-link').nth(index)).toHaveAttribute('aria-controls', `competency-${index}`)
+    await expect(page.locator(`#competency-${index}`)).toBeVisible()
   }
   await expect(page.locator('.hero .actions a')).toHaveCount(2)
   await expect(page.locator('.hero .actions a').last()).toHaveAttribute('href', 'https://www.linkedin.com/in/pedro1hen1/')
   await expect(page.locator('#projetos')).not.toContainText('Sprint 06')
-  await expect(page.locator('#projetos')).toContainText('Release 09.1')
+  await expect(page.locator('#projetos')).not.toContainText('Release 09.1')
 })
 
 test('identidade sem ponto e estudos sem Power Automate no site', async ({ page }) => {

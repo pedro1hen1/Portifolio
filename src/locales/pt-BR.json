@@ -70,7 +70,7 @@
     "instructions": "Arraste ou use as setas para explorar.",
     "carouselRole": "carrossel",
     "slideRole": "projeto",
-    "details": "Contexto e minha contribuição"
+    "details": "Detalhes do projeto"
   },
   "status": {
     "published": "Publicado / em evolução",
@@ -93,8 +93,8 @@
     "projectsAction": "Explorar projetos",
     "experienceAction": "Conhecer minha atuação",
     "areas": "Minha atuação",
-    "areasIntro": "SQL Server em primeiro plano. Infraestrutura e automação como apoio; desenvolvimento como diferencial.",
-    "areasHint": "Percorra o mapa para explorar. Clique ou toque para marcar as áreas.",
+    "areasIntro": "Especialidades e ferramentas que apoiam minha atuação profissional.",
+    "areasHint": "Explore as conexões. Clique ou toque para manter as áreas em destaque.",
     "areasList": [
       {
         "name": "Administração SQL Server",
@@ -155,13 +155,13 @@
   "content": {
     "competencies": [
       {
-        "name": "Operação e recuperação de bases",
+        "name": "Operação e recuperação de bancos",
         "focus": "SQL Server · T-SQL · SQL Server Agent",
         "description": "Backup e restauração, acompanhamento de rotinas, consultas, permissões e monitoramento operacional.",
         "detail": "Atividades respaldadas pela experiência profissional aprovada. Não são divulgados dados de ambientes corporativos."
       },
       {
-        "name": "Sustentação de ambientes Windows",
+        "name": "Sustentação de ambientes",
         "focus": "Windows · Redes · Plataforma Microsoft",
         "description": "Suporte a sistemas, estações e conectividade, com diagnóstico de incidentes e manutenção operacional.",
         "detail": "Experiências de suporte e infraestrutura apresentadas na trajetória profissional."
@@ -224,7 +224,6 @@
         "summary": "Xadrez, análise de partidas e estudo no navegador.",
         "context": "Reunir jogo e revisão de partidas em um ambiente de estudo de xadrez.",
         "solution": "Aplicação web com jogo contra bot, importação PGN/Chess.com e revisão guiada com Stockfish no navegador. Versão candidata em evolução.",
-        "contribution": "Projeto autoral em evolução. A demonstração pública documenta o escopo apresentado; a participação individual em cada recurso ainda não está discriminada.",
         "technologies": [
           "React",
           "TypeScript",
@@ -253,8 +252,7 @@
         "name": "Jarvis Desktop",
         "summary": "Assistente visual para Windows em fase de protótipo local.",
         "context": "Investigar como orientar o usuário em tarefas digitais, mantendo o controle das ações com ele.",
-        "solution": "A branch de desenvolvimento contém chat local com respostas simuladas. IA conectada, contexto de tela e orientação inteligente permanecem previstos; sem instalador público confirmado.",
-        "contribution": "Protótipo autoral local, apresentado com ilustração conceitual. A participação individual nas implementações ainda não está discriminada.",
+        "solution": "Protótipo de chat local com respostas simuladas. IA conectada, contexto de tela e orientação inteligente permanecem previstos; sem instalador público confirmado.",
         "technologies": [
           "Electron",
           "TypeScript"
@@ -276,8 +274,8 @@
         "status": "published",
         "image": {
           "src": "/images/portfolio-experience.png",
-          "alt": "Captura autêntica da versão A Editorial publicada do Portfólio Profissional na release 09.1.",
-          "caption": "Interface publicada · Release 09.1 · 8aac04b · 05/11/2026",
+          "alt": "Captura autêntica do Portfólio Profissional publicado.",
+          "caption": "Captura real do portfólio publicado",
           "width": 1440,
           "height": 1000
         },

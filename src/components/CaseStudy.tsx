@@ -25,7 +25,7 @@ export function CaseStudy({ project, inactive = false, loadImage = true }: { pro
           <summary>{t('project.details')}</summary>
           <div className="case-detail"><h5>{t('project.problem')}</h5><p>{project.context}</p></div>
           <div className="case-detail"><h5>{t(project.status === 'prototype' ? 'project.goal' : 'project.solution')}</h5><p>{project.solution}</p></div>
-          <div className="case-detail"><h5>{t('project.contribution')}</h5><p>{project.contribution}</p></div>
+          {project.contribution && <div className="case-detail"><h5>{t('project.contribution')}</h5><p>{project.contribution}</p></div>}
         </details>
       </div>
     </InteractiveProjectCard>

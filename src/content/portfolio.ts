@@ -16,7 +16,7 @@ export interface CaseStudy {
   name: string
   context: string
   solution: string
-  contribution: string
+  contribution?: string
   technologies: string[]
   summary: string
   status: 'published' | 'development' | 'prototype' | 'planned'

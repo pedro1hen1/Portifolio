@@ -25,9 +25,10 @@
   --focus-ring: #254e91;
   --portrait-shadow: 0 20px 48px #254e9118;
 }
-:root[data-theme='light'][data-light-palette='tech'] .hero { background-image: linear-gradient(115deg, transparent 65%, #dce8fa60); }
+:root[data-theme='light'][data-light-palette='pearl'] .intro-surface { background-image: none; }
 :root[data-theme='light']:is([data-light-palette='pearl'], [data-light-palette='tech']) .section-label > span:last-child { color: var(--accent-support); }
 :root[data-theme='light'][data-lab-depth='true'] :is(.education-academic, .expertise-node[data-lit='true'], .area-link[data-lit='true']) { box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 10%, transparent), inset 0 1px 0 #ffffffb3; }
+:root[data-theme='light'][data-lab-depth='false'] :is(.education-academic, .expertise-node[data-lit='true'], .area-link[data-lit='true'], .competency[data-lit='true']) { box-shadow: none; }
 
 .motion-lab { color: var(--text); background: var(--surface); border-bottom: 1px solid var(--border); font-size: .8125rem; }
 .motion-lab > details { width: min(1200px, calc(100% - 3rem)); margin-inline: auto; }
@@ -42,6 +43,10 @@
 .motion-lab-controls p { flex-basis: 100%; color: var(--text-secondary); }
 
 @media (prefers-reduced-motion: no-preference) {
+  [data-lab-micro='false'] :is(.hero .button, #contato .button):is(:hover, :focus-visible, :active) { transform: none; }
+  [data-lab-micro='false'] :is(.hero .button, #contato .button, .timeline-toggle) { transition: none; }
+  [data-lab-micro='false'] .timeline-entry[open] .timeline-body { animation: none; }
+  [data-lab-reveal='false'] :is(.hero .eyebrow, .hero h1, .hero-description, .hero .actions, .hero .portrait) { animation: none; }
   [data-lab-micro='true'] :is(.hero .button, #contato .button) { transition: transform 160ms var(--motion-ease), background-color 160ms var(--motion-ease), border-color 160ms var(--motion-ease); }
   [data-lab-micro='true'] :is(.hero .button, #contato .button):is(:hover, :focus-visible) { transform: translateY(-2px); }
   [data-lab-micro='true'] :is(.hero .button, #contato .button):active { transform: translateY(0) scale(.985); }
