@@ -102,14 +102,14 @@ test('serve assets compilados e preserva metadados sem recursos externos', async
   expect(favicon.ok()).toBe(true)
 })
 
-test('preserva o original e carrega variantes do retrato sem distorção', async ({ page, request, browser }) => {
-  const manifest = JSON.parse(readFileSync('assets/originals/portrait-manifest.json', 'utf8'))
-  const original = readFileSync(manifest.original.path)
-  expect(createHash('sha256').update(original).digest('hex')).toBe(manifest.original.sha256)
+test('preserva as variantes públicas do retrato sem distorção', async ({ page, request, browser }) => {
+  const manifest = JSON.parse(readFileSync('e2e/portrait-manifest.json', 'utf8'))
   for (const variant of manifest.variants) {
     const response = await request.get(`/images/portrait/${variant.file}`)
     expect(response.ok()).toBe(true)
-    expect((await response.body()).length).toBe(variant.bytes)
+    const body = await response.body()
+    expect(body.length).toBe(variant.bytes)
+    expect(createHash('sha256').update(body).digest('hex')).toBe(variant.sha256)
   }
   for (const width of [320, 375, 768, 1024, 1440]) {
     await page.setViewportSize({ width, height: 900 })

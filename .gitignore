@@ -11,3 +11,10 @@ test-results-lab/
 *.log
 .DS_Store
 .private-review/
+
+# Evid?ncias tempor?rias e arquivos locais de editor
+screenshots/
+*.webm
+*.trace.zip
+.vscode/
+.idea/
