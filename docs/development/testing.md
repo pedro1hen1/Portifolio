@@ -28,7 +28,7 @@ npm.cmd test -- e2e/map-sweep.spec.ts
 npm.cmd run test:lab -- --grep "painel carregado"
 ```
 
-Traces de falha ficam em `test-results`, ignorado pelo Git. Use o caminho informado pelo Playwright com `npx.cmd playwright show-trace`. Preserve o trace necessário antes de outra execução que possa substituí-lo.
+Traces de falha ficam em `test-results` na suíte normal e `test-results-lab` no laboratório, ambos ignorados pelo Git. Use o caminho informado pelo Playwright com `npx.cmd playwright show-trace`. Preserve o trace necessário antes de outra execução que possa substituí-lo.
 
 ## O que os testes não comprovam
 

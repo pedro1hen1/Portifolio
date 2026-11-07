@@ -2,7 +2,7 @@
 
 Portfólio profissional com foco em SQL Server e infraestrutura Microsoft. Reúne trajetória, formação, projetos autorais e contato pelo LinkedIn, em português e inglês. A interface usa a composição A Editorial, temas Sistema/Claro/Escuro e recursos de teclado e movimento reduzido.
 
-A produção está em <https://pedro-henrique-portfolio.pages.dev/>. Esta branch contém a harmonização e o Motion Lab locais; não representa uma publicação automática dessas propostas.
+A produção está em <https://pedro-henrique-portfolio.pages.dev/>. Esta branch prepara a candidata V1.0 local; ela ainda não foi promovida à produção.
 
 ## Executar
 
@@ -50,7 +50,7 @@ npm.cmd run build:lab
 npm.cmd run preview:lab -- --port 4202 --strictPort
 ```
 
-O painel local permite comparar Editorial Pearl/Modern Tech e efeitos opcionais. Ele só entra no build explícito `motion-lab`. O build normal não contém controles ou estilos dessas propostas; o comportamento funcional do mapa permanece na aplicação. [Decisão de isolamento](docs/architecture/adr/004-motion-lab.md).
+O painel histórico permite comparar variantes em um build explícito `motion-lab`. A candidata normal já usa Modern Tech no tema claro e não carrega o painel ou seus parâmetros. O histórico do laboratório permanece disponível; sua saída não é a candidata de publicação. [Decisão de isolamento](docs/architecture/adr/004-motion-lab.md) e [consolidação V1](docs/architecture/adr/006-consolidacao-v1.md).
 
 ## Contribuir e publicar
 

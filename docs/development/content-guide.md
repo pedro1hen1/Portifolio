@@ -13,7 +13,7 @@ Os dados abaixo são incorporados à aplicação. Filtros de visibilidade contro
 ## Adicionar um projeto autoral
 
 1. Atualize `content.projects` nos dois catálogos, com o mesmo ID estável e posição.
-2. Preencha nome, resumo, contexto, solução, contribuição, tecnologias e status conforme `CaseStudy`. Não transforme uma descrição do aplicativo em autoria individual confirmada.
+2. Preencha nome, resumo, contexto, solução, tecnologias e status conforme `CaseStudy`. Inclua contribuição somente quando estiver confirmada; caso contrário, deixe-a ausente e registre a pendência editorial. Não transforme uma descrição do aplicativo em autoria individual confirmada.
 3. Use imagem real com origem, dimensões e legenda. Uma ilustração deve ser identificada como conceitual. Preserve URLs públicas existentes quando atualizar o asset.
 4. Adicione links somente para destinos reais. O contrato atual de links de projeto aceita HTTPS; não é um formulário de entrada arbitrária.
 5. Verifique seleção, setas, arraste, swipe, detalhes, idioma, imagens e foco. A quantidade/ordem atual de três projetos tem expectativas explícitas na suíte e deve ser atualizada deliberadamente se o escopo mudar.

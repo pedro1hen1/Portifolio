@@ -23,7 +23,7 @@ Filtros editoriais impedem exibição indevida, mas não são controle de acesso
 ## Componentes e estado
 
 - [Header](../../src/components/Header.tsx) reúne navegação, idioma e tema.
-- [AreasOfExpertise](../../src/components/AreasOfExpertise.tsx) possui o estado usado conjuntamente por ícones e cards. Preview geométrico, foco e seleção persistente são distintos; somente a seleção controla `aria-pressed`. Eventos são locais, sem listener global de movimento. Toque alterna seleção sem hover.
+- [AreasOfExpertise](../../src/components/AreasOfExpertise.tsx) possui o estado usado conjuntamente por ícones, especialidades e ferramentas. Preview geométrico, foco e seleção persistente são distintos; somente a seleção controla `aria-pressed`. Os retângulos são armazenados temporariamente e invalidados por ResizeObserver ou troca de idioma; o fallback mede novamente quando ResizeObserver não existe. Eventos são locais, sem listener global de movimento. Toque alterna seleção sem hover.
 - [ExperienceTimeline](../../src/components/ExperienceTimeline.tsx) usa `details/summary`; IDs estáveis preservam o estado nativo quando o idioma muda. O conteúdo permanece no modelo.
 - [ProjectCarousel](../../src/components/ProjectCarousel.tsx) compõe CaseStudy e InteractiveProjectCard. A seleção vem da API Embla, não de temporizadores próprios de scroll.
 - Education e TechnicalProjects aplicam a política editorial aos dados correspondentes.
@@ -42,9 +42,9 @@ Os textos não recebem crossfade do slide inteiro, para preservar contraste. A f
 
 [preferences.js](../../public/preferences.js) aplica a preferência antes do React com um script externo compatível com a CSP. [useTheme](../../src/useTheme.ts) controla escolha explícita, sistema e mudanças durante a sessão. Falha de armazenamento não impede a UI.
 
-[site.css](../../src/styles/site.css) contém tokens e comportamento visual. [editorial.css](../../src/styles/editorial.css) vem depois e mantém a composição A. O atributo `data-experiment='editorial'` é um identificador legado estável; seu nome não torna esse CSS opcional.
+[site.css](../../src/styles/site.css) contém tokens e comportamento visual. [editorial.css](../../src/styles/editorial.css) vem depois e mantém a composição A sem atributo experimental.
 
-As propostas Pearl/Modern Tech só são importadas pelo Lab e só substituem tokens do tema claro. O tema escuro e as transições do Spotlight permanecem compartilhados. [ADR 004](adr/004-motion-lab.md).
+Modern Tech é o tema claro padrão; seu gradiente pertence à superfície introdutória de largura total, evitando uma faixa limitada ao container. O Lab histórico continua opt-in; o tema escuro e as transições do Spotlight permanecem compartilhados. [ADR 004](adr/004-motion-lab.md) e [ADR 006](adr/006-consolidacao-v1.md).
 
 ## Build público
 

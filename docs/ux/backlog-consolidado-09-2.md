@@ -1,5 +1,15 @@
 # Backlog consolidado — Missões 09.2A e 09.2B
 
+## Atualização da candidata V1.0
+
+- Modern Tech foi aprovado pelo proprietário e incorporado ao tema claro normal; a avaliação visual da candidata completa continua pendente.
+- Mapa e ferramentas foram integrados em um componente com estado compartilhado. A geometria é armazenada e invalidada quando o layout muda; medições comparáveis devem registrar o custo sem presumir ganho.
+- Os textos de contribuição individual ainda não comprovados foram omitidos da interface de Obsidian/Jarvis. A confirmação dessas atribuições continua pendente; nenhum resultado foi inventado.
+- O PDF permanece sem alteração e ainda menciona Power Automate. O Lab histórico segue isolado e não aparece no build normal. O laboratório DBA permanece adiado.
+- [Decisão arquitetural](../architecture/adr/006-consolidacao-v1.md). A promoção depende de aprovação posterior.
+
+---
+
 ## Atualização vigente — Missão 09.2B
 
 Continuação local do commit `65029476196c53ea9062a83aff1ada2e0adf27d7`, na mesma worktree e branch. Nenhuma publicação. Os IDs abaixo seguem a nomenclatura pedida na 09.2B. O histórico 09.2A mantido ao final deve ser lido com o prefixo `09.2A/`: sua antiga UX-02 (geometria) corresponde agora a VIS-02; a antiga UX-03 (mapa versus competências) continua concluída e não é o item atual de remoção de Power Automate.
