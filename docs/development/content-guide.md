@@ -32,7 +32,7 @@ Os planos atualmente no código são propostas públicas não sensíveis. Inform
 
 ## Contato e currículo
 
-LinkedIn é o único canal autorizado. O PDF é um download secundário, não um canal adicional. Não criar botão sem arquivo nem alterar o documento por uma revisão de texto do site. Power Automate foi retirado da UI na 09.2B, mas permanece no PDF; essa divergência aguarda instrução documental específica.
+LinkedIn é o único canal autorizado. O PDF é um download secundário, não um canal adicional. Não criar botão sem arquivo nem alterar o documento por uma revisão de texto do site. Power Automate foi retirado da UI, mas permanece no PDF; essa divergência aguarda instrução documental específica.
 
 ## Traduções
 

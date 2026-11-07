@@ -18,4 +18,4 @@ Merge automático de toda a experimental e force push foram excluídos pelas ins
 
 ## Consequências
 
-As branches experimentais podem evoluir sem mudar produção. É necessário conferir a configuração de previews antes de um push autorizado. Não há segredos em arquivos versionados nem permissão de deploy implícita nos scripts de build. O [runbook](../../development/git-workflow.md) concentra comandos e configurações para evitar duplicação.
+As branches experimentais podem evoluir sem mudar produção. É necessário conferir a configuração de previews antes de um push autorizado. Não há segredos em arquivos versionados nem permissão de deploy implícita nos scripts de build. O README concentra comandos e configurações para evitar duplicação.
