@@ -1,0 +1,11 @@
+{
+  "commit_testado": "424dbd7c2e30db134db43c16655f1aa786899770",
+  "data_gravacao": "2026-11-08",
+  "videos": [
+    { "arquivo": "videos/desktop.webm", "viewport": "1440x900", "idiomas": ["pt-BR", "en-US"], "temas": ["claro", "escuro"], "demonstracao": "Hero, temas, idiomas, mapa, seleção, experiência, Spotlight e seções finais" },
+    { "arquivo": "videos/mobile.webm", "viewport": "375x812", "idiomas": ["pt-BR", "en-US"], "temas": ["claro", "escuro"], "demonstracao": "Navegação mobile, mapa, timeline e swipe emulado" },
+    { "arquivo": "videos/detalhes-ux.webm", "viewport": "1440x900", "idiomas": ["pt-BR"], "temas": ["claro", "escuro"], "demonstracao": "Spotlight, arraste, seleção direta, foco e expansão" }
+  ],
+  "testes": { "playwright": "57 aprovados", "lint": "aprovado", "build": "aprovado", "links_locais": "12 válidos" },
+  "limitacoes": ["toque emulado", "sem leitor de tela ou dispositivo físico", "revisões de recrutador e cliente são heurísticas"]
+}
