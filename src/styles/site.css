@@ -366,6 +366,7 @@ button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 
 .area-link, .interactive-project-card, .education-academic { border-radius: var(--radius-card); }
 .projects-heading { grid-template-columns: 1fr; gap: var(--space-4); }
 .carousel-spotlight:not(.is-static) .case-study { border-radius: var(--radius-card) var(--radius-card) 0 0; }
+.carousel-spotlight .case-visual { border-radius: calc(var(--radius-card) - 1px) calc(var(--radius-card) - 1px) 0 0; }
 .carousel-toolbar { border-radius: 0 0 var(--radius-card) var(--radius-card); }
 .areas-of-expertise { border-radius: var(--radius-surface); }
 @media (prefers-reduced-motion: no-preference) {
@@ -396,6 +397,7 @@ button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 
   .areas-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (min-width: 1024px) {
+  .carousel-spotlight .case-visual { border-top-right-radius: 0; }
   .hero { grid-template-columns: 1.2fr .9fr; gap: var(--space-12) var(--space-16); align-items: center; padding-block: var(--space-16); }
   .portrait { max-width: 380px; }
   .areas-grid { grid-template-columns: repeat(4, 1fr); }
