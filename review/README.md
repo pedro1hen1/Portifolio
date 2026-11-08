@@ -19,6 +19,8 @@ O arraste iniciado sobre o texto foi reproduzido no Chromium e não gerou seleç
 
 `npm ci`, lint, build, 57 testes Playwright e verificação de 12 links locais passaram. A suíte inclui axe, idiomas, temas, movimento reduzido, seis larguras, mouse e toque emulado. Os testes não comprovam compatibilidade com todos os dispositivos ou tecnologias assistivas.
 
+Uma auditoria complementar abriu e fechou os detalhes dos três projetos em 24 combinações de largura, idioma e tema, sem erro de página ou overflow horizontal.
+
 ## Revisões heurísticas
 
 - **Design:** a introdução única reduz a repetição; a junção entre slide e controles está mais coerente. A percepção de acabamento deve ser confirmada pelo proprietário.
