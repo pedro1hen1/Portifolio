@@ -7,7 +7,7 @@
 
   Uma apresentação profissional, projetos autorais e caminhos para contato.
 
-  [Acessar o portfólio](https://pedro-henrique-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/pedro1hen1/)
+  [Acessar o portfólio](https://pedro-henrique-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/pedro1hen1/) · [Currículo em PDF](public/curriculo/pedro-henrique-silva-dba-sql-server.pdf)
 </div>
 
 ## Sobre o projeto
@@ -15,6 +15,12 @@
 Aplicação web que apresenta a trajetória de Pedro Silva em sustentação de bancos de dados SQL Server e infraestrutura Microsoft, além de projetos de desenvolvimento e automação. O conteúdo está disponível em português e inglês.
 
 O site reúne áreas de atuação, experiência profissional, formação, serviços e projetos em destaque. O carrossel permite navegação por setas, teclado e toque; a interface oferece temas claro, escuro e automático, além de suporte à preferência por movimento reduzido.
+
+## Projetos em destaque
+
+- **Obsidian:** aplicação de xadrez e análise de partidas em desenvolvimento, com [demonstração pública](https://obsidian-chess-lab.pitterller.workers.dev/).
+- **Jarvis Desktop:** protótipo local de assistente para Windows, com respostas simuladas.
+- **Portfólio Profissional:** este site, publicado e em evolução.
 
 ## Tecnologias
 
@@ -55,6 +61,8 @@ npm run lint
 npm run build
 npm test
 npm run check:docs
+node --test scripts/check-production-tree.test.mjs
+node scripts/check-production-tree.mjs HEAD
 node --test scripts/check-doc-links.test.mjs
 ```
 
@@ -70,11 +78,10 @@ src/
 └── styles/       Estilos e tokens visuais
 public/           Imagens, fontes, currículo e recursos públicos
 e2e/              Testes Playwright
-scripts/          Verificação de links da documentação
-docs/             Orientações de conteúdo e decisões técnicas
+scripts/          Verificações de links e da árvore de produção
 ```
 
-Para incluir ou atualizar projetos, consulte o [guia de conteúdo](docs/development/content-guide.md). Mantenha as informações consistentes nos dois idiomas e publique apenas dados e evidências autorizados.
+Para incluir um projeto, atualize `content.projects` nos dois arquivos em `src/locales/`, mantendo o mesmo identificador e estado real. Use imagens e links autorizados e valide o carrossel, os dois idiomas e a acessibilidade.
 
 ## Publicação
 

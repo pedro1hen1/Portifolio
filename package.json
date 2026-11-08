@@ -12,7 +12,8 @@
     "preview": "vite preview --host 127.0.0.1",
     "lint": "eslint .",
     "test": "playwright test",
-    "check:docs": "node scripts/check-doc-links.mjs"
+    "check:docs": "node scripts/check-doc-links.mjs",
+    "check:production": "node scripts/check-production-tree.mjs"
   },
   "dependencies": {
     "embla-carousel": "8.6.0",
