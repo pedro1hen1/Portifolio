@@ -60,7 +60,7 @@ test('mapa leva a capacidades práticas distintas sem perder seus quatro destino
   expect(competencies).toHaveLength(4)
   expect(competencies.every(title => !areas.includes(title))).toBe(true)
   await expect(page.locator('#competencias')).toContainText('T-SQL')
-  await expect(page.locator('#competencias')).toContainText('SQL Server Agent')
+  await expect(page.locator('#competencias')).toContainText('SQL Server Jobs')
   await expect(page.locator('.area-details')).toHaveCount(0)
   for (let index = 0; index < 4; index++) {
     await expect(page.locator('.area-link').nth(index)).toHaveAttribute('aria-controls', `competency-${index}`)

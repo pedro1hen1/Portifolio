@@ -89,7 +89,7 @@
     "intro": "Foco técnico · DBA SQL Server",
     "title": "Banco de Dados SQL Server",
     "titleSecond": "e Infraestrutura Microsoft.",
-    "description": "Foco em SQL Server, sustentação, monitoramento e infraestrutura Microsoft. Automação e desenvolvimento complementam essa direção técnica.",
+    "description": "Atuação em ambientes corporativos com sustentação de bancos de dados, diagnóstico de performance, recuperação de dados, automação operacional e infraestrutura Microsoft.",
     "projectsAction": "Explorar projetos",
     "experienceAction": "Conhecer minha atuação",
     "areas": "Minha atuação",
@@ -98,19 +98,19 @@
     "areasList": [
       {
         "name": "Administração SQL Server",
-        "description": "Foco em administração, sustentação, monitoramento e diagnóstico."
+        "description": "Sustentação de bancos de dados corporativos, diagnóstico de bloqueios e consultas, gestão de acessos, recuperação de dados e análise de performance."
       },
       {
         "name": "Infraestrutura Microsoft",
-        "description": "Ambientes Windows Server e serviços da plataforma Microsoft."
+        "description": "Administração operacional de ambientes Windows, identidades e dispositivos corporativos, com foco em segurança, diagnóstico e continuidade dos serviços."
       },
       {
         "name": "Automação de Operações",
-        "description": "Rotinas de manutenção, integração e tarefas técnicas."
+        "description": "Desenvolvimento de scripts e automações para tarefas repetitivas, manutenção, validações técnicas e integração entre serviços."
       },
       {
         "name": "Desenvolvimento de Soluções",
-        "description": "Aplicações e interfaces como recurso complementar para necessidades de negócio."
+        "description": "Desenvolvimento de aplicações web, interfaces responsivas e soluções para apresentação de dados."
       }
     ],
     "central": "Soluções tecnológicas",
@@ -155,27 +155,27 @@
   "content": {
     "competencies": [
       {
-        "name": "Operação e recuperação de bancos",
-        "focus": "SQL Server · T-SQL · SQL Server Agent",
-        "description": "Backup e restauração, acompanhamento de rotinas, consultas, permissões e monitoramento operacional.",
+        "name": "Administração, recuperação e performance",
+        "focus": "SQL Server · T-SQL · Query Tuning · Backup & Recovery",
+        "description": "Backup e restauração, diagnóstico de bloqueios, otimização de consultas, controle de acessos e automação de rotinas de bancos de dados.",
         "detail": "Atividades respaldadas pela experiência profissional aprovada. Não são divulgados dados de ambientes corporativos."
       },
       {
-        "name": "Sustentação de ambientes",
-        "focus": "Windows · Redes · Plataforma Microsoft",
-        "description": "Suporte a sistemas, estações e conectividade, com diagnóstico de incidentes e manutenção operacional.",
+        "name": "Infraestrutura e identidade corporativa",
+        "focus": "Windows Server · Active Directory · Entra ID · Intune",
+        "description": "Sustentação de ambientes Microsoft, gerenciamento de acessos e dispositivos, aplicação de políticas e investigação de incidentes.",
         "detail": "Experiências de suporte e infraestrutura apresentadas na trajetória profissional."
       },
       {
-        "name": "Rotinas e integrações",
-        "focus": "T-SQL · Rotinas operacionais",
-        "description": "Scripts e acompanhamento de tarefas técnicas para apoiar a manutenção e a sustentação dos ambientes.",
+        "name": "Automação e produtividade operacional",
+        "focus": "T-SQL · SQL Server Jobs · Scripts · PowerShell",
+        "description": "Criação e manutenção de rotinas automatizadas, consultas de validação e scripts para padronizar atividades recorrentes de sustentação.",
         "detail": "Sem divulgar scripts corporativos ou apresentar automações planejadas como entregas executadas."
       },
       {
-        "name": "Aplicações e qualidade",
-        "focus": "React · TypeScript · Vite",
-        "description": "Interfaces e aplicações autorais, com Playwright e axe para verificar navegação, responsividade e acessibilidade.",
+        "name": "Aplicações web e visualização de dados",
+        "focus": "Aplicações Web · React · TypeScript · Dashboards",
+        "description": "Desenvolvimento de interfaces e aplicações autorais, com foco em usabilidade, responsividade, testes e apresentação de informações.",
         "detail": "As demonstrações e os estados de cada aplicação estão nos projetos autorais."
       }
     ],

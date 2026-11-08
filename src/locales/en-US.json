@@ -89,7 +89,7 @@
     "intro": "Technical focus · SQL Server DBA",
     "title": "SQL Server Databases",
     "titleSecond": "& Microsoft Infrastructure.",
-    "description": "Focused on SQL Server operations, monitoring and Microsoft infrastructure. Automation and application development complement this technical direction.",
+    "description": "Experience supporting corporate databases, diagnosing performance issues, recovering data, automating operations and supporting Microsoft infrastructure.",
     "projectsAction": "Explore projects",
     "experienceAction": "Explore my expertise",
     "areas": "Areas of Expertise",
@@ -98,19 +98,19 @@
     "areasList": [
       {
         "name": "SQL Server Administration",
-        "description": "Focus on administration, operations, monitoring and diagnosis."
+        "description": "Corporate database support, blocking and query diagnosis, access management, data recovery and performance analysis."
       },
       {
         "name": "Microsoft Infrastructure",
-        "description": "Windows Server environments and Microsoft platform services."
+        "description": "Operational administration of Windows environments, identities and corporate devices, with a focus on security, diagnosis and service continuity."
       },
       {
         "name": "Operations Automation",
-        "description": "Maintenance routines, integrations and technical tasks."
+        "description": "Scripts and automation for repetitive tasks, maintenance, technical checks and service integrations."
       },
       {
         "name": "Solution Development",
-        "description": "Applications and interfaces as complementary tools for business needs."
+        "description": "Web applications, responsive interfaces and solutions for presenting data."
       }
     ],
     "central": "Technology solutions",
@@ -155,27 +155,27 @@
   "content": {
     "competencies": [
       {
-        "name": "Database operations & recovery",
-        "focus": "SQL Server · T-SQL · SQL Server Agent",
-        "description": "Backup and restore, routine checks, queries, permissions and operational monitoring.",
+        "name": "Administration, recovery & performance",
+        "focus": "SQL Server · T-SQL · Query Tuning · Backup & Recovery",
+        "description": "Backup and restore, blocking diagnosis, query optimization, access control and database task automation.",
         "detail": "Activities supported by approved professional experience. Corporate environment data is not disclosed."
       },
       {
-        "name": "Environment support",
-        "focus": "Windows · Networking · Microsoft platform",
-        "description": "Support for systems, workstations and connectivity, including incident diagnosis and operational maintenance.",
+        "name": "Corporate infrastructure & identity",
+        "focus": "Windows Server · Active Directory · Entra ID · Intune",
+        "description": "Microsoft environment support, access and device management, policy application and incident investigation.",
         "detail": "Support and infrastructure responsibilities are presented in the professional timeline."
       },
       {
-        "name": "Routines & integrations",
-        "focus": "T-SQL · Operational routines",
-        "description": "Scripts and technical task monitoring to support environment maintenance and operations.",
+        "name": "Automation & operational productivity",
+        "focus": "T-SQL · SQL Server Jobs · Scripts · PowerShell",
+        "description": "Creating and maintaining automated routines, validation queries and scripts to standardize recurring support activities.",
         "detail": "Corporate scripts are not disclosed and planned automation is not presented as completed work."
       },
       {
-        "name": "Applications & quality",
-        "focus": "React · TypeScript · Vite",
-        "description": "Independent interfaces and applications, using Playwright and axe to check navigation, responsive layout and accessibility.",
+        "name": "Web applications & data visualization",
+        "focus": "Web Applications · React · TypeScript · Dashboards",
+        "description": "Independent interfaces and applications focused on usability, responsive design, testing and presenting information.",
         "detail": "Demos and the current status of each application are presented in independent projects."
       }
     ],
