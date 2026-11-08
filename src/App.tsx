@@ -45,9 +45,8 @@ export default function App() {
       </section>
       <section className="container section" id="projetos" aria-labelledby="projects-title">
         <div className="section-label"><span>04 / {t('nav.projetos')}</span><span>{page.projectsLabel}</span></div>
-        <div className="section-heading"><h2 id="projects-title">{page.projectsTitle}<br /><em>{page.projectsAccent}</em></h2><p>{page.projectsDescription}</p></div>
+        <div className="section-heading projects-heading"><h2 id="projects-title">{page.projectsTitle}<br /><em>{page.projectsAccent}</em></h2><p>{page.projectsDescription}</p></div>
         {technicalProjects.some(isPublicTechnicalCase) && <TechnicalProjects studies={technicalProjects} />}
-        <div className="authorial-heading"><h3>{t('technical.authorial')}</h3><p>{t('technical.authorialIntro')}</p></div>
         <ProjectCarousel projects={content.projects} />
       </section>
       <Education entries={education} />

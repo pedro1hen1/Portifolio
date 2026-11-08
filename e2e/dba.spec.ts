@@ -25,7 +25,7 @@ test('DBA vem primeiro sem promover planos a evidências ou cargo', async ({ pag
   await expect(page.locator('#experiencia .timeline > li')).toHaveCount(4)
   await expect(page.locator('.authorial-experience')).toHaveCount(0)
   await page.locator('.carousel-viewport').scrollIntoViewIfNeeded()
-  await expect(page.locator('.project-slide[aria-hidden="false"] h4')).toHaveText('Obsidian')
+  await expect(page.locator('.project-slide[aria-hidden="false"] h3')).toHaveText('Obsidian')
   await expect(page.locator('a[href=""], a[href="#"]')).toHaveCount(0)
 })
 

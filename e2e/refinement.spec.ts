@@ -31,7 +31,7 @@ test('apresentação editorial recorta slides e preserva detalhes acessíveis', 
   await page.getByRole('button', { name: 'English' }).click()
   await page.locator('select').selectOption('light')
   await expect(page.getByRole('status')).toHaveText('02 / 03')
-  await expect(page.locator('.project-slide[aria-hidden="false"] h4')).toHaveText('Jarvis Desktop')
+  await expect(page.locator('.project-slide[aria-hidden="false"] h3')).toHaveText('Jarvis Desktop')
 })
 
 test('retrato não recebe camada inferior em nenhum tema', async ({ page }) => {
