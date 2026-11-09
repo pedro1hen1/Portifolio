@@ -1,59 +1,63 @@
 <div align="center">
-  <img src="public/favicon.svg" alt="" width="64" height="64" />
+  <img src="public/favicon.svg" alt="Identidade visual do portfólio" width="72" height="72" />
 
-  # Portfólio | Pedro Silva
+  <h1>Pedro Silva</h1>
 
-  **SQL Server · Infraestrutura Microsoft · Automação**
+  <p><strong>SQL Server · Infraestrutura Microsoft · Automação · Desenvolvimento Web</strong></p>
 
-  Uma apresentação profissional, projetos autorais e caminhos para contato.
+  <p>Atuo com sustentação de bancos de dados, infraestrutura corporativa e desenvolvimento de soluções tecnológicas.</p>
 
-  [Acessar o portfólio](https://pedro-henrique-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/pedro1hen1/) · [Currículo em PDF](public/curriculo/pedro-henrique-silva-dba-sql-server.pdf)
+  <p>
+    <a href="https://pedro-henrique-portfolio.pages.dev/">Explorar meu portfólio</a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/pedro1hen1/">LinkedIn</a>
+    &nbsp;·&nbsp;
+    <a href="public/curriculo/pedro-henrique-silva-dba-sql-server.pdf">Currículo em PDF</a>
+  </p>
 </div>
 
-## Sobre o projeto
+---
 
-Aplicação web que apresenta a trajetória de Pedro Silva em sustentação de bancos de dados SQL Server e infraestrutura Microsoft, além de projetos de desenvolvimento e automação. O conteúdo está disponível em português e inglês.
+## Sobre mim
 
-O site reúne áreas de atuação, experiência profissional, formação, serviços e projetos em destaque. O carrossel permite navegação por setas, teclado e toque; a interface oferece temas claro, escuro e automático, além de suporte à preferência por movimento reduzido.
+Trabalho com SQL Server e infraestrutura Microsoft, com experiência em recuperação de dados, diagnóstico de incidentes, consultas T-SQL e automação operacional.
 
-## Projetos em destaque
+Também desenvolvo aplicações web e projetos autorais, buscando unir conhecimento técnico, usabilidade e soluções práticas.
 
-- **Obsidian:** aplicação de xadrez e análise de partidas em desenvolvimento, com [demonstração pública](https://obsidian-chess-lab.pitterller.workers.dev/).
-- **Jarvis Desktop:** protótipo local de assistente para Windows, com respostas simuladas.
-- **Portfólio Profissional:** este site, publicado e em evolução.
+## Meus projetos
+
+**Obsidian** — Aplicação de xadrez voltada ao estudo, análise e revisão de partidas. *Em desenvolvimento.*
+
+**Jarvis Desktop** — Projeto de assistente visual para Windows, com foco em orientação contextual. *Protótipo local com respostas simuladas.*
+
+**Portfólio Profissional** — Meu espaço para reunir experiências, projetos e serviços. *Publicado e em evolução.*
+
+Conheça os detalhes e acompanhe a evolução dos projetos no [meu portfólio](https://pedro-henrique-portfolio.pages.dev/).
 
 ## Tecnologias
 
-| Camada | Tecnologias |
-| --- | --- |
-| Interface | React 19, TypeScript e CSS |
-| Build | Vite |
-| Idiomas | i18next e react-i18next |
-| Projetos em destaque | Embla Carousel |
-| Qualidade | Playwright, axe-core e ESLint |
-| Hospedagem | Cloudflare Pages |
+React 19, TypeScript, Vite, CSS, i18next e Embla Carousel. Os testes utilizam Playwright e axe-core; a hospedagem é feita na Cloudflare Pages.
 
-## Executar localmente
+---
 
-**Requisitos:** Node.js 24 e npm.
+<details>
+<summary><strong>Executar o projeto localmente</strong></summary>
+
+Requer Node.js 24 e npm.
 
 ```bash
-git clone https://github.com/pedro1hen1/Portifolio.git
-cd Portifolio
 npm ci
 npm run dev
 ```
 
-O Vite informa o endereço da aplicação no terminal. Para gerar e conferir o build de produção:
+Para gerar e visualizar a versão de produção:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Testes e verificações
-
-Os testes Playwright usam o build em `dist/`; gere-o antes de executar a suíte. Na primeira execução, instale o Chromium do Playwright:
+Para executar as verificações, instale o Chromium do Playwright na primeira vez e gere o build antes dos testes:
 
 ```bash
 npx playwright install chromium
@@ -61,28 +65,16 @@ npm run lint
 npm run build
 npm test
 npm run check:docs
-node --test scripts/check-production-tree.test.mjs
-node scripts/check-production-tree.mjs HEAD
-node --test scripts/check-doc-links.test.mjs
+node --test scripts/check-doc-links.test.mjs scripts/check-production-tree.test.mjs
+npm run check:production
 ```
 
-A suíte cobre navegação, acessibilidade automatizada, idiomas, temas, responsividade e interações do portfólio.
+O código está em `src/`, os recursos públicos em `public/`, os testes em `e2e/` e as verificações auxiliares em `scripts/`.
 
-## Estrutura
+A branch `Main` alimenta o Cloudflare Pages usando `npm run build` e o diretório `dist`. A configuração atual mantém `noindex, nofollow`.
 
-```text
-src/
-├── components/   Componentes da interface
-├── content/      Dados profissionais e modelos
-├── locales/      Textos em PT-BR e inglês
-└── styles/       Estilos e tokens visuais
-public/           Imagens, fontes, currículo e recursos públicos
-e2e/              Testes Playwright
-scripts/          Verificações de links e da árvore de produção
-```
+</details>
 
-Para incluir um projeto, atualize `content.projects` nos dois arquivos em `src/locales/`, mantendo o mesmo identificador e estado real. Use imagens e links autorizados e valide o carrossel, os dois idiomas e a acessibilidade.
-
-## Publicação
-
-O Cloudflare Pages gera o site estático a partir da branch `Main`, usando `npm run build` e o diretório `dist`. A publicação requer validação e autorização; a configuração atual mantém `noindex, nofollow`.
+<div align="center">
+  <sub>Desenvolvido com atenção aos detalhes, acessibilidade e experiência de uso.</sub>
+</div>
