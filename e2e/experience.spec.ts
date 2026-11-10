@@ -68,9 +68,8 @@ test('carrossel chega aos três projetos sem autoplay ou foco em slides inativos
   await expect(carousel.getByRole('status')).toHaveText('02 / 03')
 })
 
-test('quatro combinações de idioma e tema preservam acessibilidade e layout', async ({ page }) => {
-  test.setTimeout(60000)
-  for (const language of ['pt-BR', 'en-US']) for (const theme of ['dark', 'light']) {
+for (const language of ['pt-BR', 'en-US']) for (const theme of ['dark', 'light']) {
+  test(`${language} / ${theme}: preserva acessibilidade e layout`, async ({ page }) => {
     await page.goto('/')
     if (language === 'en-US') await page.getByRole('button', { name: 'English' }).click()
     await page.locator('select').selectOption(theme)
@@ -88,8 +87,8 @@ test('quatro combinações de idioma e tema preservam acessibilidade e layout', 
       await page.setViewportSize({ width, height: 1000 })
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     }
-  }
-})
+  })
+}
 
 test('preferências indisponíveis não impedem navegação e tradução', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Storage blocked', 'SecurityError') } }))
