@@ -1,0 +1,274 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "lang": "pt",
+    "normal": {
+      "background": "rgb(232, 239, 248)",
+      "border": "rgb(189, 202, 219)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "lang": "en",
+    "normal": {
+      "background": "rgb(232, 239, 248)",
+      "border": "rgb(189, 202, 219)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "lang": "pt",
+    "normal": {
+      "background": "rgb(16, 22, 30)",
+      "border": "rgb(48, 55, 67)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "lang": "en",
+    "normal": {
+      "background": "rgb(16, 22, 30)",
+      "border": "rgb(48, 55, 67)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "lang": "pt",
+    "normal": {
+      "background": "rgb(232, 239, 248)",
+      "border": "rgb(189, 202, 219)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "lang": "en",
+    "normal": {
+      "background": "rgb(232, 239, 248)",
+      "border": "rgb(189, 202, 219)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(255, 255, 255)",
+      "border": "rgb(0, 107, 101)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "lang": "pt",
+    "normal": {
+      "background": "rgb(16, 22, 30)",
+      "border": "rgb(48, 55, 67)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "lang": "en",
+    "normal": {
+      "background": "rgb(16, 22, 30)",
+      "border": "rgb(48, 55, 67)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": false
+    },
+    "hover": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": false,
+      "hover": true
+    },
+    "focus": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": false
+    },
+    "expanded": {
+      "background": "rgb(25, 34, 46)",
+      "border": "rgb(84, 198, 192)",
+      "transition": "border-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.18s cubic-bezier(0.2, 0.7, 0.2, 1)",
+      "focus": true,
+      "hover": true
+    },
+    "overflow": false
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "commit": "bfd22d9a5249a8c7b9e1f3793045da54414adaa0",
+  "date": "2026-11-10",
+  "browser": "Playwright Chromium headless",
+  "viewports": [
+    "375x900",
+    "1440x900"
+  ],
+  "languages": [
+    "pt-BR",
+    "en-US"
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "states": [
+    "normal",
+    "hover",
+    "focus",
+    "expanded"
+  ],
+  "files": "PNG por viewport, idioma e tema; hover.png, focus.png, expanded.png; estados.json; estados-spotlight.webm",
+  "tests": "lint, build, check:production e Playwright 61/61 com 2 workers aprovados",
+  "note": "O video nao mostra cursor; toque fisico nao foi testado. As capturas mostram a secao Projetos."
+}
