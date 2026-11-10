@@ -1,12 +1,55 @@
 ﻿{
-  "commit": "044762fc13939b3e7f6c20e6ccd8e2400e95e8de",
-  "date": "2026-11-10",
-  "browser": "Playwright Chromium headless; build Vite local, porta 4260",
-  "captures": [
-    {"file":"desktop.webm","viewport":"1440x900","language":"pt-BR","theme":"sistema/claro","demonstrates":["hero","mapa","seleção de áreas","timeline","Spotlight","detalhes","arraste","contato"]},
-    {"file":"mobile.webm","viewport":"375x850","language":"pt-BR","theme":"sistema/claro","demonstrates":["mapa","timeline","Spotlight","detalhes","swipe emulado","contato"]},
-    {"file":"spotlight.webm","viewport":"1440x900","language":"pt-BR","theme":"sistema/claro","demonstrates":["Spotlight","detalhes","arraste"]}
-  ],
-  "tests":"Três execuções com dois workers: 61/61 em cada; execução padrão pendente no momento da gravação.",
-  "limitations":["Toque emulado, não dispositivo físico.","Cursor não é registrado pelo Playwright.","Vídeos curtos não demonstram todos os temas, idiomas e seções.","Capturas de contraste de tema e revisão visual integral permanecem pendentes."]
+    "commit":  "044762fc13939b3e7f6c20e6ccd8e2400e95e8de",
+    "date":  "2026-11-10",
+    "browser":  "Playwright Chromium headless; build Vite local, porta 4260",
+    "captures":  [
+                     {
+                         "file":  "desktop.webm",
+                         "viewport":  "1440x900",
+                         "language":  "pt-BR",
+                         "theme":  "sistema/claro",
+                         "demonstrates":  [
+                                              "hero",
+                                              "mapa",
+                                              "seleção de áreas",
+                                              "timeline",
+                                              "Spotlight",
+                                              "detalhes",
+                                              "arraste",
+                                              "contato"
+                                          ]
+                     },
+                     {
+                         "file":  "mobile.webm",
+                         "viewport":  "375x850",
+                         "language":  "pt-BR",
+                         "theme":  "sistema/claro",
+                         "demonstrates":  [
+                                              "mapa",
+                                              "timeline",
+                                              "Spotlight",
+                                              "detalhes",
+                                              "swipe emulado",
+                                              "contato"
+                                          ]
+                     },
+                     {
+                         "file":  "spotlight.webm",
+                         "viewport":  "1440x900",
+                         "language":  "pt-BR",
+                         "theme":  "sistema/claro",
+                         "demonstrates":  [
+                                              "Spotlight",
+                                              "detalhes",
+                                              "arraste"
+                                          ]
+                     }
+                 ],
+    "tests":  "61/61 em três execuções independentes com dois workers; 61/61 com seis workers; lint, build, verificadores e auditoria de produção aprovados.",
+    "limitations":  [
+                        "Toque emulado, não dispositivo físico.",
+                        "Cursor não é registrado pelo Playwright.",
+                        "Vídeos curtos não demonstram todos os temas, idiomas e seções.",
+                        "Capturas de contraste de tema e revisão visual integral permanecem pendentes."
+                    ]
 }
