@@ -28,15 +28,11 @@ Também desenvolvo aplicações web e projetos autorais, buscando unir conhecime
 
 **Obsidian** — Aplicação de xadrez voltada ao estudo, análise e revisão de partidas. *Em desenvolvimento.*
 
-**Jarvis Desktop** — Projeto de assistente visual para Windows, com foco em orientação contextual. *Protótipo local com respostas simuladas.*
+**Jarvis Desktop** — Projeto de assistente visual para Windows, com foco em orientação contextual. *Protótipo local.*
 
 **Portfólio Profissional** — Meu espaço para reunir experiências, projetos e serviços. *Publicado e em evolução.*
 
 Conheça os detalhes e acompanhe a evolução dos projetos no [meu portfólio](https://pedro-henrique-portfolio.pages.dev/).
-
-## Tecnologias
-
-React 19, TypeScript, Vite, CSS, i18next e Embla Carousel. Os testes utilizam Playwright e axe-core; a hospedagem é feita na Cloudflare Pages.
 
 ---
 
@@ -50,28 +46,11 @@ npm ci
 npm run dev
 ```
 
-Para gerar e visualizar a versão de produção:
+Para gerar a versão de produção:
 
 ```bash
 npm run build
-npm run preview
 ```
-
-Para executar as verificações, instale o Chromium do Playwright na primeira vez e gere o build antes dos testes:
-
-```bash
-npx playwright install chromium
-npm run lint
-npm run build
-npm test
-npm run check:docs
-node --test scripts/check-doc-links.test.mjs scripts/check-production-tree.test.mjs
-npm run check:production
-```
-
-O código está em `src/`, os recursos públicos em `public/`, os testes em `e2e/` e as verificações auxiliares em `scripts/`.
-
-A branch `Main` alimenta o Cloudflare Pages usando `npm run build` e o diretório `dist`. A configuração atual mantém `noindex, nofollow`.
 
 </details>
 
